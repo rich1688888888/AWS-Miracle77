@@ -21,6 +21,7 @@ jobs:
           python-version: '3.12'
       - run: python infra/source_recovery.py
       - name: Publish verified public-source receipts
+        if: always()
         run: |
           git config user.name 'Miracle77 source checker'
           git config user.email 'actions@users.noreply.github.com'

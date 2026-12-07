@@ -22,7 +22,8 @@ def main():
    data={'source_url':url,'checked_at':datetime.now(timezone.utc).isoformat(),'sha256':hashlib.sha256(body).hexdigest(),'body':base64.b64encode(body).decode()}
    (root/(name+'.json')).write_text(json.dumps(data),encoding='utf-8')
    report.append({'key':name,'result':'downloaded','bytes':len(body),'sha256':data['sha256']})
-  except Exception as error:report.append({'key':name,'result':'retained_previous','error_type':type(error).__name__})
+  except Exception as error:report.append({'key':name,'result':'retained_previous','error_type':type(error).__name__,'error':str(error)[:200]})
  print(json.dumps(report))
  (root/'status.json').write_text(json.dumps({'checked_at':datetime.now(timezone.utc).isoformat(),'sources':report}),encoding='utf-8')
+ if any(r['result']!='downloaded' for r in report):raise SystemExit(1)
 if __name__=='__main__':main()
