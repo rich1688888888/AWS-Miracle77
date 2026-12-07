@@ -4,8 +4,8 @@ from datetime import datetime,timezone
 from pathlib import Path
 from urllib.request import Request,urlopen
 SOURCES={
- 'chiayi_county_speed':'https://ws-tm.cyhg.gov.tw/001/Upload/1330/relfile/13620/248277/939333b3-dff4-4b72-b18a-d14f5983455f.csv',
- 'chiayi_county_tech':'https://ws-tm.cyhg.gov.tw/001/Upload/1330/relfile/13620/256051/72fa2fcd-f665-4191-b429-7950274c54d2.csv',
+ 'chiayi_county_speed':'https://ws-tm.cyhg.gov.tw/001/Upload/1330/relfile/13620/248277/fbeb26a9-8a31-4162-96f5-22ab1b99c32a.csv',
+ 'chiayi_county_tech':'https://ws-tm.cyhg.gov.tw/001/Upload/1330/relfile/13620/256051/b66743e4-ca79-4ae3-a14f-6a2a42b1b103.csv',
  'pingtung_tech':'https://www-ws.pthg.gov.tw/Upload/2015pthg/0/relfile/0/0/6a3e921a-ff5f-4de3-90ab-1d2094ad1170.csv'}
 def main():
  import base64
