@@ -1,0 +1,31 @@
+name: Verify official source recovery
+on:
+  push:
+    branches: [codex/source-recovery]
+    paths: [.github/workflows/source-recovery.yml, infra/source_recovery.py]
+  workflow_dispatch:
+  schedule:
+    - cron: '0 1 1 * *'
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codex/source-recovery
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python infra/source_recovery.py
+      - name: Publish verified public-source receipts
+        run: |
+          git config user.name 'Miracle77 source checker'
+          git config user.email 'actions@users.noreply.github.com'
+          git add source-mirrors/
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh verified official-source receipts"
+            git push origin HEAD:codex/source-recovery
+          fi
