@@ -1,5 +1,5 @@
 """Fetch only three registered public government CSVs; retain old mirrors on errors."""
-import hashlib,json,ssl,time
+import hashlib,json,ssl,time,socket
 from datetime import datetime,timezone
 from pathlib import Path
 from urllib.request import Request,urlopen
@@ -9,6 +9,8 @@ SOURCES={
  'pingtung_tech':'https://www-ws.pthg.gov.tw/Upload/2015pthg/0/relfile/0/0/6a3e921a-ff5f-4de3-90ab-1d2094ad1170.csv'}
 def main():
  import base64
+ original=socket.getaddrinfo
+ socket.getaddrinfo=lambda host,port,family=0,type=0,proto=0,flags=0: original(host,port,socket.AF_INET,type,proto,flags)
  root=Path('source-mirrors');root.mkdir(exist_ok=True)
  report=[]
  for name,url in SOURCES.items():
