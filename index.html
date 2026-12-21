@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>奇蹟77 - 專案入口網站</title>
+<link href="style.css?v=20261220g" rel="stylesheet"/>
+<link href="trip.css?v=20261220g" rel="stylesheet"/>
+<link href="insights.css" rel="stylesheet"/>
+<link rel="stylesheet" href="dark-hud.css?v=20261220m">
+</head>
+<body class="portal-home">
+<div class="sidebar">
+<div class="logo">
+<h2>奇蹟77</h2>
+<p>AWS 專題展示</p>
+</div>
+<a class="active" href="index.html">🏠 專案首頁 (Portal)</a>
+<a href="map.html">🗺️ 科技執法地圖</a>
+<a href="analytics.html">📊 罰單熱區分析</a>
+<a href="architecture.html">⚙️ AWS 架構說明</a>
+<a href="poc.html">🚀 POC 概念驗證</a>
+<a href="budget.html">💰 預算經費評估</a>
+<a href="log.html">📝 專題工作紀錄</a>
+</div>
+<div class="main-content">
+<!-- SYNC:banner:START -->
+<aside class="site-sync-note">網站資訊更新：2026-12-20　·　<a href="log.html#week-current">本週工作紀錄</a>　·　<a href="poc.html#current-status">功能狀態與限制</a></aside>
+<!-- SYNC:banner:END --><div style="font-weight:700;color:#5fe5d2;background:#0d1c30;padding:9px 15px;line-height:1.6;margin:0 0 14px;border-left:3px solid #5fe5d2">期末成果｜期中與期末功能比較</div>
+<header class="trip-hero"><div><p class="trip-eyebrow">MIRACLE77 / 期末專題</p><h1>出發之前，先看懂每一段路。</h1><p>全台執法點位、行程沿線查詢、附近提醒與歷史資料分析，整合在同一張地圖。</p><div class="trip-hero-links"><a href="map.html#trip-tools">開始規劃行程 →</a><a href="analytics.html#history-panel">探索歷史變化 ↗</a><a href="poc.html#final-api-panel">測試兩支 AWS API →</a><a href="map.html#m77help">語音問 AI ↗</a></div></div><div class="trip-hero-stat"><strong>22</strong><span>縣市有免費資料</span><button class="coverage-check" type="button" aria-expanded="false" aria-controls="coverage-detail">查看各縣市筆數</button></div></header><section class="coverage-detail" id="coverage-detail" aria-label="各縣市免費收錄筆數" aria-live="polite" hidden></section>
+
+<section class="card" id="final-progress" aria-labelledby="progress-title">
+<style>
+#final-progress{background:#0d1c30;color:#eef6ff;padding:clamp(18px,3vw,32px);scroll-margin-top:80px}
+#final-progress h2{color:#fff;margin:0 0 18px;font-size:clamp(21px,2vw,28px);line-height:1.4}
+#final-progress .phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+#final-progress .phases strong{font-size:17px;color:#61e4ce}
+#final-progress .phases div:first-child strong{color:#c1cee1}
+#final-progress .phases div:last-child strong{color:#ffcf64}
+#final-progress .phases p{color:#e1eafa;font-size:16px;line-height:1.75;margin:7px 0}
+#final-progress .phases a{color:#85d8ff;text-decoration:underline;text-underline-offset:4px;font-size:15px}
+@media(max-width:950px){#final-progress .phases{grid-template-columns:1fr;gap:16px}}
+</style>
+<h2 id="progress-title">從期中到期末，地圖多了哪些功能？</h2>
+<div class="phases"><div><strong>期中已有｜查地圖、規劃行程</strong><p>依縣市和取締類型篩選點位，登入後依會員權限查看固定測速，也能查沿線點位和附近提醒。</p><a href="map.html#trip-tools">規劃行程</a></div>
+<div><strong>期末新增｜語音問答與 API 測試</strong><p>用語音詢問地點，確認辨識文字後查詢。其他組也能直接測試兩支 API，取得追蹤編號。</p><a href="map.html#m77help">試用語音問答</a>　<a href="poc.html#final-api-panel">測試兩支 AWS API</a></div>
+<div><strong>期末強化｜斷線備援與復原</strong><p>後端暫停時，仍可從 S3 快照查公開點位。用 CloudWatch 追查請求，並實測還原 35 個備份檔案。</p><a href="poc.html#drill">查看日誌與還原結果</a></div></div></section><!-- SYNC:team:START -->
+<section id="team-work" class="card"><h2>團隊成員介紹與分工</h2><p>三位組員共同參與專題構想，依系統實作、資料與報告、測試與紀錄分工協作。</p><div class="site-info-table"><table><thead><tr><th>組員／學號</th><th>主要職責</th><th>工作內容</th></tr></thead><tbody><tr><td>王保富（112021058）</td><td>系統整合與雲端實作</td><td>規劃網站需求、AWS 架構及 PoC，運用 Codex 協作開發與部署；依畫面與測試結果修正功能、核對成果，協調 Learner Lab 及展示影片製作。</td></tr><tr><td>何婕寧（112021150）</td><td>資料整理與報告統籌</td><td>整理與匯入專題資料，彙整動機、實作困難及經費估算；說明 AI 工具的使用方式，協作簡報內容與製作。</td></tr><tr><td>林加堤（112021152）</td><td>功能測試與協作紀錄</td><td>協助資料整理與匯入，測試網站功能並回報問題；整理小組會議紀錄，協作簡報內容與製作。</td></tr></tbody></table></div><p>111021072 劉羽婕：預計退選。</p><h3>Token 使用與工具切換</h3><p>Token 用於需求分析、程式生成、除錯、資料查核與文件整理。額度不足時改用 Antigravity 接續處理，再整合及驗證成果。以下為本機紀錄查核結果，分開呈現非快取輸入、快取輸入與輸出。</p><div class="site-info-table"><table><thead><tr><th>工具</th><th>統計範圍</th><th>非快取輸入</th><th>快取輸入</th><th>輸出含推理</th><th>合計含快取</th></tr></thead><tbody><tr><td>Codex</td><td>AWS 專案兩段主對話與兩段子工作；1,822 筆不重複請求</td><td>16,740,129</td><td>443,120,640</td><td>929,782</td><td>460,790,551</td></tr><tr><td>Antigravity</td><td>AWS 專題專用對話；568 筆用量紀錄</td><td>8,958,963</td><td>64,352,787</td><td>475,756</td><td>73,787,506</td></tr></tbody></table></div><p class="member-caption">查核快照：2026/10/30 16:32（臺灣時間）。Codex 紀錄截至 2026/10/30，Antigravity 專題對話最後更新於 2026/10/14。Codex 以 response_id 去重後加總逐次 usage，不加總累積計數；快取輸入已從 input_tokens 拆出。Antigravity 依本機生成紀錄的命名欄位拆分輸入、快取與輸出；輸出已包含推理，不再次加總。已排除同資料夾內的非專題對話。這是本機現存紀錄可驗證的累計，包含重複讀取上下文，不代表新增文字量、付費金額或完整帳單；後續操作仍會增加。</p></section>
+<!-- SYNC:team:END -->
+<div class="card">
+<h3>🎯 核心專案指標 (2026/10/05 檢核：動機、貢獻與困難點)</h3>
+<div class="pillar-grid">
+<div class="pillar-card">
+<h4>💡 專題動機 (Motivation)</h4>
+<p>出發前查找執法設備時，需要<b>「全台宏觀鳥瞰與各行政區取締熱區查詢」</b>功能。政府開放資料零散且多為原始 CSV，缺乏直覺視覺化平台，用路人無法事前規劃防禦性路徑。</p>
+</div>
+<div class="pillar-card pillar-teal">
+<h4>🏆 預期貢獻 (Contribution)</h4>
+<p><b>1. 用路人端：</b>提供免安裝的互動地圖，協助出發前查詢沿線執法資訊，提升行車安全意識。<br/><b>2. 交通治理：</b>整理設備分布與官方舉發統計，提供查詢比較。<br/><b>3. 雲端工程：</b>採用 AWS Serverless 後端，搭配外部圖資、地點搜尋與示範路線服務。</p>
+</div>
+<div class="pillar-card pillar-rose">
+<h4>⚠️ 遭遇困難點 (Obstacles)</h4>
+<p><b>1. 異體字陷阱：</b>政府資料為正體「臺中」，前端慣用「台中」，比對失敗致查無資料（已實作正規化比對）。<br/><b>2. 跨域 CORS 衝突：</b>Lambda URL 與自訂標頭衝突導致 Duplicate CORS（已排除）。<br/><b>3. 學生實驗室限制：</b>AWS Learner Lab 50 鎂額度限制，藉由開源 Leaflet 取代高成本服務。</p>
+</div>
+</div>
+</div>
+<div class="feature-showcase">
+<div class="feature-tile tile-navy">
+<h3>💡 專題核心特色</h3>
+<p>整合警政署與各縣市公開名冊，區分已驗證座標、移動式公告與尚未啟用設備。資料涵蓋公開來源可取得的範圍，不代表全台設備完整普查或即時執法狀態。</p>
+</div>
+<div class="feature-tile tile-slate">
+<h3>🚀 核心功能預覽</h3>
+<ul>
+<li>全台各縣市科技執法與測速點位查詢</li>
+<li>多維度篩選（取締類型、22 縣市平滑視角定位）</li>
+<li>免費核心科技執法／會員帳號登入；全部展示與固定式測速依 VIP 資格開放，付費訂閱尚未啟用</li>
+<li>動態互動式地圖圖釘與違規細項彈窗</li>
+<li><a href="map.html#trip-tools">行程沿線執法查詢、前景定位接近提醒</a></li>
+<li><a href="analytics.html#history-panel">Athena 歷史快照分析與點位密度儀表板</a></li>
+</ul>
+</div>
+<div class="feature-tile tile-amber">
+<h3>☁️ AWS 雲端賦能</h3>
+<p>S3、Lambda 與 DynamoDB 提供網站與資料；EventBridge 每月更新已登錄官方 CSV，Glue 與 Athena 查詢真實歷史快照。地圖與示範路線使用 Leaflet、OpenStreetMap 及 OSRM；店家地標由 Photon 提供，地址由國土測繪中心提供，另已加入 PDF 變更監控及官方舉發統計。</p>
+</div>
+</div>
+<!-- System Workflow -->
+<div class="card workflow-cta"><div><h3 style="border:0;padding:0;margin:0 0 6px;">查詢與資料更新流程</h3><p style="margin:0;color:#475569;">地圖讀取已驗證的版本快照；來源更新先清洗核對，再發布新版本。</p></div><a href="architecture.html">查看完整 AWS 架構與資料流 →</a></div>
+</div>
+<script src="traffic-data.js?v=20261220k"></script><script src="auth.js"></script><script src="insights.js?v=20261220nav"></script>
+</body>
+</html>

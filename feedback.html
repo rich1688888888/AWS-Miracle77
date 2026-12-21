@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>滿意度回饋 - 奇蹟77</title>
+    <link rel="stylesheet" href="style.css?v=20261220g">
+<link rel="stylesheet" href="insights.css">
+<link rel="stylesheet" href="insights.css">
+<link rel="stylesheet" href="dark-hud.css?v=20261220m">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h2>奇蹟77</h2>
+            <p>AWS 專題展示</p>
+        </div>
+        <a href="index.html">🏠 專案首頁 (Portal)</a>
+        <a href="map.html">🗺️ 科技執法地圖</a>
+        <a href="analytics.html">📊 罰單熱區分析</a>
+        <a href="architecture.html">⚙️ AWS 架構說明</a>
+        <a href="poc.html">🚀 POC 概念驗證</a>
+        <a href="budget.html">💰 預算經費評估</a>
+        <a href="log.html">📝 專題工作紀錄</a>
+    </div>
+
+<main class="main-content"><!-- SYNC:banner:START -->
+<aside class="site-sync-note">網站資訊更新：2026-12-20　·　<a href="log.html#week-current">本週工作紀錄</a>　·　<a href="poc.html#current-status">功能狀態與限制</a></aside>
+<!-- SYNC:banner:END --><div style="font-weight:700;color:#5fe5d2;background:#0d1c30;padding:9px 15px;line-height:1.6;margin:0 0 14px;border-left:3px solid #5fe5d2">期中已有｜滿意度回饋　·　期末整合｜會員服務</div><h1>滿意度回饋</h1><section class="card insights-form"><h2>這次使用感受如何？</h2><p>回覆只提供四位專題管理員查看，保留 30 天；不會公開在網站上。每個登入帳號每天最多送出 3 份。</p><p id="feedback-login-note"><a href="map.html#vip-modal">請先到地圖頁登入，再回到此頁填寫 →</a></p>
+<form id="feedback-form"><fieldset id="feedback-fields" disabled><legend>整體滿意度（1 分最低，5 分最高）</legend><div class="score-options">
+<label><input type="radio" name="score" value="1" required> 1 分</label><label><input type="radio" name="score" value="2"> 2 分</label><label><input type="radio" name="score" value="3"> 3 分</label><label><input type="radio" name="score" value="4"> 4 分</label><label><input type="radio" name="score" value="5"> 5 分</label></div>
+<label for="feedback-feature">主要使用功能</label><select id="feedback-feature"><option value="overall">整體網站</option><option value="map">地圖點位</option><option value="route">沿線查詢</option><option value="nearby">附近提醒</option><option value="search">店家與地址搜尋</option></select>
+<label for="feedback-comment">想改善什麼？（選填，最多 1,000 字）</label><textarea id="feedback-comment" maxlength="1000" placeholder="告訴我們你的使用感受"></textarea>
+<label><input id="feedback-anonymous" type="checkbox" checked> 不在管理後台顯示我的帳號</label><p>勾選時，回覆只顯示為「匿名回覆」；登入仍用於限制送出次數。</p>
+<button id="feedback-submit" type="submit" class="insights-primary">送出回饋</button></fieldset></form><p id="feedback-message" role="status" aria-live="polite"></p></section></main><script src="auth.js"></script><script src="feedback.js"></script><script src="insights.js?v=20261220nav"></script></body></html>

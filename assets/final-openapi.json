@@ -1,0 +1,62 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Miracle77 Final Project REST API",
+    "version": "1.0.0",
+    "description": "Public read-only metadata. Update requests require AWS IAM SigV4 authorization. The API depends on AWS service availability."
+  },
+  "paths": {
+    "/status": {
+      "get": {
+        "summary": "Free-core dataset version and row count",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Metadata only; no user records"
+          }
+        }
+      }
+    },
+    "/sources": {
+      "get": {
+        "summary": "Official source check results",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Sanitized official source status"
+          }
+        }
+      }
+    },
+    "/updates": {
+      "post": {
+        "summary": "Queue an official-source refresh",
+        "security": [
+          {
+            "sigv4": []
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Accepted into SQS; completion is asynchronous"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "sigv4": {
+        "type": "apiKey",
+        "name": "Authorization",
+        "in": "header",
+        "x-amazon-apigateway-authtype": "awsSigv4"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://p8y3im70wd.execute-api.us-east-1.amazonaws.com/v1"
+    }
+  ]
+}

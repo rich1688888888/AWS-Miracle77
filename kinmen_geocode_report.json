@@ -1,0 +1,522 @@
+[
+  {
+    "id": "KIN_001",
+    "source_location": "金城鎮民生路與民權 路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.437089",
+    "longitude": "118.318362"
+  },
+  {
+    "id": "KIN_002",
+    "source_location": "金城鎮民權路與環島 西路2段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.439910",
+    "longitude": "118.321094"
+  },
+  {
+    "id": "KIN_003",
+    "source_location": "金湖鎮伯玉路3段與 中山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.445987",
+    "longitude": "118.365003"
+  },
+  {
+    "id": "KIN_004",
+    "source_location": "金湖鎮環島南路4段 與瓊徑路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.440480",
+    "longitude": "118.391814"
+  },
+  {
+    "id": "KIN_005",
+    "source_location": "金寧鄉榜林圓環",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.438512",
+    "longitude": "118.330224"
+  },
+  {
+    "id": "KIN_006",
+    "source_location": "金湖鎮太湖路一段(塔后70號對面)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.44457",
+    "longitude": "118.40811"
+  },
+  {
+    "id": "KIN_007",
+    "source_location": "金城鎮民權路(永豐銀行段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.439543",
+    "longitude": "118.32067"
+  },
+  {
+    "id": "KIN_008",
+    "source_location": "金城鎮西海路一段(水頭路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.411718",
+    "longitude": "118.29999"
+  },
+  {
+    "id": "KIN_009",
+    "source_location": "金城鎮西海路二段(金豐路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.414368",
+    "longitude": "118.30402"
+  },
+  {
+    "id": "KIN_010",
+    "source_location": "金城鎮西海路三段(空中大學路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.422647",
+    "longitude": "118.31264"
+  },
+  {
+    "id": "KIN_011",
+    "source_location": "金城鎮西海路三段(金城消防隊段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.419437",
+    "longitude": "118.31088"
+  },
+  {
+    "id": "KIN_012",
+    "source_location": "金寧鄉伯玉路二段(近家樂福段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.440142",
+    "longitude": "118.33645"
+  },
+  {
+    "id": "KIN_013",
+    "source_location": "金寧鄉伯玉路二段(盤果路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.441227",
+    "longitude": "118.340614"
+  },
+  {
+    "id": "KIN_014",
+    "source_location": "金寧鄉伯玉路三段(中山林段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.44569",
+    "longitude": "118.35987"
+  },
+  {
+    "id": "KIN_015",
+    "source_location": "金湖鎮伯玉路三段(中山路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.446032",
+    "longitude": "118.36559"
+  },
+  {
+    "id": "KIN_016",
+    "source_location": "金湖鎮金港路(料羅路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.419786",
+    "longitude": "118.43421"
+  },
+  {
+    "id": "KIN_017",
+    "source_location": "金寧鄉桃園路(金寧 加油站路段）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.430234",
+    "longitude": "118.337681"
+  },
+  {
+    "id": "KIN_018",
+    "source_location": "金寧鄉桃園路(盤果路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.432312",
+    "longitude": "118.34556"
+  },
+  {
+    "id": "KIN_019",
+    "source_location": "金寧鄉桃園路(雙乳山路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.436016",
+    "longitude": "118.35565"
+  },
+  {
+    "id": "KIN_020",
+    "source_location": "金沙鎮高陽路(蔡厝路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.47699",
+    "longitude": "118.419556"
+  },
+  {
+    "id": "KIN_021",
+    "source_location": "金湖鎮黃海路(監理站路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.446644",
+    "longitude": "118.41738"
+  },
+  {
+    "id": "KIN_022",
+    "source_location": "金湖鎮黃海路(陽明湖路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.458809",
+    "longitude": "118.43147"
+  },
+  {
+    "id": "KIN_023",
+    "source_location": "金寧鄉慈湖路(湖下路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.449041",
+    "longitude": "118.309654"
+  },
+  {
+    "id": "KIN_024",
+    "source_location": "金寧鄉環島北路一段(鎮西路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.448359",
+    "longitude": "118.33072"
+  },
+  {
+    "id": "KIN_025",
+    "source_location": "金寧鄉環島北路二段(頂堡路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.44981",
+    "longitude": "118.33837"
+  },
+  {
+    "id": "KIN_026",
+    "source_location": "金寧鄉環島北路二段(后盤山路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.453362",
+    "longitude": "118.35793"
+  },
+  {
+    "id": "KIN_027",
+    "source_location": "金沙鎮環島北路四段(洋山路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.486645",
+    "longitude": "118.40696"
+  },
+  {
+    "id": "KIN_028",
+    "source_location": "金城鎮環島西路一段(賢庵國小路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.417084",
+    "longitude": "118.31844"
+  },
+  {
+    "id": "KIN_029",
+    "source_location": "金城鎮環島西路二段(長伶旅行社旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.441479",
+    "longitude": "118.32049"
+  },
+  {
+    "id": "KIN_030",
+    "source_location": "金城鎮環島南路一段(小西門路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.413134",
+    "longitude": "118.32414"
+  },
+  {
+    "id": "KIN_031",
+    "source_location": "金寧鄉環島南路一段(中心教練場路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.4258",
+    "longitude": "118.34236"
+  },
+  {
+    "id": "KIN_032",
+    "source_location": "金寧鄉環島南路一段(后湖路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.416346",
+    "longitude": "118.3318"
+  },
+  {
+    "id": "KIN_033",
+    "source_location": "金湖鎮環島南路三段(環保公園路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.44133",
+    "longitude": "118.370316"
+  },
+  {
+    "id": "KIN_034",
+    "source_location": "金湖鎮環島南路四段(夏興路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.440292",
+    "longitude": "118.39213"
+  },
+  {
+    "id": "KIN_035",
+    "source_location": "金湖鎮環島南路四段(后園路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.437878",
+    "longitude": "118.4034"
+  },
+  {
+    "id": "KIN_036",
+    "source_location": "金湖鎮瓊徑路(小徑 路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.449206",
+    "longitude": "118.383532"
+  },
+  {
+    "id": "KIN_037",
+    "source_location": "金湖鎮瓊徑路(陳坑 路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.440442",
+    "longitude": "118.391731"
+  },
+  {
+    "id": "KIN_038",
+    "source_location": "烈嶼鄉八青路（楊厝 段路燈编50385）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.420683",
+    "longitude": "118.234653"
+  },
+  {
+    "id": "KIN_039",
+    "source_location": "金城鎮伯玉路一段 217-1號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.435466",
+    "longitude": "118.327382"
+  },
+  {
+    "id": "KIN_040",
+    "source_location": "金寧鄉瓊安路(后沙 村路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.458383",
+    "longitude": "118.364864"
+  },
+  {
+    "id": "KIN_041",
+    "source_location": "金門大橋",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.452041",
+    "longitude": "118.298374"
+  },
+  {
+    "id": "KIN_042",
+    "source_location": "金城鎮民權路西南門 里公所路段(含光前 路金門高中前路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.433499",
+    "longitude": "118.314528"
+  },
+  {
+    "id": "KIN_043",
+    "source_location": "金城鎮民生路農會前 路段(金城車站前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.433710",
+    "longitude": "118.320244"
+  },
+  {
+    "id": "KIN_044",
+    "source_location": "金城鎮民生路與中興 路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.434304",
+    "longitude": "118.319755"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d1441e16c96476ea",
+    "source_location": "金城鎮伯玉路一段217-1號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.435467",
+    "longitude": "118.327385"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9cce4e12a40f5edd",
+    "source_location": "金寧鄉瓊安路(后沙村路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.458384",
+    "longitude": "118.36486"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ef61da953a4056a4",
+    "source_location": "金湖鎮瓊徑路(小徑路段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.449205",
+    "longitude": "118.38353"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4949c578d56ba072",
+    "source_location": "金湖鎮瓊徑路(陳坑段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.440441",
+    "longitude": "118.39173"
+  },
+  {
+    "id": "OFF_NPA_SPEED_15bd7bcf627b0a9f",
+    "source_location": "金門大橋5K至0.5K(西向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.452068",
+    "longitude": "118.303474"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e63e2ab91305dd4e",
+    "source_location": "金寧鄉桃園路(金寧加油站附近)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.430235",
+    "longitude": "118.337685"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0a51bd9fb1011b68",
+    "source_location": "烈嶼鄉八青路(楊厝段路燈編50385)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.420683",
+    "longitude": "118.23465"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ee14ae21e3fab169",
+    "source_location": "金門大橋0.4K至5.1K(東向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.44675",
+    "longitude": "118.26236"
+  }
+]

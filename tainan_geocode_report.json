@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "TNN_001",
+    "source_location": "臺1線290.3公里與東山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.308907",
+    "longitude": "120.32573"
+  },
+  {
+    "id": "TNN_002",
+    "source_location": "長榮路、三興街口172線20.05公里",
+    "status": "review",
+    "query": "台南市新營區長榮路和三興街交叉路口",
+    "matched_location": "臺南市新營區三興街和三興街２０５巷交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_003",
+    "source_location": "南314線1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.309875",
+    "longitude": "120.3359"
+  },
+  {
+    "id": "TNN_004",
+    "source_location": "長榮路一段與東泰路口",
+    "status": "verified",
+    "query": "台南市新營區長榮路一段和東泰路交叉路口",
+    "matched_location": "臺南市新營區東泰路和長榮路一段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.320066",
+    "longitude": "120.326434"
+  },
+  {
+    "id": "TNN_005",
+    "source_location": "飯店里臺19線110.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.263838",
+    "longitude": "120.20978"
+  },
+  {
+    "id": "TNN_006",
+    "source_location": "歡雅里臺19線105.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.29279",
+    "longitude": "120.241684"
+  },
+  {
+    "id": "TNN_007",
+    "source_location": "三和里田寮往臺19線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.276768",
+    "longitude": "120.22941"
+  },
+  {
+    "id": "TNN_008",
+    "source_location": "臺1線294.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.27626",
+    "longitude": "120.32532"
+  },
+  {
+    "id": "TNN_009",
+    "source_location": "長榮路四段近2.8公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.282194",
+    "longitude": "120.2939"
+  },
+  {
+    "id": "TNN_010",
+    "source_location": "臺1線281.9公里處後壁陸橋北端",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.374134",
+    "longitude": "120.36489"
+  },
+  {
+    "id": "TNN_011",
+    "source_location": "臺1線279.9公里與南91線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.388468",
+    "longitude": "120.37534"
+  },
+  {
+    "id": "TNN_012",
+    "source_location": "165線18.82公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.310371",
+    "longitude": "120.400185"
+  },
+  {
+    "id": "TNN_013",
+    "source_location": "市道172線與木屐寮路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.350496",
+    "longitude": "120.452156"
+  },
+  {
+    "id": "TNN_014",
+    "source_location": "市道172線與南76線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.33096",
+    "longitude": "120.35345"
+  },
+  {
+    "id": "TNN_015",
+    "source_location": "臺1線302公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.214054",
+    "longitude": "120.30732"
+  },
+  {
+    "id": "TNN_016",
+    "source_location": "臺19甲17.2公里與新生南路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.176693",
+    "longitude": "120.25403"
+  },
+  {
+    "id": "TNN_017",
+    "source_location": "176線16.9公里麻豆口路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.176996",
+    "longitude": "120.21999"
+  },
+  {
+    "id": "TNN_018",
+    "source_location": "臺19甲線與中正、文昌路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.189913",
+    "longitude": "120.25361"
+  },
+  {
+    "id": "TNN_019",
+    "source_location": "新生南路與中山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.184969",
+    "longitude": "120.24107"
+  },
+  {
+    "id": "TNN_020",
+    "source_location": "市道173線紀安國小前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.151213",
+    "longitude": "120.238106"
+  },
+  {
+    "id": "TNN_021",
+    "source_location": "臺84線快速公路16.3公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.211996",
+    "longitude": "120.251076"
+  },
+  {
+    "id": "TNN_022",
+    "source_location": "臺1線297.3公里與174線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.253683",
+    "longitude": "120.31245"
+  },
+  {
+    "id": "TNN_023",
+    "source_location": "臺1線298.8公里與174線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.24004",
+    "longitude": "120.31561"
+  },
+  {
+    "id": "TNN_024",
+    "source_location": "臺17線153.95公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.175344",
+    "longitude": "120.133705"
+  },
+  {
+    "id": "TNN_025",
+    "source_location": "臺17線152.6公里大潭寮路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.189188",
+    "longitude": "120.124985"
+  },
+  {
+    "id": "TNN_026",
+    "source_location": "臺17線162.05公里與南38線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.104435",
+    "longitude": "120.131676"
+  },
+  {
+    "id": "TNN_027",
+    "source_location": "臺17線155.6公里篤加國小前路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.159895",
+    "longitude": "120.13461"
+  },
+  {
+    "id": "TNN_028",
+    "source_location": "臺61線快速公路302.3公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.119587",
+    "longitude": "120.08741"
+  },
+  {
+    "id": "TNN_029",
+    "source_location": "臺19線125.8公里與南45線往後營路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.142836",
+    "longitude": "120.19251"
+  },
+  {
+    "id": "TNN_030",
+    "source_location": "佳青路一段（近北頭洋公車站附近）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.172243",
+    "longitude": "120.16259"
+  },
+  {
+    "id": "TNN_031",
+    "source_location": "臺19線117.5公里大安里大灣路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.211151",
+    "longitude": "120.18567"
+  },
+  {
+    "id": "TNN_032",
+    "source_location": "臺84線快速公路10.2公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.231804",
+    "longitude": "120.21778"
+  },
+  {
+    "id": "TNN_033",
+    "source_location": "臺61線281.9公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.294575",
+    "longitude": "120.12972"
+  },
+  {
+    "id": "TNN_034",
+    "source_location": "臺1線310.6公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.150946",
+    "longitude": "120.33444"
+  },
+  {
+    "id": "TNN_035",
+    "source_location": "臺19甲線21.3公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.154694",
+    "longitude": "120.285706"
+  },
+  {
+    "id": "TNN_036",
+    "source_location": "臺19線132.7公里中崙段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.084492",
+    "longitude": "120.210495"
+  },
+  {
+    "id": "TNN_037",
+    "source_location": "178線7.9公里與134線路口",
+    "status": "review",
+    "query": "台南市安定區178線和134線交叉路口",
+    "matched_location": "臺南市安定區嘉榮路２１３巷和嘉榮路２１３巷２００弄交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_038",
+    "source_location": "嘉榮路512號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.079973",
+    "longitude": "120.22951"
+  },
+  {
+    "id": "TNN_039",
+    "source_location": "臺84線37.2公里處走馬瀨隧道口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.142551",
+    "longitude": "120.42545"
+  },
+  {
+    "id": "TNN_040",
+    "source_location": "臺1線317.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.09386",
+    "longitude": "120.310776"
+  },
+  {
+    "id": "TNN_041",
+    "source_location": "臺19甲線28公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.099846",
+    "longitude": "120.29493"
+  },
+  {
+    "id": "TNN_042",
+    "source_location": "社內里大洲五號橋T字路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.077768",
+    "longitude": "120.27488"
+  },
+  {
+    "id": "TNN_043",
+    "source_location": "臺20線22.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.067501",
+    "longitude": "120.38012"
+  },
+  {
+    "id": "TNN_044",
+    "source_location": "臺20乙線0.7公里處(近睦光橋)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.050117",
+    "longitude": "120.42086"
+  },
+  {
+    "id": "TNN_045",
+    "source_location": "臺19甲線33.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.055922",
+    "longitude": "120.29865"
+  },
+  {
+    "id": "TNN_046",
+    "source_location": "臺20線15.9公里國8道路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.061539",
+    "longitude": "120.33201"
+  },
+  {
+    "id": "TNN_047",
+    "source_location": "臺19甲線與信義路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.038275",
+    "longitude": "120.32138"
+  },
+  {
+    "id": "TNN_048",
+    "source_location": "二仁路台1線341.85K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.939863",
+    "longitude": "120.2212"
+  },
+  {
+    "id": "TNN_049",
+    "source_location": "臺1線342.7公里臺86線匝道路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.931923",
+    "longitude": "120.22093"
+  },
+  {
+    "id": "TNN_050",
+    "source_location": "臺1線344.15公里與二行一路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.920004",
+    "longitude": "120.225494"
+  },
+  {
+    "id": "TNN_051",
+    "source_location": "快速道路86線東往西向3.9K處",
+    "status": "review",
+    "query": "台南市仁德區快速道路86線東往西向3.9K處",
+    "matched_location": "臺南市仁德區二行一路和二行一路１５３巷交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_052",
+    "source_location": "文德路與中山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.972763",
+    "longitude": "120.24821"
+  },
+  {
+    "id": "TNN_053",
+    "source_location": "機場路1050號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.949238",
+    "longitude": "120.21669"
+  },
+  {
+    "id": "TNN_054",
+    "source_location": "臺39線2.6公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.011648",
+    "longitude": "120.28728"
+  },
+  {
+    "id": "TNN_055",
+    "source_location": "臺39線10公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.94757",
+    "longitude": "120.27526"
+  },
+  {
+    "id": "TNN_056",
+    "source_location": "182線12.1公里忠孝南北路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.965597",
+    "longitude": "120.303055"
+  },
+  {
+    "id": "TNN_057",
+    "source_location": "文華路虎山橋下橋處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.942245",
+    "longitude": "120.230774"
+  },
+  {
+    "id": "TNN_058",
+    "source_location": "臺19甲線41公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.988716",
+    "longitude": "120.30967"
+  },
+  {
+    "id": "TNN_059",
+    "source_location": "臺86線17.85公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.97128",
+    "longitude": "120.31324"
+  },
+  {
+    "id": "TNN_060",
+    "source_location": "市道182線28.5公里",
+    "status": "pending",
+    "query": "台南市龍崎區市道182線28.5公里",
+    "matched_location": "臺南市永康區中華一路１８２巷和中華一路１８２巷１弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_061",
+    "source_location": "市道182線中正路與南屏路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.96794",
+    "longitude": "120.35717"
+  },
+  {
+    "id": "TNN_062",
+    "source_location": "市道182線27.68K處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.936176",
+    "longitude": "120.42198"
+  },
+  {
+    "id": "TNN_063",
+    "source_location": "市道182線28.23K處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.932732",
+    "longitude": "120.42081"
+  },
+  {
+    "id": "TNN_064",
+    "source_location": "臺3線369公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.155445",
+    "longitude": "120.48853"
+  },
+  {
+    "id": "TNN_065",
+    "source_location": "臺3線378.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.086584",
+    "longitude": "120.486984"
+  },
+  {
+    "id": "TNN_066",
+    "source_location": "臺3線383.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.049162",
+    "longitude": "120.48517"
+  },
+  {
+    "id": "TNN_067",
+    "source_location": "臺3線388K處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.013083",
+    "longitude": "120.47022"
+  },
+  {
+    "id": "TNN_068",
+    "source_location": "玉山里臺20線46.95公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.084084",
+    "longitude": "120.52433"
+  },
+  {
+    "id": "TNN_069",
+    "source_location": "臺84線40.38公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.12476",
+    "longitude": "120.45011"
+  },
+  {
+    "id": "TNN_070",
+    "source_location": "臺84線40.8公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.122286",
+    "longitude": "120.45354"
+  },
+  {
+    "id": "TNN_071",
+    "source_location": "中華路與中華二路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.008518",
+    "longitude": "120.23383"
+  },
+  {
+    "id": "TNN_072",
+    "source_location": "復興路與復興路26巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.998642",
+    "longitude": "120.24956"
+  },
+  {
+    "id": "TNN_073",
+    "source_location": "永大路與中山北路口",
+    "status": "verified",
+    "query": "台南市永康區永大路和中山北路交叉路口",
+    "matched_location": "臺南市永康區中山北路和永大路三段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.027423",
+    "longitude": "120.260685"
+  },
+  {
+    "id": "TNN_074",
+    "source_location": "近高速一街二段與永二街245巷26弄路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.015137",
+    "longitude": "120.25057"
+  },
+  {
+    "id": "TNN_075",
+    "source_location": "河堤道路與洲工街175巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.038078",
+    "longitude": "120.22557"
+  },
+  {
+    "id": "TNN_076",
+    "source_location": "林森路後甲國中-近東和路口",
+    "status": "review",
+    "query": "台南市東區林森路後甲國中-近東和路口",
+    "matched_location": "臺南市東區林森路一段１５３巷和林森路一段１５３巷３弄交叉路口",
+    "note": "NLSC matched a road but not an exact house number or intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_077",
+    "source_location": "中華東路-平實五街路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.994543",
+    "longitude": "120.23424"
+  },
+  {
+    "id": "TNN_078",
+    "source_location": "中華東路-凱旋路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.99264",
+    "longitude": "120.23394"
+  },
+  {
+    "id": "TNN_079",
+    "source_location": "林森路-大同路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.980795",
+    "longitude": "120.212296"
+  },
+  {
+    "id": "TNN_080",
+    "source_location": "崇善路-德東街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.962046",
+    "longitude": "120.23616"
+  },
+  {
+    "id": "TNN_081",
+    "source_location": "中華東路與東門路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.9808",
+    "longitude": "120.229164"
+  },
+  {
+    "id": "TNN_082",
+    "source_location": "榮譽街與榮譽街25巷口(近大同國小前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.973982",
+    "longitude": "120.21565"
+  },
+  {
+    "id": "TNN_083",
+    "source_location": "西門路與民族路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.997572",
+    "longitude": "120.200134"
+  },
+  {
+    "id": "TNN_084",
+    "source_location": "安明路-近大港觀海橋",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.017673",
+    "longitude": "120.17903"
+  },
+  {
+    "id": "TNN_085",
+    "source_location": "安明路近北汕尾路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.052057",
+    "longitude": "120.142685"
+  },
+  {
+    "id": "TNN_086",
+    "source_location": "北安路3段396巷前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.046125",
+    "longitude": "120.20804"
+  },
+  {
+    "id": "TNN_087",
+    "source_location": "北安路4段548巷-近長和街口",
+    "status": "pending",
+    "query": "台南市安南區北安路四段548巷-近長和街口",
+    "matched_location": "臺南市安南區北安路三段１４５巷和北安路三段１４５巷３１弄交叉路口",
+    "note": "No auditable exact NLSC match",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_088",
+    "source_location": "安吉路3段近安順庄大道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.07735",
+    "longitude": "120.193634"
+  },
+  {
+    "id": "TNN_089",
+    "source_location": "安吉路一段近本原街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.052488",
+    "longitude": "120.18961"
+  },
+  {
+    "id": "TNN_090",
+    "source_location": "安吉路-安中路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.04589",
+    "longitude": "120.1884"
+  },
+  {
+    "id": "TNN_091",
+    "source_location": "安明路4段1100號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.074215",
+    "longitude": "120.13506"
+  },
+  {
+    "id": "TNN_092",
+    "source_location": "臺江大道三段近安中路320巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.06164",
+    "longitude": "120.17002"
+  },
+  {
+    "id": "TNN_093",
+    "source_location": "臺江大道一段與開安路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.051445",
+    "longitude": "120.22557"
+  },
+  {
+    "id": "TNN_094",
+    "source_location": "公學路六段418號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.078297",
+    "longitude": "120.14962"
+  },
+  {
+    "id": "TNN_095",
+    "source_location": "海尾路(路燈桿編號：131387附近)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.032488",
+    "longitude": "120.1784"
+  },
+  {
+    "id": "TNN_096",
+    "source_location": "健康路與文平路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.983109",
+    "longitude": "120.17719"
+  },
+  {
+    "id": "TNN_097",
+    "source_location": "近安北路與州安一街路口",
+    "status": "review",
+    "query": "台南市安平區近安北路與州安一街路口",
+    "matched_location": "臺南市安平區安北路和安北路４１６巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_098",
+    "source_location": "安平路與華平路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.99816",
+    "longitude": "120.175964"
+  },
+  {
+    "id": "TNN_099",
+    "source_location": "漁濱路與世平五路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.992489",
+    "longitude": "120.14514"
+  },
+  {
+    "id": "TNN_100",
+    "source_location": "中華北路2段80巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.019335",
+    "longitude": "120.19698"
+  },
+  {
+    "id": "TNN_101",
+    "source_location": "公園路-長榮路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.013504",
+    "longitude": "120.21203"
+  },
+  {
+    "id": "TNN_102",
+    "source_location": "海安路-文成路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.012684",
+    "longitude": "120.200386"
+  },
+  {
+    "id": "TNN_103",
+    "source_location": "北門路與小東路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.001534",
+    "longitude": "120.212944"
+  },
+  {
+    "id": "TNN_104",
+    "source_location": "新平路24號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.964375",
+    "longitude": "120.17872"
+  },
+  {
+    "id": "TNN_105",
+    "source_location": "臺17線濱南路海口宮前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.930405",
+    "longitude": "120.17664"
+  },
+  {
+    "id": "TNN_106",
+    "source_location": "永成路2段369號往南70公尺處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.945978",
+    "longitude": "120.19549"
+  },
+  {
+    "id": "TNN_107",
+    "source_location": "中華南路-近西門路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.964825",
+    "longitude": "120.20016"
+  },
+  {
+    "id": "TNN_108",
+    "source_location": "安平港聯外道路台電高分鯤鯓54右38號電桿",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.947441",
+    "longitude": "120.1741"
+  },
+  {
+    "id": "TNN_109",
+    "source_location": "安平港路聯外道路-鯤鯓路127之5號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.958733",
+    "longitude": "120.169586"
+  },
+  {
+    "id": "TNN_110",
+    "source_location": "中華南路-南和路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.961212",
+    "longitude": "120.189156"
+  },
+  {
+    "id": "TNN_111",
+    "source_location": "濱南路-鯤鯓路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.9588",
+    "longitude": "120.183876"
+  },
+  {
+    "id": "TNN_112",
+    "source_location": "金華路-永華路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.98797",
+    "longitude": "120.192085"
+  },
+  {
+    "id": "TNN_113",
+    "source_location": "中華西路-新和路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.967249",
+    "longitude": "120.18389"
+  },
+  {
+    "id": "TNN_114",
+    "source_location": "中華南路-國民路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.9689",
+    "longitude": "120.209946"
+  },
+  {
+    "id": "TNN_115",
+    "source_location": "中華南路-德興路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.96194",
+    "longitude": "120.19253"
+  },
+  {
+    "id": "TNN_116",
+    "source_location": "明興路-明興路1312巷",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.923483",
+    "longitude": "120.18476"
+  },
+  {
+    "id": "TNN_117",
+    "source_location": "濱南路與喜樹路340巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.937895",
+    "longitude": "120.176"
+  },
+  {
+    "id": "TNN_118",
+    "source_location": "機場路與機場路495巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.941513",
+    "longitude": "120.21746"
+  },
+  {
+    "id": "TNN_119",
+    "source_location": "北門路段(火車站前圓環至青年路)",
+    "status": "pending",
+    "query": "台南市東區中西區北門路段",
+    "matched_location": "臺南市東區北門路一段和東門路一段交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_120",
+    "source_location": "中華西路與府前路口",
+    "status": "review",
+    "query": "台南市中西區中華西路與府前路口",
+    "matched_location": "臺南市中西區中華西路二段和中華西路二段５８０巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_121",
+    "source_location": "中華路與中山南路口",
+    "status": "verified",
+    "query": "台南市永康區中華路和中山南路交叉路口",
+    "matched_location": "臺南市永康區中山南路和中華路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.013437",
+    "longitude": "120.230725"
+  },
+  {
+    "id": "TNN_122",
+    "source_location": "中華東路與平實路(凱旋路)口",
+    "status": "verified",
+    "query": "台南市東區中華東路和平實路交叉路口",
+    "matched_location": "臺南市東區中華東路一段和平實路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.992729",
+    "longitude": "120.234119"
+  },
+  {
+    "id": "TNN_123",
+    "source_location": "一、市道182線27.2248公里至28.358公里處(往高雄)，速限50公里，取締項目：超速，偵測長度：1133.2公尺。\n二、市道182線28.3378公里至27.1907公里處(往關廟)，速限50公里，取締項目：超速，偵測長度：1147.1公尺。",
+    "status": "pending",
+    "query": "",
+    "matched_location": "",
+    "note": "No cached exact official match; further source verification required",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_124",
+    "source_location": "中山路與西華南街口",
+    "status": "verified",
+    "query": "台南市中西區中山路和西華南街交叉路口",
+    "matched_location": "臺南市中西區中山路和西華南街交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.995563",
+    "longitude": "120.209797"
+  },
+  {
+    "id": "TNN_125",
+    "source_location": "北區臺南轉運站前公園路周邊路段",
+    "status": "review",
+    "query": "台南市北區台南轉運站前公園路周邊路段",
+    "matched_location": "臺南市北區公園路和公園路４５１巷交叉路口",
+    "note": "Road segment requires verified endpoints, not a single search result",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_126",
+    "source_location": "中華路與中華一路口周邊路段(近兵仔市場)\n【中華路東側自門牌96號至204號、中華路西側自門牌145號至213號】",
+    "status": "review",
+    "query": "台南市永康區中華路和中華一路交叉路口",
+    "matched_location": "臺南市永康區中華二路和中華二路２０６巷交叉路口",
+    "note": "Road segment requires verified endpoints, not a single search result",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_127",
+    "source_location": "中華路與中正南路口",
+    "status": "verified",
+    "query": "台南市永康區中華路和中正南路交叉路口",
+    "matched_location": "臺南市永康區中正南路和中華路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.023534",
+    "longitude": "120.218190"
+  },
+  {
+    "id": "TNN_128",
+    "source_location": "東豐路與林森路口",
+    "status": "verified",
+    "query": "台南市北區東豐路和林森路交叉路口",
+    "matched_location": "臺南市北區東豐路和林森路三段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.002490",
+    "longitude": "120.224612"
+  },
+  {
+    "id": "TNN_129",
+    "source_location": "中華路與中央路口",
+    "status": "verified",
+    "query": "台南市永康區中華路和中央路交叉路口",
+    "matched_location": "臺南市永康區中華路和中央路(太平橋)交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.023397",
+    "longitude": "120.215888"
+  },
+  {
+    "id": "TNN_130",
+    "source_location": "中華西路二段與民權路口",
+    "status": "verified",
+    "query": "台南市中西區中華西路二段和民權路交叉路口",
+    "matched_location": "臺南市中西區中華西路二段和民權路四段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.998976",
+    "longitude": "120.186659"
+  },
+  {
+    "id": "TNN_131",
+    "source_location": "西門路與府前路口",
+    "status": "review",
+    "query": "台南市中西區西門路與府前路口",
+    "matched_location": "臺南市中西區友愛街和西門路二段交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_132",
+    "source_location": "海安路與公園南路口",
+    "status": "verified",
+    "query": "台南市北區海安路和公園南路交叉路口",
+    "matched_location": "臺南市北區公園南路和海安路三段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.003912",
+    "longitude": "120.200130"
+  },
+  {
+    "id": "TNN_133",
+    "source_location": "中華北路與文賢路口",
+    "status": "verified",
+    "query": "台南市北區中華北路和文賢路交叉路口",
+    "matched_location": "臺南市北區中華北路二段和文賢路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.018063",
+    "longitude": "120.193198"
+  },
+  {
+    "id": "TNN_134",
+    "source_location": "中華東路三段與崇明路口",
+    "status": "verified",
+    "query": "台南市東區中華東路三段和崇明路交叉路口",
+    "matched_location": "臺南市東區中華東路三段和崇明路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.974263",
+    "longitude": "120.223184"
+  },
+  {
+    "id": "TNN_135",
+    "source_location": "長榮路與臺一線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.31758",
+    "longitude": "120.33309"
+  },
+  {
+    "id": "TNN_136",
+    "source_location": "中華路與大橋三街口",
+    "status": "verified",
+    "query": "台南市永康區中華路和大橋交叉路口",
+    "matched_location": "臺南市永康區大橋三街和中華路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.018822",
+    "longitude": "120.225797"
+  },
+  {
+    "id": "TNN_137",
+    "source_location": "中正路與中山路口",
+    "status": "verified",
+    "query": "台南市新化區中正路和中山路交叉路口",
+    "matched_location": "臺南市新化區中山路和中正路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.035936",
+    "longitude": "120.308058"
+  },
+  {
+    "id": "TNN_138",
+    "source_location": "中山路與文德路口",
+    "status": "verified",
+    "query": "台南市仁德區中山路和文德路交叉路口",
+    "matched_location": "臺南市仁德區中山路和文德路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.972488",
+    "longitude": "120.248238"
+  },
+  {
+    "id": "TNN_139",
+    "source_location": "中華路與中華西街口",
+    "status": "verified",
+    "query": "台南市永康區中華路和中華西街交叉路口",
+    "matched_location": "臺南市永康區中華西街和中華路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.018276",
+    "longitude": "120.226766"
+  },
+  {
+    "id": "TNN_140",
+    "source_location": "東寧路與林森路口",
+    "status": "verified",
+    "query": "台南市東區東寧路和林森路交叉路口",
+    "matched_location": "臺南市東區東寧路和林森路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.991378",
+    "longitude": "120.223642"
+  },
+  {
+    "id": "TNN_141",
+    "source_location": "南門路與健康路口",
+    "status": "pending",
+    "query": "台南市中西區南區南門路和健康路交叉路口",
+    "matched_location": "臺南市中西區健康路一段和健康路一段３９０巷交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_142",
+    "source_location": "西門路與健康路口",
+    "status": "pending",
+    "query": "台南市中西區南區西門路和健康路交叉路口",
+    "matched_location": "臺南市中西區南門路和開山路交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_143",
+    "source_location": "開元路與長榮路口",
+    "status": "verified",
+    "query": "台南市北區開元路和長榮路交叉路口",
+    "matched_location": "臺南市北區長榮路四段和開元路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.007718",
+    "longitude": "120.220876"
+  },
+  {
+    "id": "TNN_144",
+    "source_location": "公園路與公園南路口",
+    "status": "verified",
+    "query": "台南市北區公園路和公園南路交叉路口",
+    "matched_location": "臺南市北區公園南路和公園路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.001011",
+    "longitude": "120.208731"
+  },
+  {
+    "id": "TNN_145",
+    "source_location": "中華北路與觀海橋路口",
+    "status": "review",
+    "query": "台南市北區中華北路和觀海橋交叉路口",
+    "matched_location": "臺南市北區中華北路二段和中華北路二段６２巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_146",
+    "source_location": "和緯路與海安路口",
+    "status": "verified",
+    "query": "台南市北區和緯路和海安路交叉路口",
+    "matched_location": "臺南市北區和緯路三段和海安路三段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.011680",
+    "longitude": "120.200582"
+  },
+  {
+    "id": "TNN_147",
+    "source_location": "高鐵臺南站U型車道",
+    "status": "pending",
+    "query": "台南市歸仁區高鐵台南站U型車道",
+    "matched_location": "臺南市歸仁區高鐵十路和智發一街交叉路口",
+    "note": "No auditable exact NLSC match",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_148",
+    "source_location": "中華西路與永華路口",
+    "status": "verified",
+    "query": "台南市安平區中華西路和永華路交叉路口",
+    "matched_location": "臺南市安平區中華西路二段和永華路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.988999",
+    "longitude": "120.186865"
+  },
+  {
+    "id": "TNN_149",
+    "source_location": "開元路與林森路口",
+    "status": "verified",
+    "query": "台南市北區開元路和林森路交叉路口",
+    "matched_location": "臺南市北區林森路三段和開元路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.008938",
+    "longitude": "120.222966"
+  },
+  {
+    "id": "TNN_150",
+    "source_location": "東門路與林森路口",
+    "status": "verified",
+    "query": "台南市東區東門路和林森路交叉路口",
+    "matched_location": "臺南市東區東門路二段和林森路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.985565",
+    "longitude": "120.222241"
+  },
+  {
+    "id": "TNN_151",
+    "source_location": "近復興路與高速二街口",
+    "status": "review",
+    "query": "台南市永康區近復興路和高速二街交叉路口",
+    "matched_location": "臺南市永康區東橋七路和東橋二街交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_152",
+    "source_location": "臺一線與新港社大道",
+    "status": "review",
+    "query": "台南市新市區台一線和新港社大道交叉路口",
+    "matched_location": "臺南市新市區看西路和樹谷大道交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_153",
+    "source_location": "臺19甲線(復興路)與西拉雅大道",
+    "status": "review",
+    "query": "台南市新市區台19甲線和西拉雅大道交叉路口",
+    "matched_location": "臺南市新市區新港社大道和新港社大道１２０巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_154",
+    "source_location": "中成路與慈音街路口",
+    "status": "verified",
+    "query": "台南市中西區中成路和慈音街交叉路口",
+    "matched_location": "臺南市中西區中成路和慈音街交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.997011",
+    "longitude": "120.205106"
+  },
+  {
+    "id": "TNN_155",
+    "source_location": "公園路1092巷與公園路1074巷17弄路口",
+    "status": "verified",
+    "query": "台南市北區公園路1092巷和公園路1074巷17弄交叉路口",
+    "matched_location": "臺南市北區公園路１０９２巷和公園路１０７４巷１７弄交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.018795",
+    "longitude": "120.216695"
+  },
+  {
+    "id": "TNN_156",
+    "source_location": "中華東路二段41巷與富農街二段路口",
+    "status": "verified",
+    "query": "台南市東區中華東路二段41巷和富農街二段交叉路口",
+    "matched_location": "臺南市東區中華東路二段４１巷和富農街二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.987354",
+    "longitude": "120.235603"
+  },
+  {
+    "id": "TNN_157",
+    "source_location": "西門路和公園南路口",
+    "status": "verified",
+    "query": "台南市北區西門路和公園南路口",
+    "matched_location": "臺南市北區公園南路和西門路三段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.002574",
+    "longitude": "120.203386"
+  },
+  {
+    "id": "TNN_158",
+    "source_location": "西門路和和緯路口",
+    "status": "verified",
+    "query": "台南市北區西門路和和緯路口",
+    "matched_location": "臺南市北區西門路四段和和緯路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.011477",
+    "longitude": "120.208611"
+  },
+  {
+    "id": "TNN_159",
+    "source_location": "公園路和北安路口",
+    "status": "verified",
+    "query": "台南市北區公園路和北安路交叉路口",
+    "matched_location": "臺南市北區公園路和北安路一段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.014741",
+    "longitude": "120.213109"
+  },
+  {
+    "id": "TNN_160",
+    "source_location": "中華北路和和緯路口",
+    "status": "verified",
+    "query": "台南市北區中華北路和和緯路交叉路口",
+    "matched_location": "臺南市北區中華北路一段和和緯路四段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.006885",
+    "longitude": "120.186310"
+  },
+  {
+    "id": "TNN_161",
+    "source_location": "安平區永華路二段和建平路口",
+    "status": "verified",
+    "query": "台南市安平區永華路二段和建平路交叉路口",
+    "matched_location": "臺南市安平區永華路二段和建平路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.989681",
+    "longitude": "120.182462"
+  },
+  {
+    "id": "TNN_162",
+    "source_location": "東區林森路和崇善路口",
+    "status": "verified",
+    "query": "台南市東區林森路和崇善路口",
+    "matched_location": "臺南市東區林森路一段和崇善路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.983377",
+    "longitude": "120.220011"
+  },
+  {
+    "id": "TNN_163",
+    "source_location": "東區東門路和崇學路口",
+    "status": "verified",
+    "query": "台南市東區東門路和崇學路口",
+    "matched_location": "臺南市東區東門路二段和崇學路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.983274",
+    "longitude": "120.226497"
+  },
+  {
+    "id": "TNN_164",
+    "source_location": "中山路與中正路三段路口",
+    "status": "verified",
+    "query": "台南市仁德區中山路和中正路三段交叉路口",
+    "matched_location": "臺南市仁德區中山路和中正路三段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.971655",
+    "longitude": "120.251646"
+  },
+  {
+    "id": "TNN_165",
+    "source_location": "崑大路與大灣路口",
+    "status": "verified",
+    "query": "台南市永康區崑大路和大灣路交叉路口",
+    "matched_location": "臺南市永康區大灣路和崑大路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.998651",
+    "longitude": "120.250668"
+  },
+  {
+    "id": "TNN_166",
+    "source_location": "中正北路與王行路口",
+    "status": "verified",
+    "query": "台南市永康區中正北路和王行路交叉路口",
+    "matched_location": "臺南市永康區中正北路和王行路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.053705",
+    "longitude": "120.271334"
+  },
+  {
+    "id": "TNN_167",
+    "source_location": "樹谷大道與紫楝路(王甲路)口",
+    "status": "review",
+    "query": "台南市新市區樹谷大道與紫楝路口",
+    "matched_location": "臺南市新市區西拉雅大道和西拉雅大道(西拉雅大橋)交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_168",
+    "source_location": "中正路66巷與建國路78巷口",
+    "status": "verified",
+    "query": "台南市善化區中正路66巷和建國路78巷交叉路口",
+    "matched_location": "臺南市善化區中正路６６巷和建國路７８巷交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.120541",
+    "longitude": "120.296182"
+  },
+  {
+    "id": "TNN_169",
+    "source_location": "西門路與民權路口",
+    "status": "verified",
+    "query": "台南市中西區西門路與民權路口",
+    "matched_location": "臺南市中西區民權路三段和西門路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.996080",
+    "longitude": "120.199542"
+  },
+  {
+    "id": "TNN_170",
+    "source_location": "金華路與大成路口",
+    "status": "verified",
+    "query": "台南市南區金華路與大成路口",
+    "matched_location": "臺南市南區大成路二段和金華路一段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.974906",
+    "longitude": "120.190968"
+  },
+  {
+    "id": "TNN_171",
+    "source_location": "東豐路與長榮路口",
+    "status": "verified",
+    "query": "台南市北區東豐路和長榮路交叉路口",
+    "matched_location": "臺南市北區東豐路和長榮路四段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.002723",
+    "longitude": "120.222416"
+  },
+  {
+    "id": "TNN_172",
+    "source_location": "公園路與和緯路",
+    "status": "verified",
+    "query": "台南市北區公園路和和緯路交叉路口",
+    "matched_location": "臺南市北區公園路和和緯路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.010675",
+    "longitude": "120.210830"
+  },
+  {
+    "id": "TNN_173",
+    "source_location": "小東路與勝利路口",
+    "status": "verified",
+    "query": "台南市北區小東路和勝利路交叉路口",
+    "matched_location": "臺南市北區小東路和勝利路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.001033",
+    "longitude": "120.218553"
+  },
+  {
+    "id": "TNN_174",
+    "source_location": "西門路與北安路口",
+    "status": "verified",
+    "query": "台南市北區西門路與北安路口",
+    "matched_location": "臺南市北區北安路一段和西門路四段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.016354",
+    "longitude": "120.210661"
+  },
+  {
+    "id": "TNN_175",
+    "source_location": "復興路與高速一街二段口",
+    "status": "verified",
+    "query": "台南市永康區復興路和高速一街二段交叉路口",
+    "matched_location": "臺南市永康區高速一街二段和復興路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.998622",
+    "longitude": "120.248483"
+  },
+  {
+    "id": "TNN_176",
+    "source_location": "中正北路與永安路口",
+    "status": "verified",
+    "query": "台南市永康區中正北路和永安路交叉路口",
+    "matched_location": "臺南市永康區中正北路和永安路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.041805",
+    "longitude": "120.246546"
+  },
+  {
+    "id": "TNN_177",
+    "source_location": "永安路與仁愛街口",
+    "status": "verified",
+    "query": "台南市永康區永安路和仁愛街交叉路口",
+    "matched_location": "臺南市永康區仁愛街和永安路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.049103",
+    "longitude": "120.241402"
+  },
+  {
+    "id": "TNN_178",
+    "source_location": "中正南(北)路與中正路口",
+    "status": "verified",
+    "query": "台南市永康區中正南路和中正路交叉路口",
+    "matched_location": "臺南市永康區中正南路和中正路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.041174",
+    "longitude": "120.237446"
+  },
+  {
+    "id": "TNN_179",
+    "source_location": "大成路與國民路口",
+    "status": "verified",
+    "query": "台南市南區大成路和國民路交叉路口",
+    "matched_location": "臺南市南區大成路一段和國民路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.975224",
+    "longitude": "120.203859"
+  },
+  {
+    "id": "TNN_180",
+    "source_location": "金華路與健康路口",
+    "status": "verified",
+    "query": "台南市南區金華路和健康路交叉路口",
+    "matched_location": "臺南市南區金華路二段和健康路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.981510",
+    "longitude": "120.191504"
+  },
+  {
+    "id": "TNN_181",
+    "source_location": "中華西路與新興路口",
+    "status": "verified",
+    "query": "台南市南區中華西路和新興路交叉路口",
+    "matched_location": "臺南市南區中華西路一段和新興路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.973244",
+    "longitude": "120.183849"
+  },
+  {
+    "id": "TNN_182",
+    "source_location": "長和路與永安橋路口",
+    "status": "review",
+    "query": "台南市安南區長和路與永安橋路口",
+    "matched_location": "臺南市安南區長和路三段１３３巷和安和路四段５３７巷３７弄交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_183",
+    "source_location": "北安路與怡安路口",
+    "status": "verified",
+    "query": "台南市安南區北安路和怡安路交叉路口",
+    "matched_location": "臺南市安南區北安路三段和怡安路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.042830",
+    "longitude": "120.203335"
+  },
+  {
+    "id": "TNN_184",
+    "source_location": "怡安路與長溪路口",
+    "status": "verified",
+    "query": "台南市安南區怡安路和長溪路交叉路口",
+    "matched_location": "臺南市安南區怡安路一段和長溪路一段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.042707",
+    "longitude": "120.203950"
+  },
+  {
+    "id": "TNN_185",
+    "source_location": "東門路與自由路口",
+    "status": "verified",
+    "query": "台南市東區東門路與自由路口",
+    "matched_location": "臺南市東區自由路三段和東門路三段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.975840",
+    "longitude": "120.237384"
+  },
+  {
+    "id": "TNN_186",
+    "source_location": "大同路與國民路口",
+    "status": "review",
+    "query": "台南市東區大同路和國民路交叉路口",
+    "matched_location": "臺南市東區大同路二段６１巷和立德十一路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_187",
+    "source_location": "小東路(成大醫院門診大樓前公車停靠站周邊)",
+    "status": "pending",
+    "query": "台南市北區小東路",
+    "matched_location": "臺南市東區小東路和小東路２５８巷交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_188",
+    "source_location": "西門路(藍晒圖文創園區前公車停靠站周邊)",
+    "status": "review",
+    "query": "台南市南區西門路",
+    "matched_location": "臺南市南區大成里３鄰西門路一段２９０號",
+    "note": "NLSC matched a road but not an exact house number or intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_189",
+    "source_location": "歸仁圓環（與中山路段交織之行人穿越道）",
+    "status": "review",
+    "query": "台南市歸仁區歸仁圓環",
+    "matched_location": "臺南市歸仁區歸仁十八路和歸仁十五路交叉路口",
+    "note": "Road segment requires verified endpoints, not a single search result",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_190",
+    "source_location": "歸仁區站區北路(高鐵臺南站3號出口前)",
+    "status": "pending",
+    "query": "台南市歸仁區站區北路",
+    "matched_location": "臺南市歸仁區信義北路和信義南路交叉路口",
+    "note": "No auditable exact NLSC match",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TNN_191",
+    "source_location": "永華路與夏林路口",
+    "status": "verified",
+    "query": "台南市南區永華路和夏林路交叉路口",
+    "matched_location": "臺南市南區永華路一段和夏林路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.987541",
+    "longitude": "120.194930"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2cd5d6611686d374",
+    "source_location": "長榮路與三興街口172線20.05公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.319435",
+    "longitude": "120.300354"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3804345cd49f43c4",
+    "source_location": "南科北路與環西路二段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.121284",
+    "longitude": "120.272125"
+  },
+  {
+    "id": "OFF_NPA_SPEED_62065545f7217b73",
+    "source_location": "環西路二段與南科七路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.109247",
+    "longitude": "120.27259"
+  },
+  {
+    "id": "OFF_NPA_SPEED_50f1c759b0e40790",
+    "source_location": "南科北路與南科九路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.117811",
+    "longitude": "120.273506"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4f64c1922090dc4c",
+    "source_location": "南科北路與南科九路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.117603",
+    "longitude": "120.273605"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2bcc5e3cb00069a6",
+    "source_location": "南科北路與南科八路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.114704",
+    "longitude": "120.27492"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d85faf57871a9ff9",
+    "source_location": "南科北路與南科七路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.110853",
+    "longitude": "120.27672"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e39527f47f95f359",
+    "source_location": "環東路二段與南科九路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.119776",
+    "longitude": "120.27739"
+  },
+  {
+    "id": "OFF_NPA_SPEED_71d856c16a44da70",
+    "source_location": "南科七路與環東路二段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.112717",
+    "longitude": "120.28151"
+  },
+  {
+    "id": "OFF_NPA_SPEED_35e17855d5699f87",
+    "source_location": "南科七路與三抱竹路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.090631",
+    "longitude": "120.282555"
+  },
+  {
+    "id": "OFF_NPA_SPEED_459957885288c994",
+    "source_location": "西拉雅大道與大順六路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.104445",
+    "longitude": "120.28986"
+  },
+  {
+    "id": "OFF_NPA_SPEED_320e1d0c25b49c70",
+    "source_location": "南科三路與道爺路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.093756",
+    "longitude": "120.26776"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8753b8b4fc075a7e",
+    "source_location": "新港社大道(橋上雙向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.082232",
+    "longitude": "120.278786"
+  },
+  {
+    "id": "OFF_NPA_SPEED_76b959955eb455df",
+    "source_location": "西拉雅大道與南科南北路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.102247",
+    "longitude": "120.28029"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a8960198d049d2c7",
+    "source_location": "西拉雅大道與南科南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.102236",
+    "longitude": "120.2803"
+  },
+  {
+    "id": "OFF_NPA_SPEED_479c3e40f1e07eee",
+    "source_location": "南科南路與南科三路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.098495",
+    "longitude": "120.28104"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c3dd97153e381b51",
+    "source_location": "南科南路與環西路一段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.090643",
+    "longitude": "120.28252"
+  },
+  {
+    "id": "OFF_NPA_SPEED_da9a5109b0f2bdf0",
+    "source_location": "南科南路與環西路一段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.090633",
+    "longitude": "120.282524"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b4319f9e4713796b",
+    "source_location": "南科南路與新港社高架橋前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.088713",
+    "longitude": "120.28282"
+  },
+  {
+    "id": "OFF_NPA_SPEED_49218b49c3703ea9",
+    "source_location": "西拉雅大道與環東路二段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.103241",
+    "longitude": "120.284904"
+  },
+  {
+    "id": "OFF_NPA_SPEED_59288a671aeb1724",
+    "source_location": "大順七路與大順二路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.101562",
+    "longitude": "120.2877"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b2d708880c7bed8d",
+    "source_location": "178線7.9公里與南134線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.094667",
+    "longitude": "120.22924"
+  },
+  {
+    "id": "OFF_NPA_SPEED_beb9e0c8ee8f8d22",
+    "source_location": "快速道路86線西向3.9K處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.927332",
+    "longitude": "120.21165"
+  },
+  {
+    "id": "OFF_NPA_SPEED_96b3083e785fc61d",
+    "source_location": "市道182線27.2248公里至28.358公里處(往高雄)；市道182線28.3378公里至27.1907公里處(往關廟)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.950447",
+    "longitude": "120.38326"
+  },
+  {
+    "id": "OFF_NPA_SPEED_56aadb1137e15c13",
+    "source_location": "182市道28.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.929552",
+    "longitude": "120.42066"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b9ac7b545d2583d6",
+    "source_location": "永大路與中山北路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.027317",
+    "longitude": "120.26064"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5abe7b8ad108b83e",
+    "source_location": "林森路後甲國中前-近東和路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.99815",
+    "longitude": "120.22442"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d8c4ee33ee072659",
+    "source_location": "北安路4段548巷近長和街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.067614",
+    "longitude": "120.21477"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5467db349470faba",
+    "source_location": "近安北路與洲安一街路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.996902",
+    "longitude": "120.145996"
+  }
+]

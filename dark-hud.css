@@ -1,0 +1,719 @@
+/* ==============================================================
+   奇蹟77 — Dark HUD / 交通雷達科技主題 (2026-12-20)
+   Loaded last on all pages to override light legacy styles cleanly.
+   ============================================================== */
+
+:root {
+  --hud-bg: #050a14;
+  --hud-surface: rgba(11, 22, 40, 0.88);
+  --hud-surface-solid: #0b1628;
+  --hud-surface-elev: #10203a;
+  --hud-sidebar: #040914;
+  --hud-border: rgba(56, 189, 248, 0.16);
+  --hud-border-strong: rgba(56, 189, 248, 0.36);
+  --hud-cyan: #38bdf8;
+  --hud-cyan-dim: #0284c7;
+  --hud-amber: #fbbf24;
+  --hud-emerald: #34d399;
+  --hud-rose: #fb7185;
+  --hud-text: #e6eef8;
+  --hud-text-muted: #94a9c4;
+  --hud-text-dim: #6f86a6;
+  --hud-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+  --hud-glow-cyan: 0 0 22px rgba(56, 189, 248, 0.16);
+  --hud-glow-amber: 0 0 18px rgba(251, 191, 36, 0.18);
+  color-scheme: dark;
+}
+
+/* ==================== 全域背景（雷達細格線 + 環境光） ==================== */
+body {
+  background-color: var(--hud-bg) !important;
+  background-image:
+    radial-gradient(960px 520px at 86% -6%, rgba(56, 189, 248, 0.13), transparent 62%),
+    radial-gradient(760px 440px at 14% 8%, rgba(251, 191, 36, 0.06), transparent 58%),
+    linear-gradient(rgba(56, 189, 248, 0.032) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.032) 1px, transparent 1px) !important;
+  background-size: auto, auto, 44px 44px, 44px 44px !important;
+  background-attachment: fixed !important;
+  color: var(--hud-text) !important;
+}
+
+a {
+  color: var(--hud-cyan);
+}
+a:hover {
+  color: #7dd3fc;
+}
+
+code, pre {
+  background: rgba(56, 189, 248, 0.1);
+  color: #bae6fd;
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  border-radius: 5px;
+  padding: 1px 6px;
+}
+
+/* ==================== 側邊導覽欄 ==================== */
+.sidebar {
+  background: linear-gradient(180deg, #030711 0%, #050d1d 60%, #071226 100%) !important;
+  border-right: 1px solid rgba(56, 189, 248, 0.18) !important;
+  box-shadow: 6px 0 32px rgba(0, 0, 0, 0.52) !important;
+}
+.sidebar .logo {
+  border-bottom: 1px solid rgba(56, 189, 248, 0.14) !important;
+}
+.sidebar .logo h2 {
+  color: var(--hud-amber) !important;
+  text-shadow: 0 0 18px rgba(251, 191, 36, 0.35) !important;
+}
+.sidebar .logo h2::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--hud-cyan);
+  box-shadow: 0 0 10px var(--hud-cyan), 0 0 20px rgba(56, 189, 248, 0.65);
+}
+.sidebar .logo p {
+  color: #7dd3fc !important;
+  font-family: var(--font-mono);
+  font-size: 0.76rem !important;
+  letter-spacing: 0.8px !important;
+}
+.sidebar a {
+  color: #9cb0cb !important;
+  border: 1px solid transparent;
+}
+.sidebar a:hover {
+  background: rgba(56, 189, 248, 0.1) !important;
+  border-color: rgba(56, 189, 248, 0.22);
+  color: #ffffff !important;
+}
+.sidebar a.active {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.22) 0%, rgba(14, 165, 233, 0.08) 100%) !important;
+  border: 1px solid rgba(56, 189, 248, 0.42) !important;
+  border-left: 3px solid var(--hud-cyan) !important;
+  color: #f8fafc !important;
+  box-shadow: var(--hud-glow-cyan) !important;
+}
+.site-find {
+  background: rgba(56, 189, 248, 0.08) !important;
+  border: 1px solid rgba(56, 189, 248, 0.28) !important;
+  color: #e0f2fe !important;
+  font-family: var(--font-main);
+}
+.site-find:hover {
+  background: rgba(56, 189, 248, 0.18) !important;
+  border-color: rgba(56, 189, 248, 0.5) !important;
+}
+
+/* ==================== 頂部膠囊資訊條 & 頁首 ==================== */
+.site-sync-note {
+  background: rgba(11, 22, 40, 0.82) !important;
+  border: 1px solid rgba(56, 189, 248, 0.24) !important;
+  color: var(--hud-text-muted) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28) !important;
+}
+.site-sync-note a {
+  color: var(--hud-cyan) !important;
+}
+
+.header-top {
+  background: linear-gradient(135deg, rgba(11, 22, 40, 0.94), rgba(15, 31, 58, 0.88)) !important;
+  border: 1px solid var(--hud-border) !important;
+  border-left: 4px solid var(--hud-cyan) !important;
+  box-shadow: var(--hud-shadow) !important;
+}
+.header-top h1 {
+  color: #f8fafc !important;
+}
+.header-top .eyebrow {
+  color: var(--hud-amber) !important;
+}
+.team-badge {
+  background: rgba(56, 189, 248, 0.14) !important;
+  color: #bae6fd !important;
+  border: 1px solid rgba(56, 189, 248, 0.35) !important;
+}
+
+/* ==================== 通用玻璃卡片 & 架構面板 ==================== */
+.card,
+.arch-panel,
+.arch-note,
+.notice,
+.stat-card,
+.kpi-card,
+.filter-panel,
+.map-sidebar,
+.result-panel,
+.trip-panel,
+.coverage-panel {
+  background: var(--hud-surface) !important;
+  border: 1px solid var(--hud-border) !important;
+  color: var(--hud-text) !important;
+  box-shadow: var(--hud-shadow) !important;
+  backdrop-filter: blur(12px);
+}
+.card:hover,
+.arch-panel:hover {
+  border-color: var(--hud-border-strong) !important;
+}
+.card h2, .card h3, .card h4,
+.arch-panel h2, .arch-note h3,
+.main-content h1, .main-content h2, .main-content h3, .main-content h4 {
+  color: #f1f7ff !important;
+}
+.card h3 {
+  border-bottom-color: rgba(56, 189, 248, 0.16) !important;
+}
+.card p, .card li, .arch-note p, .arch-panel-head p, .arch-intro, .arch-context, .trip-footnote, .member-caption, .meta {
+  color: var(--hud-text-muted) !important;
+}
+.notice {
+  border-left: 4px solid var(--hud-amber) !important;
+  background: rgba(251, 191, 36, 0.08) !important;
+  color: #fde68a !important;
+}
+.notice b {
+  color: var(--hud-amber) !important;
+}
+
+/* ==================== 首頁 Hero / 雷達指標卡 ==================== */
+.trip-hero {
+  background:
+    radial-gradient(520px 320px at 88% 22%, rgba(56, 189, 248, 0.22), transparent 62%),
+    radial-gradient(400px 260px at 14% 88%, rgba(251, 191, 36, 0.14), transparent 60%),
+    linear-gradient(135deg, #061224 0%, #0b2242 62%, #071930 100%) !important;
+  border: 1px solid rgba(56, 189, 248, 0.34) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.5), var(--hud-glow-cyan) !important;
+}
+.trip-hero h1 {
+  color: #ffffff !important;
+  text-shadow: 0 2px 22px rgba(56, 189, 248, 0.25);
+}
+.trip-eyebrow {
+  color: var(--hud-cyan) !important;
+  letter-spacing: 2px !important;
+}
+.trip-hero-stat strong { color: #f1f7ff !important; text-shadow: none !important; }
+.trip-hero-stat span, .trip-hero-stat small { color: #cbdbea !important; }
+
+/* ==================== 首頁三欄支柱 & 特色卡 ==================== */
+.pillar-card {
+  background: rgba(8, 17, 34, 0.86) !important;
+  border: 1px solid rgba(56, 189, 248, 0.16) !important;
+  border-top: 3px solid var(--hud-cyan) !important;
+}
+.pillar-card.pillar-teal { border-top-color: var(--hud-emerald) !important; }
+.pillar-card.pillar-rose { border-top-color: var(--hud-rose) !important; }
+.pillar-card h4 { color: #f8fafc !important; }
+.pillar-card p { color: #b6c8e0 !important; }
+
+.feature-tile {
+  background: rgba(11, 22, 40, 0.9) !important;
+  border: 1px solid rgba(56, 189, 248, 0.2) !important;
+  box-shadow: var(--hud-shadow) !important;
+}
+.feature-tile.tile-navy {
+  background: linear-gradient(145deg, rgba(6, 33, 66, 0.96), rgba(8, 52, 84, 0.88)) !important;
+  border-color: rgba(56, 189, 248, 0.42) !important;
+}
+.feature-tile.tile-slate {
+  background: rgba(11, 22, 40, 0.9) !important;
+  border-top: 3px solid var(--hud-cyan) !important;
+}
+.feature-tile.tile-amber {
+  background: linear-gradient(145deg, rgba(35, 25, 8, 0.92), rgba(20, 18, 14, 0.92)) !important;
+  border-color: rgba(251, 191, 36, 0.34) !important;
+  border-top: 3px solid var(--hud-amber) !important;
+}
+.feature-tile h3 {
+  color: #f8fafc !important;
+  border-bottom-color: rgba(148, 163, 184, 0.2) !important;
+}
+.feature-tile p, .feature-tile ul, .feature-tile li {
+  color: #c6d6ea !important;
+}
+.feature-tile a { color: var(--hud-cyan) !important; }
+
+.workflow-cta a {
+  background: linear-gradient(135deg, #0284c7, #38bdf8) !important;
+  color: #031020 !important;
+  font-weight: 800 !important;
+}
+.workflow-cta a:hover {
+  filter: brightness(1.08);
+}
+
+/* ==================== 表格系統 ==================== */
+.site-info-table,
+.table-wrap,
+.arch-table-wrap {
+  border: 1px solid rgba(56, 189, 248, 0.16) !important;
+  border-radius: 12px;
+  background: rgba(6, 14, 28, 0.72);
+}
+table {
+  color: var(--hud-text) !important;
+}
+table th,
+.site-info-table th,
+.arch-table th {
+  background: #0d1f3a !important;
+  color: #7dd3fc !important;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.24) !important;
+}
+table td,
+.site-info-table td,
+.arch-table td {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12) !important;
+  color: #dce7f5 !important;
+}
+table tbody tr:hover,
+.site-info-table tbody tr:hover {
+  background: rgba(56, 189, 248, 0.08) !important;
+}
+
+/* ==================== 表單 / 篩選器 / 按鈕 ==================== */
+input,
+select,
+textarea,
+.result-search,
+#point-state,
+.filter select,
+.filter input,
+.insights-form select,
+.insights-form textarea,
+.insights-controls input,
+#admin-activation-code {
+  background: #071226 !important;
+  color: #f1f7ff !important;
+  border: 1px solid rgba(56, 189, 248, 0.28) !important;
+}
+input::placeholder, textarea::placeholder {
+  color: #6b82a3 !important;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--hud-cyan) !important;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18) !important;
+}
+.query-tools button,
+.result-action,
+.refresh,
+.arch-download,
+#results-prev,
+#results-next {
+  background: rgba(56, 189, 248, 0.12) !important;
+  color: #e0f2fe !important;
+  border: 1px solid rgba(56, 189, 248, 0.32) !important;
+  border-radius: 8px;
+}
+.query-tools button:hover,
+.result-action:hover,
+.refresh:hover,
+.arch-download:hover {
+  background: rgba(56, 189, 248, 0.24) !important;
+  color: #ffffff !important;
+}
+.result-action[aria-pressed=true] {
+  background: rgba(251, 191, 36, 0.2) !important;
+  border-color: rgba(251, 191, 36, 0.55) !important;
+  color: var(--hud-amber) !important;
+}
+.trip-primary,
+.insights-primary {
+  background: linear-gradient(135deg, #0284c7, #38bdf8) !important;
+  color: #031020 !important;
+  font-weight: 800 !important;
+  border: 0 !important;
+}
+
+/* ==================== 地圖頁面細節 ==================== */
+#map {
+  border: 1px solid rgba(56, 189, 248, 0.35) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.52), var(--hud-glow-cyan) !important;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #0b1628 !important;
+  color: #e6eef8 !important;
+  border: 1px solid rgba(56, 189, 248, 0.32) !important;
+}
+.leaflet-popup-content a {
+  color: var(--hud-cyan) !important;
+}
+.county-coverage button {
+  background: rgba(8, 18, 36, 0.88) !important;
+  border: 1px solid rgba(56, 189, 248, 0.18) !important;
+  color: var(--hud-text) !important;
+}
+.county-coverage button:hover,
+.county-coverage button[aria-pressed="true"] {
+  background: rgba(56, 189, 248, 0.2) !important;
+  border-color: var(--hud-cyan) !important;
+}
+.coordinate-state {
+  background: rgba(52, 211, 153, 0.14) !important;
+  color: var(--hud-emerald) !important;
+  border: 1px solid rgba(52, 211, 153, 0.32) !important;
+}
+.coordinate-state.pending {
+  background: rgba(251, 191, 36, 0.14) !important;
+  color: var(--hud-amber) !important;
+  border: 1px solid rgba(251, 191, 36, 0.32) !important;
+}
+
+/* ==================== 架構圖：維持清爽淺色底框以保 SVG 文字可讀 ==================== */
+.arch-panel-head {
+  border-bottom-color: rgba(56, 189, 248, 0.16) !important;
+}
+.arch-diagram {
+  background: #f8fafc !important;
+  padding: 16px;
+  border-top: 1px solid rgba(56, 189, 248, 0.18);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.18);
+}
+.arch-caption {
+  background: rgba(7, 17, 34, 0.9) !important;
+  border-top-color: rgba(56, 189, 248, 0.16) !important;
+  color: var(--hud-text-muted) !important;
+}
+.arch-region {
+  background: rgba(56, 189, 248, 0.12) !important;
+  border-color: rgba(56, 189, 248, 0.35) !important;
+  color: #bae6fd !important;
+}
+
+/* ==================== Dialog / 會員 / 隱私提示 / 助理 ==================== */
+#site-jump,
+.member-dialog,
+.activity-notice {
+  background: #0a1527 !important;
+  color: var(--hud-text) !important;
+  border: 1px solid rgba(56, 189, 248, 0.36) !important;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.72), var(--hud-glow-cyan) !important;
+}
+#site-jump button,
+.member-close {
+  background: rgba(56, 189, 248, 0.14) !important;
+  color: #e0f2fe !important;
+}
+#site-jump a {
+  color: #bae6fd !important;
+  border-bottom-color: rgba(148, 163, 184, 0.14) !important;
+}
+#site-jump a:hover, #site-jump a:focus {
+  background: rgba(56, 189, 248, 0.14) !important;
+  color: #ffffff !important;
+}
+.member-demo {
+  background: rgba(56, 189, 248, 0.1) !important;
+  border-color: rgba(56, 189, 248, 0.3) !important;
+  color: #dbeafe !important;
+}
+.member-demo code { color: var(--hud-amber) !important; }
+#auth-account-role {
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+.activity-notice button {
+  background: linear-gradient(135deg, #0284c7, #38bdf8) !important;
+  color: #031020 !important;
+  border: 0 !important;
+  font-weight: 700;
+}
+.activity-notice button:last-child {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #e2e8f0 !important;
+  border: 1px solid rgba(148, 163, 184, 0.25) !important;
+}
+.insights-tools {
+  border-top-color: rgba(56, 189, 248, 0.16) !important;
+}
+.insights-tools button {
+  color: var(--hud-text-muted) !important;
+}
+.insights-kpis > div {
+  background: rgba(56, 189, 248, 0.1) !important;
+  border: 1px solid rgba(56, 189, 248, 0.24) !important;
+}
+.insights-kpis strong {
+  color: var(--hud-cyan) !important;
+}
+.trip-message {
+  background: rgba(8, 18, 36, 0.8) !important;
+  border: 1px solid rgba(56, 189, 248, 0.2) !important;
+  color: #cbd5e1 !important;
+}
+
+/* ==================== 捲軸美化 ==================== */
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: #050a14; }
+::-webkit-scrollbar-thumb { background: #1e3557; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #2c4e7d; }
+
+/* ==================== 修正內嵌淺色區塊與高對比覆寫 (2026-12-20e) ==================== */
+/* map.html: 22 縣市展開面板 & 內部按鈕 */
+.coverage-summary {
+  background: rgba(8, 18, 36, 0.92) !important;
+  border: 1px solid rgba(56, 189, 248, 0.24) !important;
+  color: var(--hud-text) !important;
+  border-radius: 10px !important;
+}
+.coverage-summary summary {
+  color: var(--hud-cyan) !important;
+}
+.coverage-summary .result-hint {
+  color: var(--hud-text-muted) !important;
+}
+.coverage-grid button {
+  background: rgba(11, 22, 40, 0.92) !important;
+  border: 1px solid rgba(56, 189, 248, 0.2) !important;
+  color: var(--hud-text) !important;
+  border-radius: 8px !important;
+}
+.coverage-grid button strong {
+  color: #f1f7ff !important;
+}
+.coverage-grid button small {
+  color: var(--hud-text-muted) !important;
+}
+.coverage-grid button:hover,
+.coverage-grid button[aria-pressed="true"] {
+  background: rgba(56, 189, 248, 0.2) !important;
+  border-color: var(--hud-cyan) !important;
+}
+
+/* map.html: 篩選標籤、查詢結果狀態框、表格次要文字 */
+label[style*="color: #555"],
+label[style*="color:#555"] {
+  color: #b7cae2 !important;
+  font-weight: 600 !important;
+}
+.card div[style*="background: #f8f9fa"],
+.card div[style*="background:#f8f9fa"],
+.main-content div[style*="background: #f8f9fa"],
+.main-content div[style*="background:#f8f9fa"] {
+  background: rgba(8, 18, 36, 0.88) !important;
+  border-color: rgba(56, 189, 248, 0.22) !important;
+  color: var(--hud-text) !important;
+}
+.card div[style*="background: #f8f9fa"] *,
+.main-content div[style*="background: #f8f9fa"] * {
+  color: #d6e4f5 !important;
+}
+.card div[style*="background: #f8f9fa"] h3,
+.card div[style*="background: #f8f9fa"] h4,
+.main-content div[style*="background: #f8f9fa"] h3,
+.main-content div[style*="background: #f8f9fa"] h4,
+.main-content div[style*="background: #f8f9fa"] strong,
+.main-content div[style*="background: #f8f9fa"] b {
+  color: #f8fafc !important;
+}
+.result-table small,
+.result-hint,
+.result-page {
+  color: var(--hud-text-muted) !important;
+}
+.result-page button {
+  background: rgba(56, 189, 248, 0.12) !important;
+  border-color: rgba(56, 189, 248, 0.3) !important;
+  color: #e0f2fe !important;
+}
+.result-page button:disabled {
+  opacity: 0.45;
+  color: #6b82a3 !important;
+}
+
+/* map.html: 沿線查詢 / 附近提醒 按鈕與次要按鈕 */
+.trip-panel button,
+.trip-tools button,
+.trip-secondary,
+.trip-mode button,
+.trip-search-btn {
+  background: rgba(15, 32, 58, 0.92) !important;
+  border: 1px solid rgba(56, 189, 248, 0.3) !important;
+  color: #e0f2fe !important;
+}
+.trip-panel button:hover,
+.trip-tools button:hover,
+.trip-secondary:hover {
+  background: rgba(56, 189, 248, 0.2) !important;
+  color: #ffffff !important;
+}
+.trip-panel button.trip-primary,
+.trip-tools button.trip-primary,
+.trip-panel button[aria-pressed="true"],
+.trip-tools button[aria-pressed="true"],
+.trip-panel button.active,
+.trip-tools button.active,
+.trip-tools button[aria-selected="true"] {
+  background: linear-gradient(135deg, #0284c7, #38bdf8) !important;
+  color: #031020 !important;
+  border-color: transparent !important;
+  font-weight: 800 !important;
+}
+#vip-badge,
+.tier-badge,
+.card div[style*="background: #f8f9fa"] span[style*="background"] {
+  background: rgba(56, 189, 248, 0.16) !important;
+  color: #bae6fd !important;
+  border: 1px solid rgba(56, 189, 248, 0.38) !important;
+}
+
+/* analytics.html: 4 KPI 卡片 & 橫條圖軌道 */
+.kpi {
+  background: rgba(8, 18, 36, 0.92) !important;
+  border: 1px solid rgba(56, 189, 248, 0.24) !important;
+  border-top: 3px solid var(--hud-cyan) !important;
+  box-shadow: var(--hud-shadow) !important;
+}
+.kpi span {
+  color: var(--hud-text-muted) !important;
+}
+.kpi b {
+  color: var(--hud-amber) !important;
+  font-family: var(--font-mono);
+}
+.track {
+  background: rgba(148, 163, 184, 0.16) !important;
+  border: 1px solid rgba(56, 189, 248, 0.12);
+}
+.fill {
+  background: linear-gradient(90deg, #0284c7, #38bdf8, #fbbf24) !important;
+}
+.bar-label {
+  color: #dce7f5 !important;
+}
+.bar-value {
+  color: var(--hud-cyan) !important;
+  font-family: var(--font-mono);
+}
+.state {
+  color: var(--hud-text-muted) !important;
+}
+.error {
+  background: rgba(251, 113, 133, 0.12) !important;
+  border: 1px solid rgba(251, 113, 133, 0.36) !important;
+  color: #fda4af !important;
+}
+
+
+/* Keep the consent controls accessible without covering map queries. */
+body:has(#m77help) .activity-notice{bottom:88px;max-height:50dvh;overflow:auto}
+body:has(#m77help[open]) .activity-notice,
+body:has(#vip-modal[open]) .activity-notice{visibility:hidden}
+#tickets-panel #ticket-info p{color:#d3e2f4!important}
+#tickets-panel #ticket-age{color:#ffcf73!important}
+#tickets-panel .table-wrap th{background:#10233c!important;color:#edf6ff!important}
+#tickets-panel .table-wrap:focus-visible{outline:3px solid #38bdf8}
+#m77help{background:#0b192d!important;color:#eef6ff!important;border:1px solid #386088}
+#m77help :is(p,small,strong,span){color:#deebff!important}
+#m77help #help-login{background:#65d5ff!important;color:#071b30!important;font-weight:700}
+#m77help textarea{color:#122238!important;background:white!important}
+#m77help textarea::placeholder{color:#48576b}
+#m77help button:focus-visible{outline:3px solid #fbbf24}
+@media(prefers-reduced-motion:reduce){.feature-tile,.pillar-card,.card{transition:none!important;transform:none!important}}
+
+/* Keep membership text readable across the entire amber gradient. */
+#btn-toggle-vip,#btn-toggle-vip #vip-btn-text{color:#171005!important}
+#btn-toggle-vip{background:linear-gradient(135deg,#ffca59,#f59e0b)!important;min-height:44px}
+#btn-toggle-vip:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#map.map-unavailable{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;padding:24px;background:#10233c;color:#e2efff;line-height:1.75}
+#map.map-unavailable button{min-height:44px}
+
+.trip-hero-links{flex-wrap:wrap;gap:0 24px;margin-top:12px}
+.trip-hero .trip-hero-links a,
+.trip-tools button.trip-pick,
+.trip-tools button.trip-pick:hover{
+  display:inline-flex;align-items:center;min-height:44px;padding:0;
+  background:none!important;border:0!important;box-shadow:none!important;
+  color:#86daff!important;text-decoration:none;font-size:14px;font-weight:600;
+}
+.trip-hero .trip-hero-links a:last-child{color:#deebfa!important}
+.trip-hero .trip-hero-links a:hover,.trip-tools button.trip-pick:hover{
+  text-decoration:underline;text-underline-offset:4px;
+}
+.trip-hero-links a:focus-visible,.trip-tools button.trip-pick:focus-visible{
+  outline:2px solid #8cdeff;outline-offset:3px;
+}
+
+/* Feedback without changing layout or the map's coordinate space. */
+.read-progress{position:fixed;inset:0 0 auto;height:3px;z-index:2100;pointer-events:none;background:linear-gradient(90deg,#63e6ca,#65bdff);transform:scaleX(0);transform-origin:left}
+.trip-hero .coverage-check{display:inline-flex;align-items:center;min-height:44px;background:none!important;border:0!important;box-shadow:none!important;color:#8ce3ff!important;padding:0;font:inherit;font-size:14px;cursor:pointer;text-underline-offset:5px;text-decoration:underline}
+.coverage-detail{font-size:15px;line-height:1.8;margin:0 0 22px;color:#d5eaff}
+.coverage-detail:empty{display:none}
+.coverage-detail a{color:#8ce3ff}
+.coverage-detail ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:5px 18px;padding:0;list-style:none;font-variant-numeric:tabular-nums}
+.coverage-detail li{display:flex;justify-content:space-between;gap:5px}
+.coverage-detail li b{color:#99eddb}
+.main-content :is(a,button,input,select):focus-visible{outline:3px solid #8fe5ff;outline-offset:3px}
+@keyframes hud-enter{from{opacity:.68;translate:0 6px}to{opacity:1;translate:0 0}}
+@keyframes hud-busy{from{background-position:100% 100%}to{background-position:0 100%}}
+@media(prefers-reduced-motion:no-preference){
+ .trip-hero h1,.header-top h1,dialog[open] h2,.coverage-detail:not(:empty){animation:hud-enter .28s ease-out}
+ .trip-hero-links a,.sidebar a,.main-content button:not(.leaflet-control *){transition:color .16s,background-color .16s,translate .16s}
+ .main-content button:enabled:active:not(.leaflet-control *){translate:0 1px}
+ .main-content [aria-busy=true]:not(button){background:linear-gradient(90deg,transparent,#61ddff,transparent) 100% 100%/220% 2px no-repeat;animation:hud-busy 1s linear infinite}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .trip-hero-links a:hover{translate:0 -2px}
+ .feature-tile:has(a):hover{translate:0 -3px}
+ .feature-tile{transition:translate .2s ease}
+}
+@media(prefers-reduced-motion:reduce){
+ html,.sidebar,.main-content{scroll-behavior:auto!important}
+ .main-content :is(button,a,.feature-tile),.sidebar a{animation:none!important;transition:none!important}
+}
+@media print{.read-progress,.coverage-check{display:none!important}}
+
+/* Voice assistant and lightweight navigation feedback */
+body #m77help{max-width:calc(100vw - 24px);max-height:calc(100dvh - 32px);right:12px;bottom:max(12px,env(safe-area-inset-bottom));border-radius:24px;box-shadow:0 10px 36px #020d2180;overscroll-behavior:contain}
+body #m77help[open]{width:490px;max-height:min(84dvh,820px);border-radius:20px}
+body #m77help[open].wide{width:min(900px,95vw);max-height:94dvh;font-size:17px}
+body #m77help summary{display:flex;align-items:center;gap:12px;padding:14px 20px;min-height:56px;box-sizing:border-box;list-style:none;background:linear-gradient(110deg,#12487b,#006365);font-size:18px;z-index:2}
+#m77help summary::-webkit-details-marker{display:none}
+#m77help summary::after{content:'↗';margin-left:auto}
+#m77help[open] summary::after{content:'×';font-size:24px;line-height:1}
+#m77help .voice-label{font-size:13px;font-weight:500}
+#m77help .wave{height:26px;display:flex;align-items:center;gap:3px}
+.wave i{height:8px;width:3px;border-radius:4px;background:#9dffe9}
+.wave i:nth-child(2),.wave i:nth-child(4){height:17px;animation-delay:-.32s!important}
+.wave i:nth-child(3){height:25px;animation-delay:-.54s!important}
+body #m77help button{min-height:42px;padding:8px 12px;font:inherit;font-weight:600;background:#1a3654;color:#e7f5ff;margin:3px 2px}
+body #m77help button:not(:disabled):hover{background:#245177}
+body #m77help button:disabled{cursor:default;opacity:.6}
+body #m77help #voice-input,body #m77help form button{background:#7bf2dd;color:#082637}
+body #m77help #voice-input span{color:#082637!important}
+body #m77help #voice-input[aria-pressed=true]{background:#ffc188}
+#m77help .voice-actions{display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin:12px 0 6px}
+#m77help .voice-actions label{display:flex;align-items:center;gap:5px;min-height:42px;color:#e3f3ff;cursor:pointer;margin:0 4px}
+#m77help #voice-auto{width:18px;height:18px;accent-color:#65ecd3}
+body #m77help textarea{resize:vertical;min-height:78px;line-height:1.55}
+body #m77help p{font-size:14px;line-height:1.6;margin:10px 0}
+body #m77help [role=status]:not(:empty){font-size:1.05em;line-height:1.8;padding:14px;background:#122a43;border-radius:12px}
+body #m77help [role=status] button{width:100%;white-space:normal;overflow-wrap:anywhere}
+body #m77help #voice-note{display:block;line-height:1.6}
+body #m77help summary:focus-visible{outline:3px solid #ffd57e;outline-offset:-4px}
+body:has(#m77help){padding-bottom:90px}
+@keyframes m77-sound{from{transform:scaleY(.42)}to{transform:scaleY(1)}}
+@keyframes m77-ring{0%{box-shadow:0 0 0 0 #68efde70}100%{box-shadow:0 0 0 11px #68efde00}}
+@media(prefers-reduced-motion:no-preference){
+ #m77help:not([open]) .wave i{animation:m77-sound .55s ease-in-out 6 alternate}
+ #m77help.thinking .wave i,#m77help:has(#voice-input[aria-pressed=true]) .wave i{animation:m77-sound .55s ease-in-out infinite alternate}
+ #m77help:not([open]){animation:m77-ring 1.65s ease-out 2}
+ #m77help[open]>div,#m77help [role=status]:not(:empty),.site-jump[open]{animation:hud-enter .22s ease-out}
+ @supports(animation-timeline:view()){
+  .main-content>.card:not(:first-child):not(:has(#map)),.pillar-card{animation:hud-enter linear both;animation-timeline:view();animation-range:entry 0% entry 12%}
+ }
+}
+@media(max-width:520px){
+ body #m77help[open],body #m77help[open].wide{width:calc(100vw - 16px);max-width:none;right:8px;max-height:84dvh}
+ body #m77help[open].wide{max-height:94dvh}
+ body #m77help summary{font-size:16px;gap:8px;padding:12px 15px}
+ body #m77help div{padding:12px}
+ body #m77help button{font-size:14px;min-height:44px}
+ body #m77help .voice-label{font-size:12px}
+}

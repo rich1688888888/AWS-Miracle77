@@ -1,0 +1,372 @@
+[
+  {
+    "id": "PEN_001",
+    "source_location": "中華路與六合路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.570023",
+    "longitude": "119.581867"
+  },
+  {
+    "id": "PEN_002",
+    "source_location": "縣道203線與東衛岔路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.568989",
+    "longitude": "119.598471"
+  },
+  {
+    "id": "PEN_003",
+    "source_location": "縣道204線與新店路岔路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.564965",
+    "longitude": "119.587255"
+  },
+  {
+    "id": "PEN_004",
+    "source_location": "縣道204縣與澎23號道中正國中旁岔路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.55932",
+    "longitude": "119.59861"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3b0a5ce90a71a9dd",
+    "source_location": "縣道201線井垵段5.6K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.519897",
+    "longitude": "119.577995"
+  },
+  {
+    "id": "OFF_NPA_SPEED_eaa0cd992db625a1",
+    "source_location": "馬公市中華路與六合路岔路口(兼闖紅燈)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.569939",
+    "longitude": "119.58235"
+  },
+  {
+    "id": "OFF_NPA_SPEED_447b8d185746fafe",
+    "source_location": "縣道205線前寮段5.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.55377",
+    "longitude": "119.5844"
+  },
+  {
+    "id": "OFF_NPA_SPEED_68ec57234f4dc2fa",
+    "source_location": "縣道204線與新店路岔路口(兼闖紅燈)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.564676",
+    "longitude": "119.58779"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4be6893f1a482b7e",
+    "source_location": "縣道203線西文里97-2號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.56911",
+    "longitude": "119.58859"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6e82d162f0939966",
+    "source_location": "縣道204縣與澎23號道中正國中旁岔路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.559347",
+    "longitude": "119.59845"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1325570d3d6bdf78",
+    "source_location": "縣道203線與東衛岔路口(兼闖紅燈)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.569069",
+    "longitude": "119.59909"
+  },
+  {
+    "id": "OFF_NPA_SPEED_73ee177fef734267",
+    "source_location": "縣道204線光華段2.6K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.55733",
+    "longitude": "119.60282"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d0dd55bce71dd738",
+    "source_location": "縣道201線鐵線段1.95K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.536715",
+    "longitude": "119.60348"
+  },
+  {
+    "id": "OFF_NPA_SPEED_09c9311cab0a4006",
+    "source_location": "縣道203線安宅段5.3K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.57814",
+    "longitude": "119.603806"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a7504b7eb759e824",
+    "source_location": "縣道201線興仁岔路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.55247",
+    "longitude": "119.61055"
+  },
+  {
+    "id": "OFF_NPA_SPEED_33ce2979fd1af000",
+    "source_location": "縣道202線成功段1.6K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.571623",
+    "longitude": "119.61402"
+  },
+  {
+    "id": "OFF_NPA_SPEED_27a4f6d9e105cad7",
+    "source_location": "縣道204線興仁段4K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.55051",
+    "longitude": "119.6143"
+  },
+  {
+    "id": "OFF_NPA_SPEED_27cfedf75933f27e",
+    "source_location": "縣道204線烏崁段4.6K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.54887",
+    "longitude": "119.62023"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e952035a7f17014e",
+    "source_location": "縣道203線許家段6.1K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.58456",
+    "longitude": "119.60815"
+  },
+  {
+    "id": "OFF_NPA_SPEED_939137e6516f15e5",
+    "source_location": "縣道204線隘門段6.7K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.56028",
+    "longitude": "119.63424"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b72da043f88c8071",
+    "source_location": "縣道202線西溪段5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.582226",
+    "longitude": "119.636734"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4d824e26397f0199",
+    "source_location": "縣道204線林投段7.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.563566",
+    "longitude": "119.64445"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4f62c34b5aef702a",
+    "source_location": "縣道202線湖西段7.1k",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.584118",
+    "longitude": "119.65682"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dd833d150bcbbe37",
+    "source_location": "澎14號南寮村121號旁",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.58502",
+    "longitude": "119.66826"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b6e7aefa143b3bd2",
+    "source_location": "縣道202號菓葉段9.9K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.575893",
+    "longitude": "119.67729"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7fdee52351b3da3f",
+    "source_location": "縣道203線通梁段20.77K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.658247",
+    "longitude": "119.555"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d2ffc7b1e7fed0bf",
+    "source_location": "縣道203線通梁段19.9K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.65979",
+    "longitude": "119.56263"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c29edd963fbded90",
+    "source_location": "縣道203線後寮段17.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.66557",
+    "longitude": "119.57666"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e7dfcccf461a10d5",
+    "source_location": "澎8號道瓦硐段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.65534",
+    "longitude": "119.58647"
+  },
+  {
+    "id": "OFF_NPA_SPEED_15c0749ef354400e",
+    "source_location": "縣道203線講美段12.3K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.63387",
+    "longitude": "119.59724"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bf487d372d1efd6f",
+    "source_location": "縣道203線港子段14K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.64951",
+    "longitude": "119.59951"
+  },
+  {
+    "id": "OFF_NPA_SPEED_194633ef126dc2a9",
+    "source_location": "縣道203線講美段11.72K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.630825",
+    "longitude": "119.60072"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a0525e535e4a520e",
+    "source_location": "白沙鄉赤崁村聯外橋樑北端出口岔路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.66645",
+    "longitude": "119.60277"
+  },
+  {
+    "id": "OFF_NPA_SPEED_296f6798bbad5ae6",
+    "source_location": "縣道203線中屯段9.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.61199",
+    "longitude": "119.60889"
+  },
+  {
+    "id": "OFF_NPA_SPEED_883898d3c87c678f",
+    "source_location": "縣道203線池東段30.4K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.59831",
+    "longitude": "119.5091"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1bec59fa941abf7d",
+    "source_location": "縣道203線二崁與大池岔路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.61152",
+    "longitude": "119.51485"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b74e1ebe581debfa",
+    "source_location": "縣道203線合界段24.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.63683",
+    "longitude": "119.52853"
+  }
+]

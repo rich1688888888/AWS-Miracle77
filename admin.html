@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管理後台 - 奇蹟77</title>
+    <link rel="stylesheet" href="style.css?v=20261220g">
+<link rel="stylesheet" href="insights.css">
+<link rel="stylesheet" href="insights.css">
+<link rel="stylesheet" href="dark-hud.css?v=20261220m">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h2>奇蹟77</h2>
+            <p>AWS 專題展示</p>
+        </div>
+        <a href="index.html">🏠 專案首頁 (Portal)</a>
+        <a href="map.html">🗺️ 科技執法地圖</a>
+        <a href="analytics.html">📊 罰單熱區分析</a>
+        <a href="architecture.html">⚙️ AWS 架構說明</a>
+        <a href="poc.html">🚀 POC 概念驗證</a>
+        <a href="budget.html">💰 預算經費評估</a>
+        <a href="log.html">📝 專題工作紀錄</a>
+    </div>
+
+<main class="main-content"><!-- SYNC:banner:START -->
+<aside class="site-sync-note">網站資訊更新：2026-12-20　·　<a href="log.html#week-current">本週工作紀錄</a>　·　<a href="poc.html#current-status">功能狀態與限制</a></aside>
+<!-- SYNC:banner:END --><div style="font-weight:700;color:#5fe5d2;background:#0d1c30;padding:9px 15px;line-height:1.6;margin:0 0 14px;border-left:3px solid #5fe5d2">期末整合｜管理服務與雲端健康狀態</div><h1>管理後台</h1><section class="card"><p id="admin-message" role="status">確認管理權限中…</p><p><a href="map.html#vip-modal">前往地圖登入或修改密碼 →</a></p><p>只有四位專題組員可查看；四個管理員帳號登入後即可查看，不需啟用碼或先改密碼。教師展示與其他 VIP 帳號沒有後台權限。</p></section>
+<div id="admin-dashboard" class="insights-dashboard" hidden>
+<section class="card"><div class="insights-controls"><label for="admin-date">查詢日期（臺灣時間）</label><input id="admin-date" type="date"><button id="admin-refresh" type="button" class="insights-primary">重新整理</button></div>
+<div class="insights-kpis"><div>已載入瀏覽紀錄<strong id="admin-views-count">0</strong></div><div>已載入滿意度回覆<strong id="admin-feedback-count">0</strong></div><div>已載入回覆平均<strong id="admin-average">—</strong></div></div>
+<p>每批最多 50 筆，可逐批載入；平均僅計算目前載入回覆。紀錄保留 30 天。頁面瀏覽由同意記錄的瀏覽器回報，可能重複或被攔截，不代表獨立訪客人數。</p></section>
+<section class="card"><h2>站內頁面瀏覽紀錄</h2><div class="site-info-table"><table><thead><tr><th>時間</th><th>頁面</th><th>帳號</th></tr></thead><tbody id="admin-views-rows"></tbody></table></div><button id="admin-views-more" class="insights-primary" type="button" hidden>載入更多瀏覽紀錄</button></section>
+<section class="card"><h2>滿意度回覆</h2><div class="site-info-table"><table><thead><tr><th>時間</th><th>滿意度</th><th>使用功能</th><th>填寫者</th><th>意見</th></tr></thead><tbody id="admin-feedback-rows"></tbody></table></div><button id="admin-feedback-more" class="insights-primary" type="button" hidden>載入更多滿意度回覆</button></section></div></main><script src="auth.js"></script><script src="admin.js?v=20261220j"></script><script src="insights.js?v=20261220nav"></script></body></html>

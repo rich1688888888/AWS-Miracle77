@@ -1,0 +1,22 @@
+[
+  {
+    "city": "新北市",
+    "url": "https://www.traffic.police.ntpc.gov.tw/dl-43890-a7a6bde2-eebf-4951-98e5-408d54d32be5.html",
+    "reviewed_sha256": "816bf925ffc25030c913a20f487fa9a1d55afdc583d97414dacb9d27c78901b5"
+  },
+  {
+    "city": "新北市",
+    "url": "https://www.traffic.police.ntpc.gov.tw/dl-43891-d06f8422-782a-45a3-bbb7-f3e58536cdc6.html",
+    "reviewed_sha256": "05a2e3b08c80fcee51d2af5c5ace0ca3c2f2e4bb5a540f93c09203f352c94c81"
+  },
+  {
+    "city": "新北市",
+    "url": "https://www.traffic.police.ntpc.gov.tw/dl-43892-30c649e6-cfcb-4914-a5a1-5c3cdaf7355a.html",
+    "reviewed_sha256": "d4610b1dee7ab2abc9e1282c7e0d0c8d9779cd1b3e95b94305afcd3e0b034762"
+  },
+  {
+    "city": "花蓮縣",
+    "url": "https://ws.hl.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTE4L3JlbGZpbGUvMjI2MjkvMjA1NTkwLzExODZmZTY4LTVjZjYtNDY3YS1iZGI5LWQ0MGI5MTk2YjRiOC5wZGY%3d&n=6Iqx6JOu57ij6K2m5a%2bf5bGAXzExNOW5tOW6pua4rOmAn%2beFp%2bebuOOAgemXlue0heeHiOeFp%2bebuOWbuuWumuahv%2bWPiuenkeaKgOWft%2bazleioree9ruWcsOm7nuS4gOimveihqC5wZGY%3d",
+    "reviewed_sha256": "947887ef3689af1d0cd00cec7d0496249eeb8685b6642b1442113c54edc55381"
+  }
+]

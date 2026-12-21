@@ -1,0 +1,1692 @@
+[
+  {
+    "id": "OFF_NPA_SPEED_e757c97270fe8c50",
+    "source_location": "國道一號南向306.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.16412",
+    "longitude": "120.2315"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2d88dc9f779d1c4a",
+    "source_location": "國道一號北向309.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.137453",
+    "longitude": "120.23468"
+  },
+  {
+    "id": "OFF_NPA_SPEED_082a41e61256e29d",
+    "source_location": "國道一號南向301.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.20419",
+    "longitude": "120.23653"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f5df6dcfdc7a7431",
+    "source_location": "國道一號北向301.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.20487",
+    "longitude": "120.23672"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c2e9cbc5412694d7",
+    "source_location": "國道一號南向321.8公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.026245",
+    "longitude": "120.2493"
+  },
+  {
+    "id": "OFF_NPA_SPEED_07b9f0e97939a4e3",
+    "source_location": "國道一號北向323.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.011911",
+    "longitude": "120.249374"
+  },
+  {
+    "id": "OFF_NPA_SPEED_85e9ea93c9ca3f40",
+    "source_location": "國道一號南向315.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.082615",
+    "longitude": "120.25174"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f504219ab5de37d2",
+    "source_location": "國道一號北向334公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.918657",
+    "longitude": "120.26014"
+  },
+  {
+    "id": "OFF_NPA_SPEED_453817927cf9baa6",
+    "source_location": "國道一號南向293.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.27464",
+    "longitude": "120.26733"
+  },
+  {
+    "id": "OFF_NPA_SPEED_512dd0a7ab9180b3",
+    "source_location": "國道一號北向336.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.896294",
+    "longitude": "120.27043"
+  },
+  {
+    "id": "OFF_NPA_SPEED_63046f1fa7c00b9a",
+    "source_location": "國道一號北向292.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.278519",
+    "longitude": "120.27128"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3ab68866f0ee9dbc",
+    "source_location": "國道一號南向340.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.867977",
+    "longitude": "120.28468"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1b5b067fa44b2461",
+    "source_location": "國道一號南向285.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.334305",
+    "longitude": "120.30684"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e88e0be149a25819",
+    "source_location": "國道一號南向373.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.585747",
+    "longitude": "120.328354"
+  },
+  {
+    "id": "OFF_NPA_SPEED_43d56c8b805be0db",
+    "source_location": "國道一號南向362.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.677532",
+    "longitude": "120.328735"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3daa07c3860f6f23",
+    "source_location": "國道一號北向373.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.586142",
+    "longitude": "120.32915"
+  },
+  {
+    "id": "OFF_NPA_SPEED_628b35080462d9d0",
+    "source_location": "國道一號北向353.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.759113",
+    "longitude": "120.3321"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1f75d3757a5e8f3f",
+    "source_location": "國道一號南向353.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.7585",
+    "longitude": "120.33219"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d50441640edcb132",
+    "source_location": "國道一號南向276.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.397736",
+    "longitude": "120.35525"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f1a0b86dfc9ed673",
+    "source_location": "國道一號北向277.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.38762",
+    "longitude": "120.35529"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3fb78551df6d1492",
+    "source_location": "國道一號北向172.8公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.124218",
+    "longitude": "120.401024"
+  },
+  {
+    "id": "OFF_NPA_SPEED_642ef469b04309f1",
+    "source_location": "國道一號北向261.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.51677",
+    "longitude": "120.40404"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c3d9242f35fc718e",
+    "source_location": "國道一號南向260.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.527653",
+    "longitude": "120.405815"
+  },
+  {
+    "id": "OFF_NPA_SPEED_08f9d252b516e9fa",
+    "source_location": "國道一號北向254.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.581106",
+    "longitude": "120.42849"
+  },
+  {
+    "id": "OFF_NPA_SPEED_aee297c76d9f27d2",
+    "source_location": "國道一號南向252.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.597475",
+    "longitude": "120.43435"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a08e2bc375ab018e",
+    "source_location": "國道一號南向247.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.641596",
+    "longitude": "120.44377"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f4ae5356e340e3db",
+    "source_location": "國道一號北向246.8公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.643087",
+    "longitude": "120.444305"
+  },
+  {
+    "id": "OFF_NPA_SPEED_aa2f30e36afe6436",
+    "source_location": "國道一號北向233.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.75602",
+    "longitude": "120.4677"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4bed5fae7f711add",
+    "source_location": "國道一號南向238.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.712355",
+    "longitude": "120.47608"
+  },
+  {
+    "id": "OFF_NPA_SPEED_45cf9532321e9276",
+    "source_location": "國道一號南向223.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.842691",
+    "longitude": "120.48407"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5e29cdc6857d7c0a",
+    "source_location": "國道一號北向224.9公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.830542",
+    "longitude": "120.485054"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1cba561259cf8465",
+    "source_location": "國道一號南向200.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.053078",
+    "longitude": "120.52377"
+  },
+  {
+    "id": "OFF_NPA_SPEED_32de6cd0e0436016",
+    "source_location": "國道一號北向188公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.116049",
+    "longitude": "120.5921"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ff695ad44ae6940c",
+    "source_location": "國道一號南向187.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.113134",
+    "longitude": "120.59749"
+  },
+  {
+    "id": "OFF_NPA_SPEED_01a47481e78ab447",
+    "source_location": "國道一號南向172.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.214231",
+    "longitude": "120.673164"
+  },
+  {
+    "id": "OFF_NPA_SPEED_647b6455767b1e5e",
+    "source_location": "國道一號南向170.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.228313",
+    "longitude": "120.68516"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ab6141017f6f7ea6",
+    "source_location": "國道一號南向165.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.273296",
+    "longitude": "120.693085"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d827d08730496ad9",
+    "source_location": "國道一號北向157.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.33757",
+    "longitude": "120.72009"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b0070bdcb3f2162f",
+    "source_location": "國道一號南向152.9公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.37083",
+    "longitude": "120.74645"
+  },
+  {
+    "id": "OFF_NPA_SPEED_abe1d5d90197aa3f",
+    "source_location": "國道一號北向141.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.462055",
+    "longitude": "120.78804"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7a8d39f21e72b2ce",
+    "source_location": "國道一號北向134.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.511133",
+    "longitude": "120.80868"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6ebff44e2376a9a7",
+    "source_location": "國道一號南向129.15公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.551512",
+    "longitude": "120.839355"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4ce379f7f380674d",
+    "source_location": "國道一號北向127.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.564814",
+    "longitude": "120.84625"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0d309bdd7b9d985e",
+    "source_location": "國道一號南向126.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.570803",
+    "longitude": "120.85275"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b052365f1c500478",
+    "source_location": "國道一號南向124公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.592031",
+    "longitude": "120.86044"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b5a9143503ca47d5",
+    "source_location": "國道一號南向106公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.725124",
+    "longitude": "120.9376"
+  },
+  {
+    "id": "OFF_NPA_SPEED_248d3b8a1f34dc64",
+    "source_location": "國道一號北向105.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.726902",
+    "longitude": "120.94732"
+  },
+  {
+    "id": "OFF_NPA_SPEED_22c7085e8d4c6a75",
+    "source_location": "國道一號南向102.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.736074",
+    "longitude": "120.96852"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e065d8c32df19431",
+    "source_location": "國道一號南向86.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.859917",
+    "longitude": "121.01066"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6a45530c745b5b6e",
+    "source_location": "國道一號北向82.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.876558",
+    "longitude": "121.04609"
+  },
+  {
+    "id": "OFF_NPA_SPEED_60ab18402c1e8d8a",
+    "source_location": "國道一號南向81.8公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.876383",
+    "longitude": "121.048615"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c3d75f8267d67b87",
+    "source_location": "國道一號北向81.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.875992",
+    "longitude": "121.055756"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6f0134961255b47e",
+    "source_location": "國道一號南向78.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.88472",
+    "longitude": "121.08215"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b2681301433a287b",
+    "source_location": "國道一號南向68公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.55043",
+    "longitude": "121.10031"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d0a40c0e7c95fd94",
+    "source_location": "國道一號北向66.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.55137",
+    "longitude": "121.10067"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fb7da85c01653156",
+    "source_location": "國道一號南向51.195公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.01288",
+    "longitude": "121.16468"
+  },
+  {
+    "id": "OFF_NPA_SPEED_be80c3cfef071a48",
+    "source_location": "國道一號五楊高架北向64.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.941029",
+    "longitude": "121.19353"
+  },
+  {
+    "id": "OFF_NPA_SPEED_81f337dfd59346ff",
+    "source_location": "國道一號北向63.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.945833",
+    "longitude": "121.19477"
+  },
+  {
+    "id": "OFF_NPA_SPEED_318a853cf8c5b800",
+    "source_location": "國道一號南向60.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.970358",
+    "longitude": "121.21667"
+  },
+  {
+    "id": "OFF_NPA_SPEED_22ed87d344629e11",
+    "source_location": "國道一號南向35.56公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.03426",
+    "longitude": "121.24545"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c527c3abfefc3749",
+    "source_location": "國道一號南向26.8公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.04396",
+    "longitude": "121.30055"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bb2c183e162b6f6a",
+    "source_location": "國道一號五楊高架南向44.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.060703",
+    "longitude": "121.332634"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8d0de85b99a09fbf",
+    "source_location": "國道一號五楊高架北向38.8公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.065002",
+    "longitude": "121.38388"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cc8af648b8f77611",
+    "source_location": "國道一號北向37公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.055336",
+    "longitude": "121.402565"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dd1487ccee15b545",
+    "source_location": "國道一號北向34.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.066257",
+    "longitude": "121.42388"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ee5e0c193b4f7ab2",
+    "source_location": "國道一號南向34.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.067223",
+    "longitude": "121.42437"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c814418d5df3df81",
+    "source_location": "國道一號南向30公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.075937",
+    "longitude": "121.466354"
+  },
+  {
+    "id": "OFF_NPA_SPEED_98cb50a88e999d98",
+    "source_location": "國道一號汐五高架南向29.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.075502",
+    "longitude": "121.47129"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e60e9d49ef05feef",
+    "source_location": "國道一號南向279公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.042383",
+    "longitude": "121.53301"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f2548e9984b8d8a3",
+    "source_location": "國道一號南向22.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.07305",
+    "longitude": "121.536865"
+  },
+  {
+    "id": "OFF_NPA_SPEED_021309f9b74274f0",
+    "source_location": "國道一號汐五高架南向16.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.064278",
+    "longitude": "121.60144"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fb630ad22ab27a17",
+    "source_location": "國道一號汐五高架北向16公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.063948",
+    "longitude": "121.60169"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d154a4a2153928c0",
+    "source_location": "國道一號北向14.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.065916",
+    "longitude": "121.61644"
+  },
+  {
+    "id": "OFF_NPA_SPEED_577042c96ff6affb",
+    "source_location": "國道一號南向13.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.066725",
+    "longitude": "121.62495"
+  },
+  {
+    "id": "OFF_NPA_SPEED_957836799aa500a9",
+    "source_location": "國道一號北向7.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.085808",
+    "longitude": "121.68071"
+  },
+  {
+    "id": "OFF_NPA_SPEED_14d885ba779a7d07",
+    "source_location": "國道一號南向2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.106857",
+    "longitude": "121.72474"
+  },
+  {
+    "id": "OFF_NPA_SPEED_30d8c5f4043c1d62",
+    "source_location": "國道一號北向1.9公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.107763",
+    "longitude": "121.72534"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ba97507952644246",
+    "source_location": "國道二號西向2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.049833",
+    "longitude": "121.21719"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e02bd8febe793be1",
+    "source_location": "國道二號東向2.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.046331",
+    "longitude": "121.21863"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0847d472829834df",
+    "source_location": "國道二號西向6.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.028276",
+    "longitude": "121.2518"
+  },
+  {
+    "id": "OFF_NPA_SPEED_aff32e52379232ee",
+    "source_location": "國道二號東向11.8公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.99567",
+    "longitude": "121.282974"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b72801ad54d0e9d9",
+    "source_location": "國道二號東向18.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.959269",
+    "longitude": "121.32486"
+  },
+  {
+    "id": "OFF_NPA_SPEED_81f42ee6e3b45e8a",
+    "source_location": "國道三號北向284.07公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.33292",
+    "longitude": "120.30184"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0a20dcfb85f151e6",
+    "source_location": "國道三號南向342.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.107119",
+    "longitude": "120.3275"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9e2464bd5a8e750c",
+    "source_location": "國道三號北向344.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.083382",
+    "longitude": "120.329216"
+  },
+  {
+    "id": "OFF_NPA_SPEED_caced625a94e6f39",
+    "source_location": "國道三號南向358.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.97058",
+    "longitude": "120.33847"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7bf3411dfb6e512c",
+    "source_location": "國道三號北向331公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.201338",
+    "longitude": "120.35549"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c6979421b7352f4a",
+    "source_location": "國道三號南向372.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.862396",
+    "longitude": "120.36923"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f546383b28bda5f9",
+    "source_location": "國道三號北向374.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.84931",
+    "longitude": "120.38294"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7b84c3b26bca6775",
+    "source_location": "國道三號南向218.9公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.59276",
+    "longitude": "120.39066"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b49a200468dd437f",
+    "source_location": "國道三號北向318.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.298801",
+    "longitude": "120.407295"
+  },
+  {
+    "id": "OFF_NPA_SPEED_53c281537f149506",
+    "source_location": "國道三號南向378.85公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.820845",
+    "longitude": "120.41966"
+  },
+  {
+    "id": "OFF_NPA_SPEED_199898fb0b7708f4",
+    "source_location": "國道三號南向313.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.330832",
+    "longitude": "120.43159"
+  },
+  {
+    "id": "OFF_NPA_SPEED_647c34f8306cb73e",
+    "source_location": "國道三號南向386公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.769218",
+    "longitude": "120.44159"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fd37638a86aa4a99",
+    "source_location": "國道三號北向389.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.758017",
+    "longitude": "120.47148"
+  },
+  {
+    "id": "OFF_NPA_SPEED_75225876eebeb391",
+    "source_location": "國道三號南向282.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.570353",
+    "longitude": "120.50546"
+  },
+  {
+    "id": "OFF_NPA_SPEED_87e97952670406f2",
+    "source_location": "國道三號南向423.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.508148",
+    "longitude": "120.52481"
+  },
+  {
+    "id": "OFF_NPA_SPEED_54a13b27edae63e2",
+    "source_location": "國道三號北向423.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.507158",
+    "longitude": "120.524925"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b671a09b9a6a1ebd",
+    "source_location": "國道三號北向186.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.17851",
+    "longitude": "120.54876"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ee1dbddfe450ab83",
+    "source_location": "國道三號彰化系統交流道南北向出口交會處（匝道 5K+514）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.10567",
+    "longitude": "120.55382"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3d27be018d8c48ab",
+    "source_location": "國道三號南向184.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.190897",
+    "longitude": "120.56188"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e9306175486acd99",
+    "source_location": "國道三號南向178.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.229563",
+    "longitude": "120.59093"
+  },
+  {
+    "id": "OFF_NPA_SPEED_de13d27341ee1ddf",
+    "source_location": "國道三號北向177.8公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.236176",
+    "longitude": "120.59371"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ef7feadee4823a09",
+    "source_location": "國道三號北向265.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.692923",
+    "longitude": "120.5988"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8cd259207343b80b",
+    "source_location": "國道三號北向171公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.293697",
+    "longitude": "120.60209"
+  },
+  {
+    "id": "OFF_NPA_SPEED_720d777078b26765",
+    "source_location": "國道三號南向262.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.718771",
+    "longitude": "120.603455"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0a5a56339dff4bc7",
+    "source_location": "國道三號南向166公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.330593",
+    "longitude": "120.62855"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ac0125e5e62303d0",
+    "source_location": "國道三號南向253.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.774883",
+    "longitude": "120.628716"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fe3d94acfe3a99bf",
+    "source_location": "國道三號北向206.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.071049",
+    "longitude": "120.63864"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fbd99e404e83c9b5",
+    "source_location": "國道三號北向218公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.999996",
+    "longitude": "120.65042"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cfe421d8bca2d634",
+    "source_location": "國道三號南向162.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.350279",
+    "longitude": "120.658714"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e13e6e52aa6828ff",
+    "source_location": "國道三號北向162.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.350206",
+    "longitude": "120.65884"
+  },
+  {
+    "id": "OFF_NPA_SPEED_34d8c7af0942e53b",
+    "source_location": "國道三號南向150.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.453047",
+    "longitude": "120.67839"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fc9b0c03ac69127c",
+    "source_location": "國道三號北向247.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.777445",
+    "longitude": "120.68793"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e4a1210cac66a46a",
+    "source_location": "國道三號北向235.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.869972",
+    "longitude": "120.705086"
+  },
+  {
+    "id": "OFF_NPA_SPEED_082789f01d38a3da",
+    "source_location": "國道三號南向142.9公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.507294",
+    "longitude": "120.71315"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0b5ffb36037a3bd6",
+    "source_location": "國道三號北向131.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.591295",
+    "longitude": "120.779076"
+  },
+  {
+    "id": "OFF_NPA_SPEED_db306f828bba28c9",
+    "source_location": "國道三號北向122.5公里匝道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.648779",
+    "longitude": "120.83118"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2f35ba1e9d30cc82",
+    "source_location": "國道三號南向117.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.691969",
+    "longitude": "120.85332"
+  },
+  {
+    "id": "OFF_NPA_SPEED_93a6af4d7e969fa9",
+    "source_location": "國道三號北向116.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.695911",
+    "longitude": "120.85748"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4e63d979c35e8097",
+    "source_location": "國道三號南向112.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.714918",
+    "longitude": "120.89375"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b9b7de18c882e8b2",
+    "source_location": "國道三號南向107.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.746012",
+    "longitude": "120.92539"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a64bc246079ac1f8",
+    "source_location": "國道三號南向90.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.76711",
+    "longitude": "121.081474"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0cd41f8eac6bfe90",
+    "source_location": "國道三號北向84.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.791256",
+    "longitude": "121.126015"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3710f2266f92c305",
+    "source_location": "國道三號南向81.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.807201",
+    "longitude": "121.149864"
+  },
+  {
+    "id": "OFF_NPA_SPEED_52147632945610f7",
+    "source_location": "國道三號北向69.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.857557",
+    "longitude": "121.21052"
+  },
+  {
+    "id": "OFF_NPA_SPEED_eae364ce2da99590",
+    "source_location": "國道三號南向64.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.881098",
+    "longitude": "121.25546"
+  },
+  {
+    "id": "OFF_NPA_SPEED_aff531d6d2a1e3f0",
+    "source_location": "國道三號北向57公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.924303",
+    "longitude": "121.304276"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9b05dd85f2edf1f5",
+    "source_location": "國道三號南向39.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.975258",
+    "longitude": "121.45628"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6de5daa78345d24f",
+    "source_location": "國道三號北向38.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.977514",
+    "longitude": "121.465515"
+  },
+  {
+    "id": "OFF_NPA_SPEED_be6eb104e6d342c1",
+    "source_location": "國道三號北向29.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.958471",
+    "longitude": "121.539185"
+  },
+  {
+    "id": "OFF_NPA_SPEED_533c6c971213916f",
+    "source_location": "國道三號南向24.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.976427",
+    "longitude": "121.574295"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2a6cf82d3711ca99",
+    "source_location": "國道三號北向14.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.046879",
+    "longitude": "121.62579"
+  },
+  {
+    "id": "OFF_NPA_SPEED_88e70442f76ce6cb",
+    "source_location": "國道三號南向4.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.110235",
+    "longitude": "121.68526"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bbdb475b59b83e48",
+    "source_location": "國道四號西向4.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.302769",
+    "longitude": "120.63327"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1528bde10df740cd",
+    "source_location": "國道四號東向24.778公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.220844",
+    "longitude": "120.725266"
+  },
+  {
+    "id": "OFF_NPA_SPEED_056ce45484344497",
+    "source_location": "國道四號西向23.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.230286",
+    "longitude": "120.73259"
+  },
+  {
+    "id": "OFF_NPA_SPEED_76352a506427c5e9",
+    "source_location": "國道五號北向5.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.994558",
+    "longitude": "121.65255"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e91fab2a8a6e2b3e",
+    "source_location": "國道五號南向13.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.949272",
+    "longitude": "121.70153"
+  },
+  {
+    "id": "OFF_NPA_SPEED_670f77e2f393d3e5",
+    "source_location": "國道五號南向16.9公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.925926",
+    "longitude": "121.72434"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f572da90fa3d3953",
+    "source_location": "國道五號北向16.9公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.92628",
+    "longitude": "121.72481"
+  },
+  {
+    "id": "OFF_NPA_SPEED_29c56e51d3348ef7",
+    "source_location": "國道五號南向18.3公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.916126",
+    "longitude": "121.73286"
+  },
+  {
+    "id": "OFF_NPA_SPEED_85c74149c05a8b69",
+    "source_location": "國道五號北向18.3公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.91648",
+    "longitude": "121.733315"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bf51a916c4008117",
+    "source_location": "國道五號南向19.7公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.907925",
+    "longitude": "121.74336"
+  },
+  {
+    "id": "OFF_NPA_SPEED_13a362eba8b948c1",
+    "source_location": "國道五號北向19.7公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.908276",
+    "longitude": "121.74382"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c3c9cc9ea9bac8c7",
+    "source_location": "國道五號南向21.1公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.899525",
+    "longitude": "121.75373"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7150dd96306a72d6",
+    "source_location": "國道五號北向21.1公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.89985",
+    "longitude": "121.75418"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6d54a23fef4836b1",
+    "source_location": "國道五號南向22.5公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.88923",
+    "longitude": "121.761765"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1e5d0db6176ba288",
+    "source_location": "國道五號北向22.5公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.889566",
+    "longitude": "121.762215"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fccdd3ee05c2c335",
+    "source_location": "國道五號南向23.9公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.87876",
+    "longitude": "121.76942"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a15abc8e1e6cfa44",
+    "source_location": "國道五號北向23.9公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.879107",
+    "longitude": "121.769875"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8f455050a586523c",
+    "source_location": "國道五號南向25.3公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.869598",
+    "longitude": "121.77889"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2843aa8225723ae5",
+    "source_location": "國道五號北向25.3公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.869923",
+    "longitude": "121.779335"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a9f24be17e495e01",
+    "source_location": "國道五號北向34.9公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.791565",
+    "longitude": "121.78095"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6606fd9f7f906d7f",
+    "source_location": "國道五號南向26.7公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.860128",
+    "longitude": "121.788055"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b49e8f2605d017e5",
+    "source_location": "國道五號北向26.7公里(雪山隧道科技執法)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.860365",
+    "longitude": "121.78834"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2971a51da807c00b",
+    "source_location": "國道五號南向52.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.63743",
+    "longitude": "121.80556"
+  },
+  {
+    "id": "OFF_NPA_SPEED_501a317c75f07d21",
+    "source_location": "國道六號東向12.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.985535",
+    "longitude": "120.778725"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6343061f92c4d052",
+    "source_location": "國道六號西向15.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.996187",
+    "longitude": "120.80137"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ba501d32f2eb9c56",
+    "source_location": "國道六號西向26公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.9811",
+    "longitude": "120.89099"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4378126319bb9079",
+    "source_location": "國道六號東向36.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.982555",
+    "longitude": "120.98814"
+  },
+  {
+    "id": "OFF_NPA_SPEED_144381204af15391",
+    "source_location": "國道八號東西向0公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.080551",
+    "longitude": "120.19544"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8049e1c84cee0e10",
+    "source_location": "國道八號東向4.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.082523",
+    "longitude": "120.231125"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e255b668d1514293",
+    "source_location": "國道十號東向14.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.760332",
+    "longitude": "120.3869"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1e71e6d2fe0a3aea",
+    "source_location": "國道十號西向16.8公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.770908",
+    "longitude": "120.40675"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6ca3e854ca332715",
+    "source_location": "國道十號東向21.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.795727",
+    "longitude": "120.43798"
+  },
+  {
+    "id": "OFF_NPA_SPEED_56481aa47ba6a14d",
+    "source_location": "國道十號西向28.3公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.825377",
+    "longitude": "120.488106"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e826676c80acd665",
+    "source_location": "國道三甲西向3.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.005106",
+    "longitude": "121.57856"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a37f628843ce5258",
+    "source_location": "台2己線北向1.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "25.15298",
+    "longitude": "121.73204"
+  }
+]

@@ -1,0 +1,1632 @@
+[
+  {
+    "id": "YUN_085",
+    "source_location": "台 61 線南下218k+250m 至 226k+250m (麥寮鄉-臺西鄉)",
+    "status": "review",
+    "query": "",
+    "matched_location": "",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_043198b4a90b8ba5",
+    "source_location": "雲林縣斗六市大學路與中山路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.696799",
+    "longitude": "120.537485"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_83ecd518bfba0b3b",
+    "source_location": "雲林縣虎尾鎮文科路與廉使路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.717049",
+    "longitude": "120.423559"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_d6dd77a1638d4599",
+    "source_location": "雲林縣斗六市大學路與鎮南路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.697744",
+    "longitude": "120.542336"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_b558d79da7652767",
+    "source_location": "雲林縣斗六市明德路與公明路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.699779",
+    "longitude": "120.532237"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_eb78b0fa6f91fee1",
+    "source_location": "雲林縣斗南鎮延平路與光華路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.68612",
+    "longitude": "120.480538"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_153a33df509a2335",
+    "source_location": "雲林縣斗南鎮延平路與大業路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.69333",
+    "longitude": "120.479968"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_6de55ca58cfecbc0",
+    "source_location": "雲林縣斗南鎮延平路與大同路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.676557",
+    "longitude": "120.476283"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_d98455d1a26ffd5d",
+    "source_location": "雲林縣土庫鎮建國路與林森路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.679156",
+    "longitude": "120.394999"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_5b075ab54257aed6",
+    "source_location": "雲林縣虎尾鎮文科路與光復路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.709592",
+    "longitude": "120.44583"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_73c0191a7a3f3f98",
+    "source_location": "雲林縣西螺鎮大同路與興農東(西)路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.795057",
+    "longitude": "120.46766"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_16bc40ecb0930e9d",
+    "source_location": "雲林縣麥寮鄉台17線公路與工業路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.789198",
+    "longitude": "120.270376"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_587a216b14b86280",
+    "source_location": "雲林縣虎尾鎮林森路一段與公安路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.70914",
+    "longitude": "120.433403"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_11d257a355e0d40d",
+    "source_location": "雲林縣斗六市民生路與大同路 (斗六市火車站)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.711302",
+    "longitude": "120.54136"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_29aa8483fab72d54",
+    "source_location": "雲林縣西螺鎮中山路與公正路 (西螺轉運站)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.80006",
+    "longitude": "120.461888"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_c117a87c87b9f26d",
+    "source_location": "雲林縣古坑鄉(臺 3 線)光興路與永興路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.624138",
+    "longitude": "120.549875"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_999c08833d166981",
+    "source_location": "雲林縣元長鄉縣道 145線與雲 172 線路口(客厝國小旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.628597",
+    "longitude": "120.335309"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_025f7d8362adc9c0",
+    "source_location": "雲林縣北港鎮僑美國小(臺19 線華勝路)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.592914",
+    "longitude": "120.302094"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_b769e837222cfe19",
+    "source_location": "雲林縣斗六市鎮北路與明德北路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.718184",
+    "longitude": "120.542627"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_f97992e5c201521c",
+    "source_location": "雲林縣北港鎮台19線與民生路口 (北港國中旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.565712",
+    "longitude": "120.298559"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_d2f347794dadbf0d",
+    "source_location": "雲林縣虎尾鎮工專路與四維街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.703184",
+    "longitude": "120.424902"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_337884507b27cc2e",
+    "source_location": "雲林縣莿桐鄉臺1丁線中正路與農校路口(莿桐國中旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.750085",
+    "longitude": "120.508916"
+  },
+  {
+    "id": "OFF_YUNLIN_TECH_d385e2a623a114c6",
+    "source_location": "雲林縣斗六市西平路與正心路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.715603",
+    "longitude": "120.530391"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_0e22e6281f4960b6",
+    "source_location": "北港鎮台19線公路與145縣道路口(北辰派出所前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.583764",
+    "longitude": "120.299399"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_5673b2dcf544ba66",
+    "source_location": "元長鄉160縣道15K+650m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.655033",
+    "longitude": "120.288956"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_3b177609b5287a44",
+    "source_location": "斗六市台3線公路247k+450m處(榴中派出所前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.722673",
+    "longitude": "120.5833"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_93fcd488e697c45f",
+    "source_location": "台1線公路235k+592m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.742592",
+    "longitude": "120.494446"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_1b19d4bee7671caa",
+    "source_location": "斗六市台1丁線公路與久安路口(11k處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.691449",
+    "longitude": "120.508235"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_84b23146cf94b16d",
+    "source_location": "土庫鎮158甲縣道14k+70m處 (馬光國小後門)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.706821",
+    "longitude": "120.351364"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_2aea090641ae5888",
+    "source_location": "土庫鎮145縣道29k處(土庫外環道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.670492",
+    "longitude": "120.38855"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_b1eee2363baebb32",
+    "source_location": "崙背鄉156縣道7k+700m",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.767534",
+    "longitude": "120.33265"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_cce963035cabf0e1",
+    "source_location": "西螺鎮雲24鄉道(西螺森活武樹園區前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.806501",
+    "longitude": "120.45571"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_3636df084d59ea05",
+    "source_location": "東勢鄉 153 縣道安南與昌南路口 (4k+700m 處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.698496",
+    "longitude": "120.25464"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_e9f7ffb2a6e152a0",
+    "source_location": "虎尾鎮 158 縣道與雲 97 鄉道路口 (21k+630m 處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.708435",
+    "longitude": "120.385086"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_5fb3551e39b42a2f",
+    "source_location": "台西鄉台61線西濱快速公路226k+850m處(台西段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.727284",
+    "longitude": "120.220314"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_13b12c8470a26e06",
+    "source_location": "口湖鄉台61線西濱快速公路246k+100m處(口湖段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.585244",
+    "longitude": "120.151644"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_b92e95c0d7049565",
+    "source_location": "麥寮鄉台61線西濱快速公路223k處(麥寮段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.737625",
+    "longitude": "120.25452"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_391753a2bbe77880",
+    "source_location": "四湖鄉160縣道6k+850m處(施湖村中山西路前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.637644",
+    "longitude": "120.21172"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_d1efa25f1b728ac0",
+    "source_location": "臺西鄉155縣道4k+800m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.669996",
+    "longitude": "120.20882"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_159d6d74bc7cf888",
+    "source_location": "斗六市明德北路與育英北街路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.717327",
+    "longitude": "120.55062"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_0282dacf4c551db0",
+    "source_location": "元長鄉台19線64k+450m",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.611443",
+    "longitude": "120.30748"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_114f64eef9afc026",
+    "source_location": "大埤鄉台1線公路247k+500m處(豐田段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.633721",
+    "longitude": "120.468266"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_25f66ff85de2dbfb",
+    "source_location": "台78線快速公路29k+400m處(西向東)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.673025",
+    "longitude": "120.45189"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_ecdf859caffe3b16",
+    "source_location": "台78線快速公路29k+400m處(東向西)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.674978",
+    "longitude": "120.450134"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_c816e00a7d05a160",
+    "source_location": "東勢鄉台78線快速公路13k處(西向東)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.684896",
+    "longitude": "120.30063"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_7e0552cfc4705ca1",
+    "source_location": "東勢鄉台78線快速公路13k處(東向西)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.685007",
+    "longitude": "120.3066"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_b9156c202fd8740b",
+    "source_location": "褒忠鄉台19線公路53k+500m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.708206",
+    "longitude": "120.324425"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_f861661f68bbcdaf",
+    "source_location": "斗六市大學路與中山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.696799",
+    "longitude": "120.537485"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_2948e58dbafa88a5",
+    "source_location": "土庫鎮158縣道18k處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.701317",
+    "longitude": "120.353135"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_b20e3278ea40189b",
+    "source_location": "西螺鎮 145 縣道 16k+650m 處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.747486",
+    "longitude": "120.425934"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_a32d69020739ce02",
+    "source_location": "東勢鄉153縣道1k處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.738638",
+    "longitude": "120.25528"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_86808ae2d5a4eaa2",
+    "source_location": "斗六市台3線公路248k+970m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.736148",
+    "longitude": "120.597945"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_88afd7acff88c9c5",
+    "source_location": "二崙鄉台19線40k+200m處(埤腳段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.800878",
+    "longitude": "120.38286"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_244055849c506dde",
+    "source_location": "麥寮鄉台17線公路與154縣道路口(橋頭)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.796333",
+    "longitude": "120.278656"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_3c6fcc26e8a62c73",
+    "source_location": "大埤鄉157縣道2k+130m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.658313",
+    "longitude": "120.455487"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_83d286dc0aa14424",
+    "source_location": "斗南鎮新生二路東明橋(北端)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.683114",
+    "longitude": "120.493056"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_20d3bb278083c4dc",
+    "source_location": "斗南鎮台1丁線公路12k+700m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.683902",
+    "longitude": "120.493493"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_311ac304710b887c",
+    "source_location": "斗南鎮台1丁線公路12k+800m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.683571",
+    "longitude": "120.49234"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_bf55a57ebf524f1c",
+    "source_location": "元長鄉160縣道20k+947m處(子茂段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.658632",
+    "longitude": "120.337105"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_3e1c6e158f82570c",
+    "source_location": "四湖鄉 160 縣道 12k+600m 處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.647627",
+    "longitude": "120.26395"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_e4f46c7813eb4688",
+    "source_location": "東勢鄉雲113線2k+450m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.655493",
+    "longitude": "120.240593"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_905589f6bf07779e",
+    "source_location": "東勢鄉153縣道與158甲縣道路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.721605",
+    "longitude": "120.25655"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_75f2b7bd9eca93e4",
+    "source_location": "二崙鄉156甲縣道0k+700m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.755796",
+    "longitude": "120.40996"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_9f703160dc49c69b",
+    "source_location": "虎尾鎮文科路與廉使路路口(158縣道25k+800m處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.717049",
+    "longitude": "120.423559"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_1c9237e78fe27a88",
+    "source_location": "斗六市大學路與鎮南路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.697744",
+    "longitude": "120.542336"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_48cb32b0b5b93023",
+    "source_location": "斗六市明德路與公明路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.69978",
+    "longitude": "120.532234"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_233fac0a1635e67f",
+    "source_location": "台西鄉155縣道民權路47-8號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.703784",
+    "longitude": "120.200159"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_df17d5b2abcd8d25",
+    "source_location": "林內鄉台3線公路238k+268m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.770504",
+    "longitude": "120.643998"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_41f0a24e98ec812d",
+    "source_location": "虎尾鎮145乙縣道與雲71線路口前(東向西)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.735708",
+    "longitude": "120.458275"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_b3c948ad7ea09bf0",
+    "source_location": "北港鎮145縣道40k+750m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.596136",
+    "longitude": "120.32356"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_3b301ce6ebd4d015",
+    "source_location": "斗六市雲科路一段與科班路路口(158縣道43.7K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.73015",
+    "longitude": "120.56408"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_9bc6eaac90a2d4d4",
+    "source_location": "斗南鎮延平路一段與大業路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.69333",
+    "longitude": "120.479968"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_803632edcb85c27e",
+    "source_location": "斗南鎮延平路一段與光華路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.68612",
+    "longitude": "120.480538"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_ecd820e35ab4b101",
+    "source_location": "斗南鎮延平路二段與大同路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.676557",
+    "longitude": "120.476283"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_9c06007e88fdee52",
+    "source_location": "虎尾鎮文科路與光復路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.709593",
+    "longitude": "120.44583"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_c16ab403ec488fb7",
+    "source_location": "土庫鎮建國路與林森路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.679155",
+    "longitude": "120.395"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_9a24a014bc675490",
+    "source_location": "西螺鎮大同路與興農東(西)路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.795057",
+    "longitude": "120.46766"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_3ed3662495692cb3",
+    "source_location": "麥寮鄉台17線公路與工業路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.789198",
+    "longitude": "120.27038"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_3a261f363159ce53",
+    "source_location": "斗六市鎮北路與明德北路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.718184",
+    "longitude": "120.542627"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_017573a3bd4463a8",
+    "source_location": "元長鄉台19線公路56k+190m處(信吉加油站旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.684612",
+    "longitude": "120.320784"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_4262fabadf085f3d",
+    "source_location": "元長鄉145縣道與雲172線路口(客厝國小旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.628597",
+    "longitude": "120.335309"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_60c53a9ef9335c3d",
+    "source_location": "北港鎮台19線公路66k+600m處(僑美國小前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.592914",
+    "longitude": "120.302094"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_a544cee34cb74fec",
+    "source_location": "土庫鎮 145 縣道 32 公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.661173",
+    "longitude": "120.36396"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_3a78cee4ab8d5f97",
+    "source_location": "斗六市西平路與正心路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.715603",
+    "longitude": "120.530391"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_ce279e5dd0814e42",
+    "source_location": "莿桐鄉台1丁線中正路與農校路口(莿桐國中旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.750085",
+    "longitude": "120.508916"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_4a317581fcade7ce",
+    "source_location": "北港鎮145縣道42k+500m處(媽祖醫院前路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.589163",
+    "longitude": "120.307787"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_e710ccd3d115a229",
+    "source_location": "麥寮鄉雲1與雲2-1鄉道路口(雲1鄉道7k+800m處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.761079",
+    "longitude": "120.24613"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_17b2390408489440",
+    "source_location": "斗六市文化路與大學路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.712954",
+    "longitude": "120.55724"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_9a247191d14c0cfa",
+    "source_location": "西螺鎮台1線公路與振興路口(北向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.789797",
+    "longitude": "120.470771"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_ac2b65a80946ca86",
+    "source_location": "西螺鎮台1線公路與振興路口(南向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.790707",
+    "longitude": "120.470448"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_8417cb681e10ac3a",
+    "source_location": "古坑鄉台 3線公路261k+850m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.623583",
+    "longitude": "120.54913"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_fd8beceb904061f3",
+    "source_location": "斗南鎮大展路與東科三路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.68877",
+    "longitude": "120.477257"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_ed6ade26e5afcd6a",
+    "source_location": "元長鄉台 19線公路與雲 168 線路口(63k+500m處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.618847",
+    "longitude": "120.309362"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_37c90cded9b32b64",
+    "source_location": "水林鄉雲156線1k+700m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.593911",
+    "longitude": "120.256447"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_ec1a64c8be114857",
+    "source_location": "莿桐鄉台1線公路233k+500m處與中正路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.757647",
+    "longitude": "120.496764"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_3007a3420e2ebecd",
+    "source_location": "麥寮鄉工業路與雲3號路口(西向東)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.792048",
+    "longitude": "120.2346"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_82fc923d23676c44",
+    "source_location": "東勢鄉153縣道嘉勝路與守密街路口(南向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.665485",
+    "longitude": "120.25901"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_a242e119153ae392",
+    "source_location": "西螺鎮145縣道12k+600m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.778845",
+    "longitude": "120.445057"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_3bf01810cf925225",
+    "source_location": "虎尾鎮158縣道與博愛路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.719143",
+    "longitude": "120.43605"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_322d08146f295ed6",
+    "source_location": "麥寮鄉台17線公路與工業路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.788769",
+    "longitude": "120.271"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_8b7c6191a65164b3",
+    "source_location": "麥寮鄉工業路與4k+500m處路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.79157",
+    "longitude": "120.23678"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_048c6c5a044dd8a0",
+    "source_location": "154乙縣道13k+200m處(環科大前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.680202",
+    "longitude": "120.55256"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_96b744e0915dbe74",
+    "source_location": "斗六市台3線公路與成功路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.702805",
+    "longitude": "120.55346"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_0493d8a78f121bbb",
+    "source_location": "台1線公路與文昌路口(北向南)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.68034",
+    "longitude": "120.48086"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_72248454e88a5139",
+    "source_location": "台1線公路與文昌路口(南向北)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.679546",
+    "longitude": "120.480835"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_7aeac515dbba13bf",
+    "source_location": "虎尾鎮158縣道與林森路一段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.717178",
+    "longitude": "120.44133"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_517a696a15227a03",
+    "source_location": "東勢鄉153縣道與158甲縣道路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.720883",
+    "longitude": "120.25662"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_6f621f0a0352b52c",
+    "source_location": "虎尾鎮台1線236k+900m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.727799",
+    "longitude": "120.488885"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_1ec8e74f8a4a2321",
+    "source_location": "四湖鄉155縣道四湖國中前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.630302",
+    "longitude": "120.227541"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_4d019d7fa836132d",
+    "source_location": "斗南鎮台1線僑真國小前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.667603",
+    "longitude": "120.47478"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_f2b6134d0d44b23e",
+    "source_location": "斗六市大學路與雲林科技大學前路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.695943",
+    "longitude": "120.53308"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_61728169ae73c7f8",
+    "source_location": "莿桐鄉台1線與中正路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.757978",
+    "longitude": "120.496615"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_f3bec7812baf339d",
+    "source_location": "大埤鄉延平路三段與嘉興東路(北往南)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.643394",
+    "longitude": "120.47026"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_76438b2caacf80bc",
+    "source_location": "斗六市台3線公路252k+65m處(大學路)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.699762",
+    "longitude": "120.54649"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_1049ac41da2126b7",
+    "source_location": "154甲縣道1k處(高鐵橋下)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.785646",
+    "longitude": "120.43022"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_dc6ca873d3e7a78e",
+    "source_location": "156縣道與莿桐外環道(孩沙里)路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.766708",
+    "longitude": "120.506424"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_0cb95ee130daf5a1",
+    "source_location": "口湖鄉台17線公路97k+842m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.623926",
+    "longitude": "120.16689"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_9f593a23f65e4146",
+    "source_location": "古坑鄉149縣道32k+700M處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.596443",
+    "longitude": "120.59753"
+  },
+  {
+    "id": "OFF_YUNLIN_SPEED_fcf96d376c5ebb51",
+    "source_location": "斗南鎮建國二路與中興路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency; source English latitude/longitude column headers are reversed",
+    "latitude": "23.67784",
+    "longitude": "120.469262"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bf225c99ffe47804",
+    "source_location": "台1丁線公路與久安路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.691448",
+    "longitude": "120.50823"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ff9bf8304185daf6",
+    "source_location": "莿桐鄉臺 1 丁線中正路與農校路 口(莿桐國中旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.750086",
+    "longitude": "120.50892"
+  },
+  {
+    "id": "OFF_NPA_SPEED_26a4c2b98d687bf5",
+    "source_location": "斗六市西平路與正心路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.715603",
+    "longitude": "120.53039"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f60d092012d68928",
+    "source_location": "大學路與雲林科技大學前路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.695944",
+    "longitude": "120.53308"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dbfa433b2c25ea6a",
+    "source_location": "斗六市大學路與中山路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.696798",
+    "longitude": "120.53748"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f9916ddcf833b3d9",
+    "source_location": "斗六市大學路與鎮南路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.697744",
+    "longitude": "120.542336"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5e4ca2f64596b938",
+    "source_location": "斗六市鎮北路與明德北路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.718184",
+    "longitude": "120.542625"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ef459553094b4196",
+    "source_location": "台3線公路252k+65m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.699762",
+    "longitude": "120.54649"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6bbbc34bac9d9486",
+    "source_location": "台3線公路248k+970m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.717222",
+    "longitude": "120.568954"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e32d00786f757bca",
+    "source_location": "斗南鎮建國二路與中興路口(北往南)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.67784",
+    "longitude": "120.46926"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3535a20644f175fd",
+    "source_location": "斗南鎮延平路與大同路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.676558",
+    "longitude": "120.47628"
+  },
+  {
+    "id": "OFF_NPA_SPEED_221a1d088f9bb73d",
+    "source_location": "斗南鎮大展路與東科三路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.68877",
+    "longitude": "120.47726"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e08203c669cd416a",
+    "source_location": "斗南鎮延平路與大業路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.69333",
+    "longitude": "120.479965"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c3ef60eab9b99122",
+    "source_location": "斗南鎮延平路與光華路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.68612",
+    "longitude": "120.48054"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e8edd4276a5236bc",
+    "source_location": "斗南鎮台1丁線12k+800m(新光陸橋-斗南往斗六)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.68357",
+    "longitude": "120.49234"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ea2e1146018a57e6",
+    "source_location": "斗南鎮新生二路東明橋北端",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.683113",
+    "longitude": "120.49306"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7fc6bf08c1fcd64e",
+    "source_location": "斗南鎮台1丁線12k+700m(新光陸橋東側-斗六往斗南)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.683903",
+    "longitude": "120.49349"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dc565059f8f011b1",
+    "source_location": "科虎三路18號(元翎科技公司)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.736464",
+    "longitude": "120.396"
+  },
+  {
+    "id": "OFF_NPA_SPEED_757b43138a201125",
+    "source_location": "虎尾鎮文科路與廉使路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.717049",
+    "longitude": "120.42356"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b60ebfcbefaee23c",
+    "source_location": "虎尾鎮台1線236k+900m處(南往北)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.727798",
+    "longitude": "120.488884"
+  },
+  {
+    "id": "OFF_NPA_SPEED_753a5774265e7eb9",
+    "source_location": "西螺鎮145縣道12k+600m處(南往北)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.778845",
+    "longitude": "120.44506"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9db6f3341e112a4d",
+    "source_location": "西螺鎮台1線公路與振興路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.790707",
+    "longitude": "120.47045"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ab2979d47fee1764",
+    "source_location": "西螺鎮台1線公路與振興路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.789797",
+    "longitude": "120.47077"
+  },
+  {
+    "id": "OFF_NPA_SPEED_126e2c6adc3a45b5",
+    "source_location": "土庫鎮158縣道18k處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.701073",
+    "longitude": "120.35221"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cabbf666040eae3a",
+    "source_location": "北港鎮台19線公路與145線道路口(北辰派出所前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.583763",
+    "longitude": "120.2994"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cd104a03efd5716c",
+    "source_location": "北港鎮僑美國小(臺 19 線華勝路)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.592915",
+    "longitude": "120.30209"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fcb93bbf8167b763",
+    "source_location": "北港鎮145縣道42k+500m處(媽祖醫院前路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.589163",
+    "longitude": "120.307785"
+  },
+  {
+    "id": "OFF_NPA_SPEED_db9a10f901da3802",
+    "source_location": "大埤鄉157線公路2k+130m",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.658314",
+    "longitude": "120.45549"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b84d25822fb07273",
+    "source_location": "台1線公路247k+500m處(豐田段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.63372",
+    "longitude": "120.46827"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7d5ffdb21dc8d142",
+    "source_location": "莿桐鄉台1線與中正路口(北往南)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.757978",
+    "longitude": "120.49661"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9abf49965a4e791b",
+    "source_location": "莿桐鄉台1線與中正路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.757647",
+    "longitude": "120.496765"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2e78bfca754f4605",
+    "source_location": "台3線公路238k+268m處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.770504",
+    "longitude": "120.644"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d4f7305890988e1e",
+    "source_location": "二崙鄉台19線公路40km+200m",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.800879",
+    "longitude": "120.38286"
+  },
+  {
+    "id": "OFF_NPA_SPEED_003adde31aa43322",
+    "source_location": "麥寮鄉雲1與雲2-1鄉道路口(雲1鄉道7k+800m處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.76108",
+    "longitude": "120.24613"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1532550975bcf399",
+    "source_location": "東勢鄉雲113線2k+450m處(東往西)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.655493",
+    "longitude": "120.24059"
+  },
+  {
+    "id": "OFF_NPA_SPEED_69fb291382ccd57b",
+    "source_location": "東勢鄉153線與158甲線縣道路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.720882",
+    "longitude": "120.25662"
+  },
+  {
+    "id": "OFF_NPA_SPEED_602df2971b7ba8ae",
+    "source_location": "臺西鄉155縣道民權路47-8號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.703785",
+    "longitude": "120.20016"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4420d5155f285709",
+    "source_location": "臺西鄉台61線快速道路226K+850m",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.727283",
+    "longitude": "120.220314"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d4d6f0f126c75e75",
+    "source_location": "元長鄉臺 19 線與雲 168 線路口(63k+500m處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.618847",
+    "longitude": "120.309364"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8a7d40c45d42c266",
+    "source_location": "元長鄉台19線56k+190m(信吉加油站旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.684612",
+    "longitude": "120.320786"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6e0fda3c06c47966",
+    "source_location": "元長鄉縣道 145 線與雲 172 線 路口(客厝國小旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.628597",
+    "longitude": "120.33531"
+  },
+  {
+    "id": "OFF_NPA_SPEED_03223b2120c1428d",
+    "source_location": "四湖鄉155線四湖國中前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.630302",
+    "longitude": "120.22754"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a4d7a66692e79967",
+    "source_location": "口湖鄉台61線快速道路246K+100m",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.585243",
+    "longitude": "120.15164"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c5b198f93435f694",
+    "source_location": "水林鄉雲 156 縣道 1k+700m (水林鄉 51-2 號)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.59391",
+    "longitude": "120.25645"
+  }
+]

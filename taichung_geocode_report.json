@@ -1,0 +1,2442 @@
+[
+  {
+    "id": "TC_001",
+    "source_location": "西區臺灣大道與忠明南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.145168",
+    "longitude": "120.663995"
+  },
+  {
+    "id": "TC_002",
+    "source_location": "中區臺灣大道與三民路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.142428",
+    "longitude": "120.679498"
+  },
+  {
+    "id": "TC_003",
+    "source_location": "西區臺灣大道與五權路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.147682",
+    "longitude": "120.673521"
+  },
+  {
+    "id": "TC_004",
+    "source_location": "西區臺灣大道與民權路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.150834",
+    "longitude": "120.669884"
+  },
+  {
+    "id": "TC_005",
+    "source_location": "西區東興路與公益路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.150895",
+    "longitude": "120.65555"
+  },
+  {
+    "id": "TC_006",
+    "source_location": "西區自由路與林森路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.133546",
+    "longitude": "120.67539"
+  },
+  {
+    "id": "TC_007",
+    "source_location": "北區三民路、五權路、崇德路、錦南街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.152214",
+    "longitude": "120.687289"
+  },
+  {
+    "id": "TC_008",
+    "source_location": "北區英才路與學士路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.155755",
+    "longitude": "120.681532"
+  },
+  {
+    "id": "TC_009",
+    "source_location": "北區三民路與育才北路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.152799",
+    "longitude": "120.685368"
+  },
+  {
+    "id": "TC_010",
+    "source_location": "北區雙十路與精武路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.146177",
+    "longitude": "120.686067"
+  },
+  {
+    "id": "TC_011",
+    "source_location": "北區太原路與崇德路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.165231",
+    "longitude": "120.684954"
+  },
+  {
+    "id": "TC_012",
+    "source_location": "北區中清路與五權路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.151384",
+    "longitude": "120.677322"
+  },
+  {
+    "id": "TC_013",
+    "source_location": "東區建成路、振興路、進德路、忠孝路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.134453",
+    "longitude": "120.697373"
+  },
+  {
+    "id": "TC_014",
+    "source_location": "南區建國南路與文心南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.123256",
+    "longitude": "120.660875"
+  },
+  {
+    "id": "TC_015",
+    "source_location": "南區國光路與忠明南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.119076",
+    "longitude": "120.679318"
+  },
+  {
+    "id": "TC_016",
+    "source_location": "南區文心南路與復興路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.115203",
+    "longitude": "120.655371"
+  },
+  {
+    "id": "TC_017",
+    "source_location": "東區精武路與旱溪西路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.149846",
+    "longitude": "120.699543"
+  },
+  {
+    "id": "TC_018",
+    "source_location": "東區精武路與進化路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.147973",
+    "longitude": "120.694399"
+  },
+  {
+    "id": "TC_019",
+    "source_location": "南區大智北路與大智北一街口(臺中火車站)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.13777",
+    "longitude": "120.68765"
+  },
+  {
+    "id": "TC_020",
+    "source_location": "南屯區環中路與五權西路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.141993",
+    "longitude": "120.628918"
+  },
+  {
+    "id": "TC_021",
+    "source_location": "南屯區環中路與永春路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.130936",
+    "longitude": "120.619878"
+  },
+  {
+    "id": "TC_022",
+    "source_location": "南屯區文心路與向上路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.146809",
+    "longitude": "120.646739"
+  },
+  {
+    "id": "TC_023",
+    "source_location": "南屯區環中路與向上路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.145176",
+    "longitude": "120.623195"
+  },
+  {
+    "id": "TC_024",
+    "source_location": "南屯區向上路與忠勇路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.153712",
+    "longitude": "120.616531"
+  },
+  {
+    "id": "TC_025",
+    "source_location": "南屯區忠勇路與永春南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.138448",
+    "longitude": "120.612517"
+  },
+  {
+    "id": "TC_026",
+    "source_location": "南屯區黎明路與環中路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.125444",
+    "longitude": "120.63163"
+  },
+  {
+    "id": "TC_027",
+    "source_location": "北屯區崇德路與文心路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.173932",
+    "longitude": "120.687051"
+  },
+  {
+    "id": "TC_028",
+    "source_location": "北屯區環中東路與太原路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.168045",
+    "longitude": "120.7137"
+  },
+  {
+    "id": "TC_029",
+    "source_location": "北屯區文心路與北屯路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.170735",
+    "longitude": "120.697991"
+  },
+  {
+    "id": "TC_030",
+    "source_location": "北屯區中清路與文心路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.173836",
+    "longitude": "120.671408"
+  },
+  {
+    "id": "TC_031",
+    "source_location": "北屯區環中路與崇德路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.201202",
+    "longitude": "120.686618"
+  },
+  {
+    "id": "TC_032",
+    "source_location": "北屯區松竹路與環中東路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.182083",
+    "longitude": "120.72159"
+  },
+  {
+    "id": "TC_033",
+    "source_location": "北屯區太原路與南京東路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.164881",
+    "longitude": "120.699552"
+  },
+  {
+    "id": "TC_034",
+    "source_location": "北屯區太原路與北屯路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.164901",
+    "longitude": "120.694188"
+  },
+  {
+    "id": "TC_035",
+    "source_location": "北屯區敦富路與松竹路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.182321",
+    "longitude": "120.707754"
+  },
+  {
+    "id": "TC_036",
+    "source_location": "西屯區臺灣大道與文心路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.162789",
+    "longitude": "120.649589"
+  },
+  {
+    "id": "TC_037",
+    "source_location": "西屯區臺灣大道與安和路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.178665",
+    "longitude": "120.624391"
+  },
+  {
+    "id": "TC_038",
+    "source_location": "西屯區環中路與西屯路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.182256",
+    "longitude": "120.634685"
+  },
+  {
+    "id": "TC_039",
+    "source_location": "西屯區市政路與環中路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.162943",
+    "longitude": "120.628977"
+  },
+  {
+    "id": "TC_040",
+    "source_location": "西屯區臺灣大道與惠中路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.164496",
+    "longitude": "120.646179"
+  },
+  {
+    "id": "TC_041",
+    "source_location": "西屯區環中路與中清路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.200029",
+    "longitude": "120.656494"
+  },
+  {
+    "id": "TC_042",
+    "source_location": "西屯區中清聯絡道與環中路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.199932",
+    "longitude": "120.656438"
+  },
+  {
+    "id": "TC_043",
+    "source_location": "西屯區臺灣大道與黎明路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.171001",
+    "longitude": "120.636568"
+  },
+  {
+    "id": "TC_044",
+    "source_location": "西屯區臺灣大道與河南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.167853",
+    "longitude": "120.640871"
+  },
+  {
+    "id": "TC_045",
+    "source_location": "西屯區臺灣大道與工業區一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.183109",
+    "longitude": "120.615294"
+  },
+  {
+    "id": "TC_046",
+    "source_location": "神岡區后神路、圳前路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.272171",
+    "longitude": "120.662792"
+  },
+  {
+    "id": "TC_047",
+    "source_location": "神岡區中山路與大洲路與大富路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.248472",
+    "longitude": "120.69614"
+  },
+  {
+    "id": "TC_048",
+    "source_location": "豐原區中正路與信義街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.2517",
+    "longitude": "120.718834"
+  },
+  {
+    "id": "TC_049",
+    "source_location": "潭子區中山路與環中東路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.149372",
+    "longitude": "120.714355"
+  },
+  {
+    "id": "TC_050",
+    "source_location": "潭子區中山路與雅潭路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.215643",
+    "longitude": "120.705234"
+  },
+  {
+    "id": "TC_051",
+    "source_location": "大雅區中清路與月祥路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.24109",
+    "longitude": "120.630252"
+  },
+  {
+    "id": "TC_052",
+    "source_location": "大雅區民生路與神林南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.229428",
+    "longitude": "120.65439"
+  },
+  {
+    "id": "TC_053",
+    "source_location": "大里區國光路與環中東路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.094538",
+    "longitude": "120.687974"
+  },
+  {
+    "id": "TC_054",
+    "source_location": "大里區環中東路與新仁路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.112981",
+    "longitude": "120.68974"
+  },
+  {
+    "id": "TC_055",
+    "source_location": "大里區環中東路與德芳南路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.107781",
+    "longitude": "120.69392"
+  },
+  {
+    "id": "TC_056",
+    "source_location": "烏日區高鐵東路與中山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.106776",
+    "longitude": "120.614064"
+  },
+  {
+    "id": "TC_057",
+    "source_location": "烏日區高鐵東路與高鐵五路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.116",
+    "longitude": "120.618767"
+  },
+  {
+    "id": "TC_058",
+    "source_location": "沙鹿區正英路與臺灣大道口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.209706",
+    "longitude": "120.58136"
+  },
+  {
+    "id": "TC_059",
+    "source_location": "沙鹿區中山路、三民路、臺灣大道路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.241069",
+    "longitude": "120.560748"
+  },
+  {
+    "id": "TC_060",
+    "source_location": "沙鹿區屏西路與向上路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.203731",
+    "longitude": "120.567222"
+  },
+  {
+    "id": "TC_061",
+    "source_location": "沙鹿區向上路與自立路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.203613",
+    "longitude": "120.567265"
+  },
+  {
+    "id": "TC_062",
+    "source_location": "后里區三豐路與枋寮路口(后豐大橋)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.289765",
+    "longitude": "120.723251"
+  },
+  {
+    "id": "TC_063",
+    "source_location": "大甲區中山路與育英路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.35118",
+    "longitude": "120.627583"
+  },
+  {
+    "id": "TC_064",
+    "source_location": "太平區東平路、祥順路一段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.135444",
+    "longitude": "120.709175"
+  },
+  {
+    "id": "TC_065",
+    "source_location": "太平區市民大道與環中東路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.145384",
+    "longitude": "120.712531"
+  },
+  {
+    "id": "TC_066",
+    "source_location": "東勢區豐勢路與東關路7段口(北端)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.261611",
+    "longitude": "120.822702"
+  },
+  {
+    "id": "TC_067",
+    "source_location": "石岡區明德路(西段)與豐勢路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.274671",
+    "longitude": "120.782575"
+  },
+  {
+    "id": "TC_068",
+    "source_location": "西屯區市政路與環中路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.162943",
+    "longitude": "120.628977"
+  },
+  {
+    "id": "OFF_NPA_SPEED_22028480ff097e49",
+    "source_location": "中區三民路與公園路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.14563",
+    "longitude": "120.68389"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e686907ebbbd591f",
+    "source_location": "東區建成路521號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.134548",
+    "longitude": "120.69571"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a45afaa159119863",
+    "source_location": "東區旱溪西路二段17巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.149633",
+    "longitude": "120.69949"
+  },
+  {
+    "id": "OFF_NPA_SPEED_481a5403489c6a6f",
+    "source_location": "東區旱溪西路一段300號前(成功國小往南)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.137129",
+    "longitude": "120.69985"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f39595f57bd71595",
+    "source_location": "東區旱溪東路一段與十甲路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.144615",
+    "longitude": "120.70103"
+  },
+  {
+    "id": "OFF_NPA_SPEED_81fed79b5193f5ed",
+    "source_location": "東區環中東路四段近東義街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.14412",
+    "longitude": "120.712036"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d69ed7e994200f72",
+    "source_location": "南區復興路一段129號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.111053",
+    "longitude": "120.6484"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e54b79b26b6d9649",
+    "source_location": "南區文心南路930號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.110003",
+    "longitude": "120.660736"
+  },
+  {
+    "id": "OFF_NPA_SPEED_87ad978321b0b5b0",
+    "source_location": "南區五權南路與忠明南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.11858",
+    "longitude": "120.66175"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b138028503c2ab50",
+    "source_location": "南區南平路97號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.12225",
+    "longitude": "120.66404"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7bfeb16a3c861216",
+    "source_location": "南區忠明南路1265號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.119066",
+    "longitude": "120.68229"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ae92b0fd6c7f93a3",
+    "source_location": "西區五權西一街與五權西路一段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.14296",
+    "longitude": "120.65723"
+  },
+  {
+    "id": "OFF_NPA_SPEED_535f2e1cafa6cf1a",
+    "source_location": "西區忠明南路與忠明南路326巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.13757",
+    "longitude": "120.657326"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b3955b1fa7e706c5",
+    "source_location": "西區福人街與忠明南路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.142597",
+    "longitude": "120.65735"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a2a6a68cf9d46f54",
+    "source_location": "西區建國北路二段101號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.128283",
+    "longitude": "120.66449"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8667728dec0ba9cb",
+    "source_location": "西區建國北路與公舘路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.131802",
+    "longitude": "120.67267"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b019291a5db71f93",
+    "source_location": "北區忠明路與西屯路一段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.15549",
+    "longitude": "120.66273"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ded4a65fdd7963ac",
+    "source_location": "北區中清路一段447號前與漢口路3、4段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.16649",
+    "longitude": "120.673485"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ed1ebf2722c2e75c",
+    "source_location": "北區崇德路一段與進化北路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.16392",
+    "longitude": "120.68831"
+  },
+  {
+    "id": "OFF_NPA_SPEED_06e16c852d91f040",
+    "source_location": "北區進化路與興進路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.156155",
+    "longitude": "120.69441"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e297236429ca2bdb",
+    "source_location": "北區東光路270號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.152458",
+    "longitude": "120.69855"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f5fd1a67bbbff98d",
+    "source_location": "北屯區太原路三段與旱溪東路二段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.17162",
+    "longitude": "120.70083"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0de3eed0e98feb29",
+    "source_location": "西屯區都會園路(往西屯路距都會公園1.35公里)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.196201",
+    "longitude": "120.59475"
+  },
+  {
+    "id": "OFF_NPA_SPEED_55af3b314230fbf6",
+    "source_location": "西屯區臺灣大道四段2088號前(往市區)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.1819",
+    "longitude": "120.5978"
+  },
+  {
+    "id": "OFF_NPA_SPEED_aab47ae9f53a74b5",
+    "source_location": "西屯區臺灣大道四段近東大路一段(側門慢車道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.182938",
+    "longitude": "120.60272"
+  },
+  {
+    "id": "OFF_NPA_SPEED_599e05d85b181e0c",
+    "source_location": "西屯區東大路一段450號前往西屯路三段方向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.18653",
+    "longitude": "120.60414"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d6d0e79f1735d3bd",
+    "source_location": "臺中市西屯區科園路(29號旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.203812",
+    "longitude": "120.60799"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a7083fb982cf4e2c",
+    "source_location": "工業區一路100對面",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.170338",
+    "longitude": "120.61027"
+  },
+  {
+    "id": "OFF_NPA_SPEED_afe1710c072c7940",
+    "source_location": "臺中市西屯區東大路一段與科園路口(快車道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.203625",
+    "longitude": "120.61086"
+  },
+  {
+    "id": "OFF_NPA_SPEED_353d72a670b1a2e8",
+    "source_location": "臺中市西屯區東大路一段與中科路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.209778",
+    "longitude": "120.61238"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7e7bc27d635425ad",
+    "source_location": "西屯區西屯路三段261號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.1901",
+    "longitude": "120.6128"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c30dcd681b8e969e",
+    "source_location": "西屯區福科路617號前往福林路方向中央分隔島",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.186693",
+    "longitude": "120.61284"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a11e081f769123b9",
+    "source_location": "西屯區西屯路三段與遠東街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.18044",
+    "longitude": "120.61391"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e740df9e6343b746",
+    "source_location": "安和路41之8號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.165049",
+    "longitude": "120.618515"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9805822a23a5606e",
+    "source_location": "西屯區安和路99-38號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.171976",
+    "longitude": "120.62116"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b78b5bfbe41e1e12",
+    "source_location": "臺中市西屯區中科路段近科雅東路口(快車道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.207615",
+    "longitude": "120.62186"
+  },
+  {
+    "id": "OFF_NPA_SPEED_caee16f128746f1b",
+    "source_location": "臺中市西屯區中科路段近科雅東路口(慢車道外側)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.20721",
+    "longitude": "120.622116"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8747325cd51ef09a",
+    "source_location": "西屯區環中路三段龍洋巷50-15號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.167393",
+    "longitude": "120.63082"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7b0b5af1e14733d5",
+    "source_location": "朝馬路與環中路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.17032",
+    "longitude": "120.6324"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e393d7cf15fc4511",
+    "source_location": "西屯區市政路123號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.158367",
+    "longitude": "120.63997"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f0a29a78a58caa89",
+    "source_location": "西屯區環中路二段766號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.19317",
+    "longitude": "120.64267"
+  },
+  {
+    "id": "OFF_NPA_SPEED_38613d4b40aac89b",
+    "source_location": "西屯區黎明路三段與僑大五路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.191656",
+    "longitude": "120.64392"
+  },
+  {
+    "id": "OFF_NPA_SPEED_21b4450c20935010",
+    "source_location": "西屯區中彰快速道路12.7K(往烏日方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.194983",
+    "longitude": "120.644775"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b3e98d37e01b798c",
+    "source_location": "西屯區中彰快速道路13.3K(往中清路方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.197182",
+    "longitude": "120.650085"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d77e2812ce55929e",
+    "source_location": "向上路五段往龍井方向(距五權西路1.2K處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.16113",
+    "longitude": "120.587234"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b8b0b6dae6f1f203",
+    "source_location": "南屯區向上路五段(西向東、向市區距離精科路360公尺)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.151878",
+    "longitude": "120.60441"
+  },
+  {
+    "id": "OFF_NPA_SPEED_94c5d1d6370a4284",
+    "source_location": "南屯區永春南路148號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.138643",
+    "longitude": "120.60922"
+  },
+  {
+    "id": "OFF_NPA_SPEED_05ebfacf30aaf366",
+    "source_location": "南屯區五權西路三段225-7號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.154503",
+    "longitude": "120.611015"
+  },
+  {
+    "id": "OFF_NPA_SPEED_df4995de24b0d3b2",
+    "source_location": "南屯區中彰快速道路4.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.129442",
+    "longitude": "120.619804"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7c9d449d1ca86b45",
+    "source_location": "南屯區環中路四段56-8號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.147081",
+    "longitude": "120.62328"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d25a0308c7c13b5b",
+    "source_location": "南屯區向上路三段418號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.145042",
+    "longitude": "120.62725"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0dc934df9bcbf758",
+    "source_location": "南屯區永春東路與益豐路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.140207",
+    "longitude": "120.628395"
+  },
+  {
+    "id": "OFF_NPA_SPEED_421d6514642b9759",
+    "source_location": "南屯區環中路四段643號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.12745",
+    "longitude": "120.62967"
+  },
+  {
+    "id": "OFF_NPA_SPEED_eaa9a697f0e869fd",
+    "source_location": "南屯區五權西路二段1001號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.146921",
+    "longitude": "120.630356"
+  },
+  {
+    "id": "OFF_NPA_SPEED_44bbeaddc746745f",
+    "source_location": "南屯區永春東路1392號對面",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.138615",
+    "longitude": "120.630974"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4c5d12e2f3e58722",
+    "source_location": "南屯區惠中路三段與向上路二段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.14771",
+    "longitude": "120.63971"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fe9fc2e3bc6762ba",
+    "source_location": "南屯區五權西路二段與向上路三段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.13952",
+    "longitude": "120.64006"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e591a49ff3d07d24",
+    "source_location": "文心南路近三民西路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.126032",
+    "longitude": "120.64623"
+  },
+  {
+    "id": "OFF_NPA_SPEED_eccc13799685b8b1",
+    "source_location": "南屯區五權西路二段與文心路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.140085",
+    "longitude": "120.64734"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3a4523dea8a1e392",
+    "source_location": "北屯區四平路仁愛公園旁",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.181917",
+    "longitude": "120.674286"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e4bb5927308ac0b3",
+    "source_location": "北屯區崇德路與崇德八路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.183264",
+    "longitude": "120.68622"
+  },
+  {
+    "id": "OFF_NPA_SPEED_de233ffe13b0680b",
+    "source_location": "北屯區崇德路三段938號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.203175",
+    "longitude": "120.6867"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7c7854fa88850150",
+    "source_location": "文心路四段715號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.171839",
+    "longitude": "120.68926"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3054b21c68a1a7f3",
+    "source_location": "北屯區旱溪東路三段51號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.176659",
+    "longitude": "120.71065"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e7163a2919e44d47",
+    "source_location": "北屯區太原路三段1027-1號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.163551",
+    "longitude": "120.71781"
+  },
+  {
+    "id": "OFF_NPA_SPEED_608c6a70ef0bc497",
+    "source_location": "北屯區軍功路二段571號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.188057",
+    "longitude": "120.71834"
+  },
+  {
+    "id": "OFF_NPA_SPEED_774668c8a1fa2074",
+    "source_location": "北屯區松竹路一段360號前(往環中東路一段方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.180975",
+    "longitude": "120.72484"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9266fa03de2a210b",
+    "source_location": "北屯區太原路三段1225號(新平基督長老教會前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.161688",
+    "longitude": "120.725"
+  },
+  {
+    "id": "OFF_NPA_SPEED_53db39eb0ae3e6bb",
+    "source_location": "北屯區廍子路456號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.167746",
+    "longitude": "120.73345"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f2f8665a5dabd355",
+    "source_location": "北屯區祥順路二段398號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.176296",
+    "longitude": "120.73518"
+  },
+  {
+    "id": "OFF_NPA_SPEED_15c6d9b8ddd44452",
+    "source_location": "北屯區廍子路與廍子路700巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.176615",
+    "longitude": "120.73828"
+  },
+  {
+    "id": "OFF_NPA_SPEED_114c1cdea5d5e4c8",
+    "source_location": "東山路二段100巷(大坑國小往新社)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.196503",
+    "longitude": "120.74759"
+  },
+  {
+    "id": "OFF_NPA_SPEED_59fb68c05117516e",
+    "source_location": "北屯區北屯路與松竹路口(往市區方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.197582",
+    "longitude": "120.748215"
+  },
+  {
+    "id": "OFF_NPA_SPEED_91266b14b9dd637a",
+    "source_location": "北屯區東山路二段151-3號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.198912",
+    "longitude": "120.76548"
+  },
+  {
+    "id": "OFF_NPA_SPEED_42229609c4b469da",
+    "source_location": "豐原大道與西勢路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.238495",
+    "longitude": "120.70353"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6e73826fbc381675",
+    "source_location": "豐原區豐原大道八段(愛心紀念公園前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.24755",
+    "longitude": "120.706635"
+  },
+  {
+    "id": "OFF_NPA_SPEED_eb345db319e6c2bb",
+    "source_location": "中山路與豐原大道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.237238",
+    "longitude": "120.71054"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f20b4c557e4f7125",
+    "source_location": "豐原區國豐路一段501號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.277452",
+    "longitude": "120.71295"
+  },
+  {
+    "id": "OFF_NPA_SPEED_328d1e36f6467117",
+    "source_location": "三豐路二段510號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.275217",
+    "longitude": "120.72201"
+  },
+  {
+    "id": "OFF_NPA_SPEED_895a10ed0133933a",
+    "source_location": "豐原區圓環北路一段與豐洲路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.25743",
+    "longitude": "120.72477"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2ab50b2ac57f91c5",
+    "source_location": "豐原區豐原大道六段516號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.264332",
+    "longitude": "120.72574"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3999340ebcd690e7",
+    "source_location": "豐原大道四段51號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.245043",
+    "longitude": "120.73099"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f3ad59304cf208ec",
+    "source_location": "豐原區豐原大道四段近379號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.24755",
+    "longitude": "120.7364"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c23290bcf64f3a64",
+    "source_location": "豐勢路與國豐路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.268444",
+    "longitude": "120.74963"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6006de30093b2401",
+    "source_location": "東勢區東蘭路(台3線152.3K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.291922",
+    "longitude": "120.79997"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bca9806b2c78a516",
+    "source_location": "東關路七段與豐勢路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.246574",
+    "longitude": "120.83205"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4fda2c1a6f85889e",
+    "source_location": "東勢區東關路六段近262巷",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.222034",
+    "longitude": "120.83718"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2f83dccf60e539e6",
+    "source_location": "大甲區中山路一段近東安路處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.32607",
+    "longitude": "120.608826"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3dc63a1ec953165e",
+    "source_location": "大安溪橋南端橋墩南下車道(經國路東西七路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.365833",
+    "longitude": "120.64162"
+  },
+  {
+    "id": "OFF_NPA_SPEED_331e1c01e1db1315",
+    "source_location": "台61線快速道路157.8K至151.6K(南向北)/148.1K至156.4K(北向南)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.21861",
+    "longitude": "120.52289"
+  },
+  {
+    "id": "OFF_NPA_SPEED_801a21745d32f186",
+    "source_location": "清水區臨港路5段與北堤路與漁港路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.30896",
+    "longitude": "120.52357"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4bd97aee861afb02",
+    "source_location": "環港北路190燈桿(高美濕地景觀橋旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.301151",
+    "longitude": "120.54493"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fed5e7df43ebe617",
+    "source_location": "清水區臨港路與港埠路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.294132",
+    "longitude": "120.55248"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a6dce36d81dd6419",
+    "source_location": "港埠路三段與中社路口(港埠路上、P171)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.320395",
+    "longitude": "120.56591"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d2d3bc8fd70c72b8",
+    "source_location": "清水區臨港路七段(台17線近1K處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.303308",
+    "longitude": "120.58682"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1e633c1b50a8f037",
+    "source_location": "清水區中山路553號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.291664",
+    "longitude": "120.58764"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a05f7567c4380c2e",
+    "source_location": "沙鹿區向上路七段近321號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.210121",
+    "longitude": "120.559746"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dfcb68544d3fc289",
+    "source_location": "沙鹿區臺灣大道七段與英才路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.23361",
+    "longitude": "120.56641"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d855845354681897",
+    "source_location": "沙鹿區臺灣大道七段466號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.232698",
+    "longitude": "120.57241"
+  },
+  {
+    "id": "OFF_NPA_SPEED_75ed922d59805832",
+    "source_location": "沙鹿區中清路七段(台10線5.5K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.253681",
+    "longitude": "120.57488"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e86556ba86affbc5",
+    "source_location": "沙鹿區中清路七段(台10線6.7K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.25025",
+    "longitude": "120.58471"
+  },
+  {
+    "id": "OFF_NPA_SPEED_defc0b172286246f",
+    "source_location": "沙鹿區中清路六段(台10線9.2K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.24623",
+    "longitude": "120.60923"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ad8cd8acebbaf0c9",
+    "source_location": "東大路二段1507號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.240393",
+    "longitude": "120.61459"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a1885b3c61accf80",
+    "source_location": "中清路五段435巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.242786",
+    "longitude": "120.619026"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e1cd83cc401553fc",
+    "source_location": "臺灣大道八段與港埠路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.250887",
+    "longitude": "120.422226"
+  },
+  {
+    "id": "OFF_NPA_SPEED_77e76d32779a087e",
+    "source_location": "中二路3k+587處(建新物流專區旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.252245",
+    "longitude": "120.52082"
+  },
+  {
+    "id": "OFF_NPA_SPEED_43263612daad5bf6",
+    "source_location": "中二路與臺灣大道10段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.255108",
+    "longitude": "120.52259"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d8773204e15a2456",
+    "source_location": "中二路與中橫一路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.257414",
+    "longitude": "120.52318"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f3efb4c00d428d4b",
+    "source_location": "中華路一段202號前(台1線170K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.224024",
+    "longitude": "120.544044"
+  },
+  {
+    "id": "OFF_NPA_SPEED_18913b09ded20125",
+    "source_location": "梧棲區中華路一段(台1線168.5K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.236662",
+    "longitude": "120.548325"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3058a566638bdaf7",
+    "source_location": "后科路三段與二圳路口(G6281BA14燈桿)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.319153",
+    "longitude": "120.710976"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4bd6f8c69b6f603d",
+    "source_location": "后科路三段2號(后里園區汙水處理廠)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.32162",
+    "longitude": "120.721985"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0ada8b47650f055a",
+    "source_location": "后里區三豐路三段與枋寮路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.29135",
+    "longitude": "120.723434"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d8b0a2195b5b6b06",
+    "source_location": "后里區三豐路五段(中社花市前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.33512",
+    "longitude": "120.7308"
+  },
+  {
+    "id": "OFF_NPA_SPEED_567cf31bde55f5ae",
+    "source_location": "后科路二段(盟力公司)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.3199",
+    "longitude": "120.7323"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cf8b509f50f3eece",
+    "source_location": "臺中市后里區后科路一段(友達公司3號保全崗旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.2915",
+    "longitude": "120.7324"
+  },
+  {
+    "id": "OFF_NPA_SPEED_aa5d075a8faccb6e",
+    "source_location": "神岡區民生路122號前(台10線17.4K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.240812",
+    "longitude": "120.675"
+  },
+  {
+    "id": "OFF_NPA_SPEED_713f297db1663997",
+    "source_location": "神岡區崇德路3之1號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.22982",
+    "longitude": "120.69065"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4184d85790641d51",
+    "source_location": "潭子區中山路一段261號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.198017",
+    "longitude": "120.70297"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6207611995e39b7b",
+    "source_location": "潭子區中彰快速道路19.4K(往烏日方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.20075",
+    "longitude": "120.70975"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2ac60f7ca226f6d0",
+    "source_location": "潭子區中彰快速道路19.4K(往太平方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.200447",
+    "longitude": "120.70982"
+  },
+  {
+    "id": "OFF_NPA_SPEED_49e7a708cab06464",
+    "source_location": "潭子區豐興路二段(中89線4.2K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.209267",
+    "longitude": "120.72174"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cfe953c901bf88c7",
+    "source_location": "潭子區豐興路二段(中89線3.96K北上)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.210611",
+    "longitude": "120.72229"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d39c4276d49541c8",
+    "source_location": "大雅區東大路二段與月祥路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.220121",
+    "longitude": "120.615295"
+  },
+  {
+    "id": "OFF_NPA_SPEED_242e974443ee8729",
+    "source_location": "臺中市大雅區科雅西路段(橋椿公司旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.218575",
+    "longitude": "120.621956"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2d70c9fb1efd2ba9",
+    "source_location": "臺中市大雅區科雅路段(和大公司旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.216934",
+    "longitude": "120.623314"
+  },
+  {
+    "id": "OFF_NPA_SPEED_698a97086473f80d",
+    "source_location": "大雅區中科路1088號前往永和路方向快慢分隔島",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.205421",
+    "longitude": "120.63207"
+  },
+  {
+    "id": "OFF_NPA_SPEED_153e3597705fd64a",
+    "source_location": "中清路四段397號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.232218",
+    "longitude": "120.63916"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bb97f7307483a829",
+    "source_location": "大雅區科雅路與平和路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.22963",
+    "longitude": "120.64325"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fed2076da4d9eab2",
+    "source_location": "大雅區雅環路一段與雅潭路四段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.221212",
+    "longitude": "120.65354"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3cef1a89f5367368",
+    "source_location": "民生路四段55號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.23644",
+    "longitude": "120.66809"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7d3de9b22819b05e",
+    "source_location": "大雅區雅潭路三段與雅潭路三段400巷口(橋上)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.215734",
+    "longitude": "120.67085"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f621da7727f2c8ca",
+    "source_location": "石岡區明德路68之2號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.27415",
+    "longitude": "120.77903"
+  },
+  {
+    "id": "OFF_NPA_SPEED_59de87dca804f7d4",
+    "source_location": "石岡區豐勢路與廣華街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.275433",
+    "longitude": "120.78272"
+  },
+  {
+    "id": "OFF_NPA_SPEED_255f7c85f7cfbd60",
+    "source_location": "外埔區甲后路三段與水頭一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.33259",
+    "longitude": "120.65483"
+  },
+  {
+    "id": "OFF_NPA_SPEED_646e4f6974be482d",
+    "source_location": "西濱公路(台61線)143.5K(近南埔路)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.339993",
+    "longitude": "120.571175"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ec3f3aad6e0287bc",
+    "source_location": "烏日區環中路八段599號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.0466",
+    "longitude": "120.38841"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0125f398286969ab",
+    "source_location": "烏日區沙田路一段與振興街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.11332",
+    "longitude": "120.587204"
+  },
+  {
+    "id": "OFF_NPA_SPEED_03404671bdfebbf8",
+    "source_location": "烏日區中山路三段917號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.11225",
+    "longitude": "120.59575"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4cc1cb6ce7bc353a",
+    "source_location": "烏日區環河路二段(近春源鋼鐵公司)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.09453",
+    "longitude": "120.637"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1f4527ce4b401bd4",
+    "source_location": "烏日區溪南路一段與復光二巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.095722",
+    "longitude": "120.64157"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ae565292746dc0ee",
+    "source_location": "環港南路009至010燈桿間(西門子公司北側)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.222109",
+    "longitude": "120.47343"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b8993c09b35feac0",
+    "source_location": "環港南路81至82號燈桿間",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.208727",
+    "longitude": "120.48009"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e2b367ad89d6b554",
+    "source_location": "中南一路6K+222公尺處(中龍鋼鐵旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.220963",
+    "longitude": "120.497734"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6f84966dc322712c",
+    "source_location": "龍井區西濱路二段與臨港東路二段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.198784",
+    "longitude": "120.51382"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a412135d7351f88b",
+    "source_location": "龍井區中華路二段480號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.208696",
+    "longitude": "120.53984"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f1eaff982f53ade9",
+    "source_location": "龍井區中華路一段(台1線175.5k)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.178783",
+    "longitude": "120.54362"
+  },
+  {
+    "id": "OFF_NPA_SPEED_473e2a6c68927078",
+    "source_location": "龍井區向上路6段與中興路口至沙鹿區向上路6段與自立路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.18763",
+    "longitude": "120.57346"
+  },
+  {
+    "id": "OFF_NPA_SPEED_07dfa38f1ae284da",
+    "source_location": "龍井區向上路六段(中136線10.2K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.176645",
+    "longitude": "120.57916"
+  },
+  {
+    "id": "OFF_NPA_SPEED_36ba555a548936d9",
+    "source_location": "龍井區臺灣大道六段與水裡社路口處(台12線10.1K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.192793",
+    "longitude": "120.57993"
+  },
+  {
+    "id": "OFF_NPA_SPEED_119f46820237e80c",
+    "source_location": "臺灣大道五段與遊園南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.186035",
+    "longitude": "120.586006"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cc6f3b9bf61929d2",
+    "source_location": "霧峰區中正路569-9號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.02899",
+    "longitude": "120.41613"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5ab5517ab1c32c40",
+    "source_location": "霧峰區環河路一段702號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.087242",
+    "longitude": "120.65812"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2a983c2af8a59ec7",
+    "source_location": "環河路一段638號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.085323",
+    "longitude": "120.65899"
+  },
+  {
+    "id": "OFF_NPA_SPEED_725018fbf6cbeece",
+    "source_location": "霧峰區中投公路11.4K(南下)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.037436",
+    "longitude": "120.68192"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dc6f0491bd9687dc",
+    "source_location": "霧峰區中投公路11.5K(北上)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.036856",
+    "longitude": "120.68279"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6fdd07f29e7bbb07",
+    "source_location": "霧峰區林森路與草湖路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.05517",
+    "longitude": "120.69852"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2b67b6ef133bc1f1",
+    "source_location": "中正路1236號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.075089",
+    "longitude": "120.69999"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b948e0bdcddbdae8",
+    "source_location": "太平區中彰快速道路27.5K(往大里方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.136902",
+    "longitude": "120.70988"
+  },
+  {
+    "id": "OFF_NPA_SPEED_107ca5c23cc0446f",
+    "source_location": "太平區市民大道一段與溪洲西路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.1413",
+    "longitude": "120.71361"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5287da46818940cc",
+    "source_location": "太平區中彰快速道路25.9K(往潭子方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.149885",
+    "longitude": "120.71485"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3e391525787c1438",
+    "source_location": "太平區環中東路三段(育才路與樹孝路67巷間)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.154285",
+    "longitude": "120.71678"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a59413e963dd90a3",
+    "source_location": "太平區祥順路一段310號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.15363",
+    "longitude": "120.72522"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6e7691228cf460aa",
+    "source_location": "太平區太堤東路與光興路1343巷口 （南往北方向）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.12292",
+    "longitude": "120.73434"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9621a2b2fc5d99f4",
+    "source_location": "長龍路一段139號對面",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.131016",
+    "longitude": "120.74129"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ee0502f18cc5bb17",
+    "source_location": "長龍路四段25巷",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.107172",
+    "longitude": "120.78538"
+  },
+  {
+    "id": "OFF_NPA_SPEED_00826aa86a5044d5",
+    "source_location": "長龍路四段35.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.09579",
+    "longitude": "120.80873"
+  },
+  {
+    "id": "OFF_NPA_SPEED_09a038305394fd72",
+    "source_location": "大里區環河路一段188號(中來水泥廠前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.0522",
+    "longitude": "120.40692"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cfdb22738644ea16",
+    "source_location": "大里區國光路二段505號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.0669",
+    "longitude": "120.40746"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a0a68132ed3e1b8c",
+    "source_location": "大里區國光路一段72號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.05835",
+    "longitude": "120.41064"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e73482cddf9c5e5d",
+    "source_location": "大里區中投公路4.5K(南下)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.089636",
+    "longitude": "120.66426"
+  },
+  {
+    "id": "OFF_NPA_SPEED_742a450e28c660bf",
+    "source_location": "大里區中投公路4.4K(北上)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.09063",
+    "longitude": "120.66457"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9b9bb418f71d5d10",
+    "source_location": "德芳路與樹王路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.103065",
+    "longitude": "120.67519"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5cf82d5d3e7dd8a0",
+    "source_location": "台74線35K(往太平方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.100637",
+    "longitude": "120.69191"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0055ed5db0572049",
+    "source_location": "大里區大峰路與中山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.10492",
+    "longitude": "120.69316"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e17fe204e5b08514",
+    "source_location": "中興路一段288號(財政部印刷廠後門前往霧峰方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.087082",
+    "longitude": "120.69613"
+  }
+]

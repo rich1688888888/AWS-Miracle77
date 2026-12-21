@@ -1,0 +1,59 @@
+name: Validate and deploy Miracle77
+
+on:
+  workflow_dispatch:
+    inputs:
+      deploy_infrastructure:
+        description: Deploy the reviewed final-project SAM stack
+        type: boolean
+        default: false
+  pull_request:
+  push:
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+    - run: python -m pip install boto3 pyyaml beautifulsoup4
+    - run: python -m unittest discover -s infra -p test_final_project.py
+    - run: python verify_site_info.py
+    - run: node test_trip_local.js && node test_static_map.js
+  deploy:
+    needs: validate
+    if: github.event_name == 'workflow_dispatch' 
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v4
+
+    - name: Configure AWS Credentials
+      uses: aws-actions/configure-aws-credentials@v4
+      with:
+        aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+        aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        aws-session-token: ${{ secrets.AWS_SESSION_TOKEN }}
+        aws-region: ${{ secrets.AWS_REGION }}
+
+    - name: Deploy and verify final-project infrastructure
+      if: inputs.deploy_infrastructure
+      run: python infra/deploy_final.py
+
+    - name: Prepare website assets
+      run: python prepare_deploy.py
+
+    - name: Deploy to S3
+      run: |
+        aws s3 sync deploy/site/ s3://${{ secrets.AWS_S3_BUCKET }}

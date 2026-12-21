@@ -1,0 +1,572 @@
+[
+  {
+    "id": "TTT_001",
+    "source_location": "臺11線84.13K（長光段）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.329168",
+    "longitude": "121.46233"
+  },
+  {
+    "id": "TTT_002",
+    "source_location": "臺11線106.95K(美山段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.153273",
+    "longitude": "121.39851"
+  },
+  {
+    "id": "TTT_003",
+    "source_location": "臺東縣卑南鄉臺11線152.58K(莿桐段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.828313",
+    "longitude": "121.185976"
+  },
+  {
+    "id": "TTT_004",
+    "source_location": "臺東縣臺東市中興路2段138巷與水防道路岔口(太平 溪右岸光明社區)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.768339",
+    "longitude": "121.130550"
+  },
+  {
+    "id": "TTT_005",
+    "source_location": "臺9線315.82K（米國學校）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.061531",
+    "longitude": "121.16925"
+  },
+  {
+    "id": "TTT_006",
+    "source_location": "臺9線340.89K（鹿鳴橋北端）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.893963",
+    "longitude": "121.09514"
+  },
+  {
+    "id": "TTT_007",
+    "source_location": "臺東縣臺東市臺9線362.65K(中興陸橋南端)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7735685",
+    "longitude": "121.1008358"
+  },
+  {
+    "id": "TTT_008",
+    "source_location": "臺9線365.23K(體育中學前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.7717",
+    "longitude": "121.07627"
+  },
+  {
+    "id": "TTT_009",
+    "source_location": "臺9線383.65K(代天宮)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.640696",
+    "longitude": "121.0167"
+  },
+  {
+    "id": "TTT_010",
+    "source_location": "臺東縣太麻里鄉臺9線388.24K(太麻里街口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6033888",
+    "longitude": "121.0013554"
+  },
+  {
+    "id": "TTT_011",
+    "source_location": "臺9線398.65K(金崙大橋南端)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.522211",
+    "longitude": "120.965706"
+  },
+  {
+    "id": "TTT_012",
+    "source_location": "臺9線417.86K(大武國中)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.363562",
+    "longitude": "120.90737"
+  },
+  {
+    "id": "TTT_013",
+    "source_location": "臺東縣臺東市臺11線172K(大學路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7206699",
+    "longitude": "121.0852716"
+  },
+  {
+    "id": "TTT_014",
+    "source_location": "臺東縣東49-1線與臺東市更生北路633巷路口(太平溪 左岸南王橋)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7800737",
+    "longitude": "121.1099449"
+  },
+  {
+    "id": "TTT_015",
+    "source_location": "臺東縣臺東市新生路與正氣路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.757119",
+    "longitude": "121.143090"
+  },
+  {
+    "id": "TTT_016",
+    "source_location": "臺東縣臺東市中華路與桂林北路口(長沙街口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.747132",
+    "longitude": "121.143875"
+  },
+  {
+    "id": "TTT_017",
+    "source_location": "臺東縣達仁鄉臺9戊線3.94~9.92K(森永至壽卡休憩 亭) -北往南偵測距離5799.4公尺、南往北偵測距離 5853.6公尺",
+    "status": "review",
+    "query": "",
+    "matched_location": "",
+    "note": "原公告各座標已另列為官方點位；不推估端點間道路形狀",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TTT_018",
+    "source_location": "臺東縣成功鎮臺11線126.13~129.61K(小馬段)-北往 南為臺11線126.1828~129.6056K偵測距離3422.8公 尺、南往北為臺11線129.5721~126.1378K偵測距離 3434.3公尺",
+    "status": "review",
+    "query": "",
+    "matched_location": "",
+    "note": "原公告各座標已另列為官方點位；不推估端點間道路形狀",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TTT_019",
+    "source_location": "臺東縣達仁鄉臺9線433.07~433.72K(草埔森永隧道北 上)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.258216",
+    "longitude": "120.832788"
+  },
+  {
+    "id": "TTT_020",
+    "source_location": "臺東縣達仁鄉臺9線433.07~433.72K(草埔森永隧道南 下)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.2584494",
+    "longitude": "120.8321423"
+  },
+  {
+    "id": "TTT_021",
+    "source_location": "臺東縣臺東市臺東火車站前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7935486",
+    "longitude": "121.1235964"
+  },
+  {
+    "id": "TTT_022",
+    "source_location": "臺東縣臺東市更生路(更生北路)與志航路口(連航路)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7769681",
+    "longitude": "121.1269637"
+  },
+  {
+    "id": "TTT_023",
+    "source_location": "臺東縣臺東市傳廣路與更生路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7613599",
+    "longitude": "121.1438831"
+  },
+  {
+    "id": "TTT_024",
+    "source_location": "臺東縣臺東市四維路與更生路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.765351",
+    "longitude": "121.138811"
+  },
+  {
+    "id": "TTT_025",
+    "source_location": "臺東縣臺東市博愛路與新生路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.754410",
+    "longitude": "121.145979"
+  },
+  {
+    "id": "TTT_026",
+    "source_location": "臺東縣臺東市博愛路與鐵花路口(含桂林北路)",
+    "status": "review",
+    "query": "",
+    "matched_location": "",
+    "note": "原公告各座標已另列為官方點位；不推估端點間道路形狀",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TTT_027",
+    "source_location": "臺東縣臺東市新生路與南京路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.755321",
+    "longitude": "121.145049"
+  },
+  {
+    "id": "TTT_028",
+    "source_location": "臺東縣臺東市傳廣路與正氣路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.757226",
+    "longitude": "121.143973"
+  },
+  {
+    "id": "TTT_029",
+    "source_location": "臺東縣臺東市正氣路與傳廣路口至正氣路與南京路口 (正氣路臺東商校路段)",
+    "status": "review",
+    "query": "",
+    "matched_location": "",
+    "note": "原公告各座標已另列為官方點位；不推估端點間道路形狀",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TTT_030",
+    "source_location": "臺東縣臺東市新生路(含縣道東49-1線)與中興路口、 中興路與中興路618巷口",
+    "status": "review",
+    "query": "",
+    "matched_location": "",
+    "note": "原公告各座標已另列為官方點位；不推估端點間道路形狀",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "TTT_031",
+    "source_location": "臺東縣臺東市四維路與中華路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.757631",
+    "longitude": "121.156394"
+  },
+  {
+    "id": "TTT_032",
+    "source_location": "臺東縣臺東市中華路四段與臨海路三段路口 (含中華路四段600、611巷口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.727916",
+    "longitude": "121.105190"
+  },
+  {
+    "id": "TTT_033",
+    "source_location": "臺東縣臺11線與東河鄉南東河420號前岔口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.968252",
+    "longitude": "121.304328"
+  },
+  {
+    "id": "TTT_034",
+    "source_location": "臺東縣臺東市興安路一段與文昌路口(含興安路一段 200巷口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.790651",
+    "longitude": "121.127418"
+  },
+  {
+    "id": "TTT_035",
+    "source_location": "臺東縣臺東市中華路二段與漢陽北路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.743522",
+    "longitude": "121.136440"
+  },
+  {
+    "id": "TTT_036",
+    "source_location": "臺東縣臺東市民航路與山西路一段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.753608",
+    "longitude": "121.117375"
+  },
+  {
+    "id": "TTT_037",
+    "source_location": "臺東縣臺東市新生路與中華路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.751083",
+    "longitude": "121.149962"
+  },
+  {
+    "id": "TTT_038",
+    "source_location": "臺東縣臺東市新生路與中山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.752633",
+    "longitude": "121.148088"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e4bedd14fbf66b5f",
+    "source_location": "臺11線172K(大學路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.72067",
+    "longitude": "121.08527"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8269f48fc8925a62",
+    "source_location": "臺東市臺9乙線10.64K(中興陸橋南端)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.77357",
+    "longitude": "121.10084"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b6eb4b6f8057cc80",
+    "source_location": "臺11線168K(台糖加油站北方)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.728771",
+    "longitude": "121.12073"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c2756f72ebac9029",
+    "source_location": "中興路2段138巷與水防道路岔口處(太平溪右岸光明社區)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.76834",
+    "longitude": "121.13055"
+  },
+  {
+    "id": "OFF_NPA_SPEED_57da1da778e2c3aa",
+    "source_location": "臺11線129.61至126.13K(小馬)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.980171",
+    "longitude": "121.30966"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3c9fb2d3fe5346d2",
+    "source_location": "臺11線126.13K至129.61(小馬)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.007769",
+    "longitude": "121.323524"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fcc96f882701a087",
+    "source_location": "臺11線123.75K(都歷段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.027685",
+    "longitude": "121.33215"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7ba4d909b4645fca",
+    "source_location": "臺9戊線9.92K(壽卡休憩亭)至3.94K森永區間測速",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.254738",
+    "longitude": "120.84108"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8f0a828dca9f331c",
+    "source_location": "臺9戊線3.94K(森永所)至9.92K壽卡休息亭區間測速",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.277948",
+    "longitude": "120.86456"
+  },
+  {
+    "id": "TTT_017_P01",
+    "source_location": "臺東縣達仁鄉臺9戊線3.94~9.92K(森永至壽卡休憩 亭) -北往南偵測距離5799.4公尺、南往北偵測距離 5853.6公尺（官方點位1）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表列出的個別座標；點位編號不推定行駛方向或起終點次序",
+    "latitude": "22.2779495",
+    "longitude": "120.8645642"
+  },
+  {
+    "id": "TTT_017_P02",
+    "source_location": "臺東縣達仁鄉臺9戊線3.94~9.92K(森永至壽卡休憩 亭) -北往南偵測距離5799.4公尺、南往北偵測距離 5853.6公尺（官方點位2）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表列出的個別座標；點位編號不推定行駛方向或起終點次序",
+    "latitude": "22.254910",
+    "longitude": "120.841083"
+  },
+  {
+    "id": "TTT_018_P01",
+    "source_location": "臺東縣成功鎮臺11線126.13~129.61K(小馬段)-北往 南為臺11線126.1828~129.6056K偵測距離3422.8公 尺、南往北為臺11線129.5721~126.1378K偵測距離 3434.3公尺（官方點位1）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表列出的個別座標；點位編號不推定行駛方向或起終點次序",
+    "latitude": "23.007769",
+    "longitude": "121.323528"
+  },
+  {
+    "id": "TTT_018_P02",
+    "source_location": "臺東縣成功鎮臺11線126.13~129.61K(小馬段)-北往 南為臺11線126.1828~129.6056K偵測距離3422.8公 尺、南往北為臺11線129.5721~126.1378K偵測距離 3434.3公尺（官方點位2）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表列出的個別座標；點位編號不推定行駛方向或起終點次序",
+    "latitude": "22.980172",
+    "longitude": "121.309662"
+  },
+  {
+    "id": "TTT_026_P01",
+    "source_location": "臺東縣臺東市博愛路與鐵花路口(含桂林北路)（官方點位1）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表列出的個別座標；點位編號不推定行駛方向或起終點次序",
+    "latitude": "22.753813",
+    "longitude": "121.145427"
+  },
+  {
+    "id": "TTT_026_P02",
+    "source_location": "臺東縣臺東市博愛路與鐵花路口(含桂林北路)（官方點位2）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表列出的個別座標；點位編號不推定行駛方向或起終點次序",
+    "latitude": "22.753677",
+    "longitude": "121.145143"
+  },
+  {
+    "id": "TTT_029_P01",
+    "source_location": "臺東縣臺東市正氣路與傳廣路口至正氣路與南京路口 (正氣路臺東商校路段)（官方點位1）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表列出的個別座標；點位編號不推定行駛方向或起終點次序",
+    "latitude": "22.757187",
+    "longitude": "121.143973"
+  },
+  {
+    "id": "TTT_029_P02",
+    "source_location": "臺東縣臺東市正氣路與傳廣路口至正氣路與南京路口 (正氣路臺東商校路段)（官方點位2）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表列出的個別座標；點位編號不推定行駛方向或起終點次序",
+    "latitude": "22.756804",
+    "longitude": "121.146473"
+  },
+  {
+    "id": "TTT_030_P01",
+    "source_location": "臺東縣臺東市新生路(含縣道東49-1線)與中興路口、 中興路與中興路618巷口（官方點位1）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表列出的個別座標；點位編號不推定行駛方向或起終點次序",
+    "latitude": "22.766135",
+    "longitude": "121.133435"
+  },
+  {
+    "id": "TTT_030_P02",
+    "source_location": "臺東縣臺東市新生路(含縣道東49-1線)與中興路口、 中興路與中興路618巷口（官方點位2）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表列出的個別座標；點位編號不推定行駛方向或起終點次序",
+    "latitude": "22.766248",
+    "longitude": "121.133769"
+  }
+]

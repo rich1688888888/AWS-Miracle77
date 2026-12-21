@@ -1,0 +1,882 @@
+[
+  {
+    "id": "MIA_001",
+    "source_location": "台61線北向122.6公里至115.6公里 台61線南向122.2公里至130.2公里",
+    "status": "review",
+    "query": "苗栗縣台61線北向122.6公里至115.6公里台61線南向122.2公里至130.2公里",
+    "matched_location": "苗栗縣苗栗市中正路１２１８巷和中正路１１７０巷１９弄交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "MIA_002",
+    "source_location": "台13甲線南向8.3公里至9.5公里 台13甲線北向9.5公里至8.3公里",
+    "status": "review",
+    "query": "苗栗縣台13甲線南向8.3公里至9.5公里台13甲線北向9.5公里至8.3公里",
+    "matched_location": "新北市永和區環河西路一段９５巷和環河西路一段９５巷４弄交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "MIA_003",
+    "source_location": "台13甲線南向9.8公里至11公里 台13甲線北向11公里至9.8公里",
+    "status": "review",
+    "query": "苗栗縣台13甲線南向9.8公里至11公里台13甲線北向11公里至9.8公里",
+    "matched_location": "桃園市楊梅區高鐵南路十段１１巷和楊湖路三段４２１巷８２弄交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "MIA_004",
+    "source_location": "縣道140線東向16.2公里至16.9公里 縣道140線西向16.9公里至16.2公里",
+    "status": "review",
+    "query": "苗栗縣縣道140線東向16.2公里至16.9公里縣道140線西向16.9公里至16.2公里",
+    "matched_location": "臺中市豐原區豐原大道七段１６２巷和豐原大道七段１６２巷３５弄交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "MIA_005",
+    "source_location": "縣道140線東向23.1公里至25.1公里 縣道140線西向25.1公里至23.1公里",
+    "status": "review",
+    "query": "苗栗縣縣道140線東向23.1公里至25.1公里縣道140線西向25.1公里至23.1公里",
+    "matched_location": "臺北市大安區忠孝東路三段２５１巷和忠孝東路三段２５１巷８弄交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "MIA_006",
+    "source_location": "台3線南向103.2公里至108公里 台3線北向108公里至103.2公里",
+    "status": "review",
+    "query": "苗栗縣台3線南向103.2公里至108公里台3線北向108公里至103.2公里",
+    "matched_location": "彰化縣彰化市介壽北路１０８巷和介壽北路１０８巷３弄交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "MIA_007",
+    "source_location": "台3線南向114.3公里至123.6公里 台3線北向123.6公里至114.3公里",
+    "status": "review",
+    "query": "苗栗縣台3線南向114.3公里至123.6公里台3線北向123.6公里至114.3公里",
+    "matched_location": "苗栗縣頭份市中華路１６２６巷和中華路１６２６巷３弄交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "MIA_008",
+    "source_location": "中華路與自強路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.690542",
+    "longitude": "120.91287"
+  },
+  {
+    "id": "MIA_009",
+    "source_location": "頭份市中正路與信東路口",
+    "status": "verified",
+    "query": "苗栗縣頭份市中正路和信東路交叉路口",
+    "matched_location": "苗栗縣頭份市中正路和信東路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.687435",
+    "longitude": "120.910864"
+  },
+  {
+    "id": "MIA_010",
+    "source_location": "中央路與自強路口周邊道路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.687279",
+    "longitude": "120.906876"
+  },
+  {
+    "id": "MIA_011",
+    "source_location": "頭份市中央路與中興路口",
+    "status": "verified",
+    "query": "苗栗縣頭份市中央路和中興路交叉路口",
+    "matched_location": "苗栗縣頭份市中央路和中興路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.691340",
+    "longitude": "120.902807"
+  },
+  {
+    "id": "MIA_012",
+    "source_location": "中央路與永貞路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.69416",
+    "longitude": "120.88549"
+  },
+  {
+    "id": "MIA_013",
+    "source_location": "竹南鎮環市路三段與光復路口",
+    "status": "verified",
+    "query": "苗栗縣竹南鎮環市路三段和光復路交叉路口",
+    "matched_location": "苗栗縣竹南鎮光復路和環市路三段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.693345",
+    "longitude": "120.879572"
+  },
+  {
+    "id": "MIA_014",
+    "source_location": "公館鄉台6線與苗26-2線口",
+    "status": "review",
+    "query": "苗栗縣公館鄉台6線和2線交叉路口",
+    "matched_location": "苗栗縣公館鄉福愛路和館忠路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "MIA_015",
+    "source_location": "苗栗市中正路與為公路口周邊道路",
+    "status": "verified",
+    "query": "苗栗縣苗栗市中正路和為公路交叉路口",
+    "matched_location": "苗栗縣苗栗市中正路和為公路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.569922",
+    "longitude": "120.824511"
+  },
+  {
+    "id": "MIA_016",
+    "source_location": "苗栗市恭敬路與信義街口",
+    "status": "verified",
+    "query": "苗栗縣苗栗市恭敬路和信義街交叉路口",
+    "matched_location": "苗栗縣苗栗市信義街和恭敬路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.550805",
+    "longitude": "120.815170"
+  },
+  {
+    "id": "MIA_017",
+    "source_location": "苑裡鎮中山路與為公路口",
+    "status": "verified",
+    "query": "苗栗縣苑裡鎮中山路和為公路交叉路口",
+    "matched_location": "苗栗縣苑裡鎮中山路和為公路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.443326",
+    "longitude": "120.651752"
+  },
+  {
+    "id": "MIA_018",
+    "source_location": "苗栗市中山路與為公路口",
+    "status": "verified",
+    "query": "苗栗縣苗栗市中山路和為公路交叉路口",
+    "matched_location": "苗栗縣苗栗市中山路和為公路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.569966",
+    "longitude": "120.823731"
+  },
+  {
+    "id": "MIA_019",
+    "source_location": "苗栗市英才路與正發路口",
+    "status": "verified",
+    "query": "苗栗縣苗栗市英才路和正發路交叉路口",
+    "matched_location": "苗栗縣苗栗市正發路和英才路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.569421",
+    "longitude": "120.820968"
+  },
+  {
+    "id": "MIA_020",
+    "source_location": "苗栗市國華路與民族路口",
+    "status": "verified",
+    "query": "苗栗縣苗栗市國華路和民族路交叉路口",
+    "matched_location": "苗栗縣苗栗市民族路和國華路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.564419",
+    "longitude": "120.813857"
+  },
+  {
+    "id": "MIA_021",
+    "source_location": "竹南鎮博愛街與大營路口",
+    "status": "verified",
+    "query": "苗栗縣竹南鎮博愛街和大營路交叉路口",
+    "matched_location": "苗栗縣竹南鎮大營路和博愛街交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.687038",
+    "longitude": "120.872809"
+  },
+  {
+    "id": "MIA_022",
+    "source_location": "苑裡鎮世界路與新興路口",
+    "status": "verified",
+    "query": "苗栗縣苑裡鎮世界路和新興路交叉路口",
+    "matched_location": "苗栗縣苑裡鎮世界路一段和新興路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.438788",
+    "longitude": "120.657347"
+  },
+  {
+    "id": "MIA_023",
+    "source_location": "苗栗市中正路905號前公車停靠區及禁臨停區 (中正路及光復路三角公園周邊道路)",
+    "status": "review",
+    "query": "苗栗縣苗栗市中正路905號前公車停靠區及禁臨停區",
+    "matched_location": "苗栗縣苗栗市中苗里４鄰中正路５２３巷美喬８號",
+    "note": "NLSC returned an address but the source detail was not exact",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "MIA_024",
+    "source_location": "竹南鎮竹南火車站(前、後站圓環周邊道路)",
+    "status": "review",
+    "query": "苗栗縣竹南鎮竹南火車站",
+    "matched_location": "苗栗縣竹南鎮竹圍街９３巷和復興路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "OFF_NPA_SPEED_eacf6ef4d3d6288c",
+    "source_location": "台13線35.2公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.522364",
+    "longitude": "120.792854"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3b2cba78781394cf",
+    "source_location": "新川里柑園5號前處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.578798",
+    "longitude": "120.80374"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bd7067e2429d3005",
+    "source_location": "台13線30.3公里處(苗商後方)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.557383",
+    "longitude": "120.81373"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b90893bb45842908",
+    "source_location": "英才路與文發路 口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.590336",
+    "longitude": "120.81526"
+  },
+  {
+    "id": "OFF_NPA_SPEED_eda53d15a6a2779c",
+    "source_location": "台72線13.8公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.544853",
+    "longitude": "120.83142"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a203ee5312e1c47e",
+    "source_location": "台6線(經國路)14.5公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.551407",
+    "longitude": "120.83144"
+  },
+  {
+    "id": "OFF_NPA_SPEED_03cdaf1d93357509",
+    "source_location": "台1線140.8公里處(臨海路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.4435",
+    "longitude": "120.64825"
+  },
+  {
+    "id": "OFF_NPA_SPEED_227ab4af627cd843",
+    "source_location": "140線8.1公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.37995",
+    "longitude": "120.68583"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dd145ee6afa97919",
+    "source_location": "縣道140線8.6公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.376858",
+    "longitude": "120.689186"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2a14e2c65f30e45c",
+    "source_location": "台61線北向122.6公里至115.6公里及台61線122.2公里至130.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.494154",
+    "longitude": "120.67632"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cce485f0031f4cb2",
+    "source_location": "128線2.4公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.496456",
+    "longitude": "120.69913"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0d711643946e91d2",
+    "source_location": "台1己線2.3公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.670029",
+    "longitude": "120.86368"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6bbb9d8c7c2524af",
+    "source_location": "全天路與國祥街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.676628",
+    "longitude": "120.86768"
+  },
+  {
+    "id": "OFF_NPA_SPEED_52cb0fe350027388",
+    "source_location": "台61線88.15公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.717684",
+    "longitude": "120.86775"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5cd516ab92253ea2",
+    "source_location": "環市路與公教路口處（清寧橋前）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.692722",
+    "longitude": "120.87718"
+  },
+  {
+    "id": "OFF_NPA_SPEED_909ab9fd8a5fd45a",
+    "source_location": "永貞路與勝利街口處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.69521",
+    "longitude": "120.885445"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a3fc549c9a81f55b",
+    "source_location": "公義路1557號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.720804",
+    "longitude": "120.90529"
+  },
+  {
+    "id": "OFF_NPA_SPEED_43ed7994bd472c63",
+    "source_location": "中華路240號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.712439",
+    "longitude": "120.92275"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dd442c3fb0acec69",
+    "source_location": "台13線12.1公里處（尖山國小前）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.65347",
+    "longitude": "120.88288"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4d0290cf27df007a",
+    "source_location": "中華路440號處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.674002",
+    "longitude": "120.89102"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2ef8a9a21333d9c4",
+    "source_location": "中央路(頭份國中前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.692188",
+    "longitude": "120.90152"
+  },
+  {
+    "id": "OFF_NPA_SPEED_076fbf1bdcd33cf4",
+    "source_location": "中華路與自強路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.690813",
+    "longitude": "120.9131"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ee56703af7df241e",
+    "source_location": "正興路與水源路口處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.674433",
+    "longitude": "120.91392"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2f47ad82f3c6711a",
+    "source_location": "中正一路與124甲線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.686438",
+    "longitude": "120.92912"
+  },
+  {
+    "id": "OFF_NPA_SPEED_16347b6bb1f704d0",
+    "source_location": "124線8.45公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.685402",
+    "longitude": "120.93603"
+  },
+  {
+    "id": "OFF_NPA_SPEED_36354c59a62f4b00",
+    "source_location": "縣道124丙線8.4公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.67302",
+    "longitude": "120.94552"
+  },
+  {
+    "id": "OFF_NPA_SPEED_89053de98d297a1f",
+    "source_location": "124線9.8公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.680124",
+    "longitude": "120.94835"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dcf94ba4a9d7026b",
+    "source_location": "124線10.75公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.681976",
+    "longitude": "120.95703"
+  },
+  {
+    "id": "OFF_NPA_SPEED_68d96aa6563a9ca6",
+    "source_location": "台61線105.3公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.610762",
+    "longitude": "120.75758"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dc7c0a5e4500a1d6",
+    "source_location": "台6線0公里+992m",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.60738",
+    "longitude": "120.7674"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bed5e18c8c7a7d5d",
+    "source_location": "台61線與苗11線口處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.637379",
+    "longitude": "120.78327"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e3dada2e54d8bf04",
+    "source_location": "台6線3.7公里處(後龍交流道附近)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.594868",
+    "longitude": "120.78955"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bf60ad497da8fea0",
+    "source_location": "台72線3.4公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.606695",
+    "longitude": "120.79818"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4e76329e2ebd126c",
+    "source_location": "台61線97.55公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.657776",
+    "longitude": "120.81203"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4903a64f53a6a69f",
+    "source_location": "台13甲線12.4公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.607538",
+    "longitude": "120.832245"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b7a75096d6721579",
+    "source_location": "台3線142.2公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.338886",
+    "longitude": "120.82357"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4d8358aaa8950dba",
+    "source_location": "台3線146.8公里處（豐田國小旁）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.3246",
+    "longitude": "120.823845"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0bf08c1a61ef80cf",
+    "source_location": "台3線141公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.348303",
+    "longitude": "120.8283"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d967eba799837751",
+    "source_location": "台3線137.2公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.37388",
+    "longitude": "120.842674"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c861303fbda748ef",
+    "source_location": "台3線131.6公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.409588",
+    "longitude": "120.86529"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ebd86366f308f6e7",
+    "source_location": "台3線127.3公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.445524",
+    "longitude": "120.87404"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ea8fff89f124eab0",
+    "source_location": "台72線24公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.46855",
+    "longitude": "120.81822"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4b9cce7c7e2756cd",
+    "source_location": "台6線與苗26線口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.529028",
+    "longitude": "120.81877"
+  },
+  {
+    "id": "OFF_NPA_SPEED_93bb09ac314ab8fc",
+    "source_location": "119甲線(沿山道)3.4公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.512255",
+    "longitude": "120.835365"
+  },
+  {
+    "id": "OFF_NPA_SPEED_68cffd12cd3e8612",
+    "source_location": "台13線與縣道128線口處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.494358",
+    "longitude": "120.78141"
+  },
+  {
+    "id": "OFF_NPA_SPEED_973757ec5bd4a897",
+    "source_location": "縣道124乙線2.9公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.639002",
+    "longitude": "120.980835"
+  },
+  {
+    "id": "OFF_NPA_SPEED_795f3a4b46fa8a5d",
+    "source_location": "台13線24.2公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.576845",
+    "longitude": "120.85494"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e70219203b36995e",
+    "source_location": "台13線23.2公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.579777",
+    "longitude": "120.86359"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3b600697236af0dd",
+    "source_location": "縣道140線16.2公里至16.9公里及23.1公里至25.1公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.345043",
+    "longitude": "120.744514"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9445be16cd8c9735",
+    "source_location": "台13線52.4公里處(龍騰派出所前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.378527",
+    "longitude": "120.74986"
+  },
+  {
+    "id": "OFF_NPA_SPEED_77bb71bb5b8d4daf",
+    "source_location": "縣道140線19.9公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.324047",
+    "longitude": "120.77345"
+  },
+  {
+    "id": "OFF_NPA_SPEED_66ce175e6e1e9081",
+    "source_location": "台1線104.9公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "26.645304",
+    "longitude": "120.83167"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d22280a492afc1b4",
+    "source_location": "台13甲線8.3公里至9.5公里及9.8公里至11公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.632866",
+    "longitude": "120.85721"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e506ea1a8324676f",
+    "source_location": "台3線101.5公里處(大河老街口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.619045",
+    "longitude": "120.949905"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f152764cbcd7f7c2",
+    "source_location": "台3線101.2公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.621752",
+    "longitude": "120.95179"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b1e1a8924be2ab46",
+    "source_location": "台3線103.1公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.614372",
+    "longitude": "120.95191"
+  },
+  {
+    "id": "OFF_NPA_SPEED_72269c78e2a3b7b5",
+    "source_location": "台3線103.2公里至108公里及台3線114.3公里至123.6公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.61412",
+    "longitude": "120.952415"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6ec231f8487aefef",
+    "source_location": "台3線103.5公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.61411",
+    "longitude": "120.95443"
+  },
+  {
+    "id": "OFF_NPA_SPEED_35354312a2f9b0c7",
+    "source_location": "縣道124丙線9.7公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.677471",
+    "longitude": "120.95567"
+  },
+  {
+    "id": "OFF_NPA_SPEED_03b16cd9e6dae82b",
+    "source_location": "台3線95.5公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.665936",
+    "longitude": "120.96546"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cd175bdb25aa9406",
+    "source_location": "台3線124.9公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.461445",
+    "longitude": "120.88591"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fa8b9962867791e5",
+    "source_location": "台3線121.9公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.481611",
+    "longitude": "120.8961"
+  },
+  {
+    "id": "OFF_NPA_SPEED_20a56760a88e935f",
+    "source_location": "台3線113.5公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.52958",
+    "longitude": "120.916466"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f336acf12c229d2b",
+    "source_location": "台3線113.1公里處(獅潭國中旁)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.5422",
+    "longitude": "120.921745"
+  }
+]

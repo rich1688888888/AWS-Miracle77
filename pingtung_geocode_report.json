@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "PTG_001",
+    "source_location": "屏東市火車站入口",
+    "status": "pending",
+    "query": "屏東縣屏東市火車站入口",
+    "matched_location": "屏東縣屏東市華山街和華正路交叉路口",
+    "note": "No auditable exact NLSC match",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_002",
+    "source_location": "屏東市火車站出口",
+    "status": "pending",
+    "query": "屏東縣屏東市火車站出口",
+    "matched_location": "屏東縣屏東市華山街和華正路交叉路口",
+    "note": "No auditable exact NLSC match",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_003",
+    "source_location": "屏東市復興北路與逢甲路",
+    "status": "verified",
+    "query": "屏東縣屏東市復興北路和逢甲路交叉路口",
+    "matched_location": "屏東縣屏東市逢甲路和復興北路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.671136",
+    "longitude": "120.489168"
+  },
+  {
+    "id": "PTG_004",
+    "source_location": "屏東市民生路與復興北路",
+    "status": "verified",
+    "query": "屏東縣屏東市民生路和復興北路交叉路口",
+    "matched_location": "屏東縣屏東市民生路和復興北路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.671136",
+    "longitude": "120.489168"
+  },
+  {
+    "id": "PTG_005",
+    "source_location": "屏東市中正路與復興北路",
+    "status": "verified",
+    "query": "屏東縣屏東市中正路和復興北路交叉路口",
+    "matched_location": "屏東縣屏東市中正路和復興北路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.671794",
+    "longitude": "120.488835"
+  },
+  {
+    "id": "PTG_006",
+    "source_location": "屏東市自由路450號前",
+    "status": "verified",
+    "query": "屏東縣屏東市自由路450號",
+    "matched_location": "屏東縣屏東市北勢里１３鄰自由路４５０號",
+    "note": "NLSC matched the source house number and road",
+    "latitude": "22.683033",
+    "longitude": "120.491901"
+  },
+  {
+    "id": "PTG_007",
+    "source_location": "潮州鎮新生路 149 號前",
+    "status": "verified",
+    "query": "屏東縣潮州鎮新生路149號",
+    "matched_location": "屏東縣潮州鎮新生里１１鄰新生路１４９號",
+    "note": "NLSC matched the source house number and road",
+    "latitude": "22.551546",
+    "longitude": "120.540010"
+  },
+  {
+    "id": "PTG_008",
+    "source_location": "潮州鎮新生路 55 號前",
+    "status": "verified",
+    "query": "屏東縣潮州鎮新生路55號",
+    "matched_location": "屏東縣潮州鎮新榮里９鄰新生路５５號",
+    "note": "NLSC matched the source house number and road",
+    "latitude": "22.548569",
+    "longitude": "120.538105"
+  },
+  {
+    "id": "PTG_009",
+    "source_location": "潮州鎮新生路 50 號前",
+    "status": "verified",
+    "query": "屏東縣潮州鎮新生路50號",
+    "matched_location": "屏東縣潮州鎮新榮里６鄰新生路５０號",
+    "note": "NLSC matched the source house number and road",
+    "latitude": "22.548497",
+    "longitude": "120.538337"
+  },
+  {
+    "id": "PTG_010",
+    "source_location": "潮州鎮潮昇路與延平路",
+    "status": "review",
+    "query": "屏東縣潮州鎮潮昇路和延平路交叉路口",
+    "matched_location": "屏東縣潮州鎮介壽路和開平路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_011",
+    "source_location": "東港鎮中正路 107 號",
+    "status": "verified",
+    "query": "屏東縣東港鎮中正路107號",
+    "matched_location": "屏東縣東港鎮頂中里１鄰中正路１０７號",
+    "note": "NLSC matched the source house number and road",
+    "latitude": "22.467056",
+    "longitude": "120.449885"
+  },
+  {
+    "id": "PTG_012",
+    "source_location": "台27線新園鄉仙吉路與店口 路口",
+    "status": "pending",
+    "query": "屏東縣線新園鄉台27線和店口路交叉路口",
+    "matched_location": "屏東縣新園鄉公正路１２４巷和聖心路１２５巷交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_013",
+    "source_location": "東港鎮中山路2-41號前",
+    "status": "verified",
+    "query": "屏東縣東港鎮中山路2-41號",
+    "matched_location": "屏東縣東港鎮新勝里２鄰中山路２之４１號",
+    "note": "NLSC matched the source house number and road",
+    "latitude": "22.465479",
+    "longitude": "120.453415"
+  },
+  {
+    "id": "PTG_014",
+    "source_location": "內埔鄉廣濟光明路口",
+    "status": "pending",
+    "query": "屏東縣內埔鄉廣濟光明路口",
+    "matched_location": "屏東縣內埔鄉光明路和廣濟路交叉路口",
+    "note": "No auditable exact NLSC match",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_015",
+    "source_location": "省道台26線恆公路1 6號前",
+    "status": "review",
+    "query": "屏東縣省道台26線恆公路16號",
+    "matched_location": "屏東縣恆春鎮山腳里３４鄰恒公路１９６號",
+    "note": "NLSC returned an address but the source detail was not exact",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_016",
+    "source_location": "屏東市中正路與勝利路口（南北向）",
+    "status": "verified",
+    "query": "屏東縣屏東市中正路和勝利路交叉路口",
+    "matched_location": "屏東縣屏東市中正路和勝利路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.678827",
+    "longitude": "120.491038"
+  },
+  {
+    "id": "PTG_017",
+    "source_location": "台1線建國路與和生路口",
+    "status": "review",
+    "query": "屏東縣台1線和生路交叉路口",
+    "matched_location": "屏東縣屏東市民生路１２巷和民生路(東匯橋)交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_018",
+    "source_location": "屏東市民生路（近瑞民路）、",
+    "status": "review",
+    "query": "屏東縣屏東市民生路、",
+    "matched_location": "屏東縣屏東市民生路和民生路２巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_019",
+    "source_location": "屏東市逢甲路與復興路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.671134",
+    "longitude": "120.489191"
+  },
+  {
+    "id": "PTG_020",
+    "source_location": "屏東市復興北路與逢甲路口",
+    "status": "verified",
+    "query": "屏東縣屏東市復興北路和逢甲路交叉路口",
+    "matched_location": "屏東縣屏東市逢甲路和復興北路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.671136",
+    "longitude": "120.489168"
+  },
+  {
+    "id": "PTG_021",
+    "source_location": "內埔鄉中正路與信東與龍崗 路口",
+    "status": "review",
+    "query": "屏東縣內埔鄉中正路和龍崗路交叉路口",
+    "matched_location": "屏東縣內埔鄉竹西巷和龍崗路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_022",
+    "source_location": "里港鄉台3線與鐵店路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.777618",
+    "longitude": "120.497438"
+  },
+  {
+    "id": "PTG_023",
+    "source_location": "台26線車城鄉中山與新興路一、",
+    "status": "pending",
+    "query": "屏東縣線車城鄉台26線和新興路交叉路口",
+    "matched_location": "屏東縣長治鄉新興路１６６巷和新興路１６６巷２６弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_024",
+    "source_location": "新園鄉臥龍路與義仁路口",
+    "status": "verified",
+    "query": "屏東縣新園鄉臥龍路和義仁路交叉路口",
+    "matched_location": "屏東縣新園鄉臥龍路和義仁路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.496264",
+    "longitude": "120.443833"
+  },
+  {
+    "id": "PTG_025",
+    "source_location": "潮州鎮新生路與民治路口一、",
+    "status": "verified",
+    "query": "屏東縣潮州鎮新生路和民治路交叉路口",
+    "matched_location": "屏東縣潮州鎮民治路和新生路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.546691",
+    "longitude": "120.537424"
+  },
+  {
+    "id": "PTG_026",
+    "source_location": "台1線新埤大橋與武丁路口一、",
+    "status": "review",
+    "query": "屏東縣台1線和武丁路交叉路口",
+    "matched_location": "屏東縣高樹鄉文昌路和武尚路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_027",
+    "source_location": "屏東市中正路與自由路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.682931",
+    "longitude": "120.49169"
+  },
+  {
+    "id": "PTG_028",
+    "source_location": "屏東市和生路與建南路口",
+    "status": "verified",
+    "query": "屏東縣屏東市生路和建南路交叉路口",
+    "matched_location": "屏東縣屏東市建南路和和生路二段(牛稠溪橋)交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.652986",
+    "longitude": "120.478455"
+  },
+  {
+    "id": "PTG_029",
+    "source_location": "枋寮台1線建興、民生路段",
+    "status": "review",
+    "query": "屏東縣枋寮台1線和民生路交叉路口",
+    "matched_location": "屏東縣枋寮鄉保生路和保生路１４３巷交叉路口",
+    "note": "Road segment requires verified endpoints, not a single search result",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_030",
+    "source_location": "東港鎮中山路與光復路",
+    "status": "verified",
+    "query": "屏東縣東港鎮中山路和光復路交叉路口",
+    "matched_location": "屏東縣東港鎮中山路和光復路三段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.465606",
+    "longitude": "120.452457"
+  },
+  {
+    "id": "PTG_031",
+    "source_location": "屏東市海豐街、長治鄉德路與九如鄉黃金路口 誌標線行駛 和",
+    "status": "review",
+    "query": "屏東縣屏東市海豐街和長治鄉德路交叉路口",
+    "matched_location": "屏東縣屏東市中正路和海豐街交叉路口",
+    "note": "Original webpage joins location and rule fragments; official source recheck required",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "PTG_032",
+    "source_location": "屏東市公園路與自由路口",
+    "status": "verified",
+    "query": "屏東縣屏東市公園路和自由路交叉路口",
+    "matched_location": "屏東縣屏東市公園路和自由路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.672818",
+    "longitude": "120.495721"
+  },
+  {
+    "id": "PTG_033",
+    "source_location": "屏東市中山路與民族路口",
+    "status": "verified",
+    "query": "屏東縣屏東市中山路和民族路交叉路口",
+    "matched_location": "屏東縣屏東市中山路和民族路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.670323",
+    "longitude": "120.486369"
+  },
+  {
+    "id": "PTG_034",
+    "source_location": "屏東市瑞光南路與民生東路口",
+    "status": "verified",
+    "query": "屏東縣屏東市瑞光南路和民生東路交叉路口",
+    "matched_location": "屏東縣屏東市民生東路和瑞光南路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.657985",
+    "longitude": "120.514584"
+  },
+  {
+    "id": "PTG_035",
+    "source_location": "屏東市大連路與自由路口 一 、",
+    "status": "verified",
+    "query": "屏東縣屏東市大連路和自由路交叉路口",
+    "matched_location": "屏東縣屏東市大連路和自由路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "22.679165",
+    "longitude": "120.497771"
+  },
+  {
+    "id": "OFF_PINGTUNG_TECH_4f7e1dbab0f47faa",
+    "source_location": "屏東市復興北路與逢甲路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.671134",
+    "longitude": "120.489191"
+  },
+  {
+    "id": "OFF_PINGTUNG_TECH_2e4133c9293a9314",
+    "source_location": "屏東市中正路與勝利路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.678519",
+    "longitude": "120.490964"
+  },
+  {
+    "id": "OFF_PINGTUNG_TECH_b73163fb9c5dd306",
+    "source_location": "屏東市建國路與和生路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.655346",
+    "longitude": "120.466006"
+  },
+  {
+    "id": "OFF_PINGTUNG_TECH_f3e771fa4cb22a41",
+    "source_location": "屏東市民生路與瑞民路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.662657",
+    "longitude": "120.506513"
+  },
+  {
+    "id": "OFF_PINGTUNG_TECH_d06db343f5f24f36",
+    "source_location": "新園鄉河堤一街",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.4761341085",
+    "longitude": "120.4609815877"
+  },
+  {
+    "id": "OFF_PINGTUNG_TECH_1b4be6d8ea9be4ae",
+    "source_location": "潮州鎮新生路與民治路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.546831",
+    "longitude": "120.53745"
+  },
+  {
+    "id": "OFF_PINGTUNG_TECH_07125fb77b99c3ce",
+    "source_location": "內埔鄉中正路、信東路與龍崗路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.630634",
+    "longitude": "120.544981"
+  },
+  {
+    "id": "OFF_PINGTUNG_TECH_30f5e6d4dba02138",
+    "source_location": "台1線戰備道429.5-433K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.442275",
+    "longitude": "120.563046"
+  },
+  {
+    "id": "OFF_PINGTUNG_TECH_112423ce5bf307ed",
+    "source_location": "台9線草埔隧道434.4-437.2K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.241492",
+    "longitude": "120.805783"
+  },
+  {
+    "id": "OFF_PINGTUNG_TECH_285e9d16934690aa",
+    "source_location": "台26線尖山段8.5-13.7K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.140097",
+    "longitude": "120.702179"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7b38ba07965ecf3d",
+    "source_location": "堤防路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.674007",
+    "longitude": "120.44821"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a77f4c8bb450b25a",
+    "source_location": "高屏大橋屏東端",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.652126",
+    "longitude": "120.45504"
+  },
+  {
+    "id": "OFF_NPA_SPEED_798d4fdb35e63207",
+    "source_location": "屏42線4.6K機場北路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.67714",
+    "longitude": "120.47336"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4edf8238a5308a89",
+    "source_location": "189線1K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.705185",
+    "longitude": "120.479195"
+  },
+  {
+    "id": "OFF_NPA_SPEED_59269ca14101aa43",
+    "source_location": "台27線59.73K復興南路與公成路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.640203",
+    "longitude": "120.48557"
+  },
+  {
+    "id": "OFF_NPA_SPEED_21193ff34ba6ba15",
+    "source_location": "台3線429.8K忠孝路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.695175",
+    "longitude": "120.4935"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8440420bb95ae283",
+    "source_location": "和生路一段與工業六路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.654818",
+    "longitude": "120.497734"
+  },
+  {
+    "id": "OFF_NPA_SPEED_054866891ed1a65d",
+    "source_location": "台3線428.15K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.705809",
+    "longitude": "120.499374"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b904f04d5ff0980f",
+    "source_location": "屏17線10K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.702332",
+    "longitude": "120.51959"
+  },
+  {
+    "id": "OFF_NPA_SPEED_984e5d9f35bf5f63",
+    "source_location": "189線22.68K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.563972",
+    "longitude": "120.52917"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d04f3d99615a7243",
+    "source_location": "189線27.35K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.526873",
+    "longitude": "120.54353"
+  },
+  {
+    "id": "OFF_NPA_SPEED_58cedfaf2fb6515c",
+    "source_location": "185甲線16.3K（林後四林園區往來義方向）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.53974",
+    "longitude": "120.593346"
+  },
+  {
+    "id": "OFF_NPA_SPEED_98122d5de79ffb8a",
+    "source_location": "台17線255.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.471855",
+    "longitude": "120.46381"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2a6afb98a88d6942",
+    "source_location": "187線33.229K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.495436",
+    "longitude": "120.4854"
+  },
+  {
+    "id": "OFF_NPA_SPEED_eabf7408e08ca31e",
+    "source_location": "台17線259.8K大潭路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.454191",
+    "longitude": "120.490395"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7e66bfc37871c7d0",
+    "source_location": "台26線31.11K南灣段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "21.95873",
+    "longitude": "120.76707"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a318f9d686882d20",
+    "source_location": "189線大昌路與昌隆路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.63913",
+    "longitude": "120.4539"
+  },
+  {
+    "id": "OFF_NPA_SPEED_04f8a8dad55a692f",
+    "source_location": "河堤北路與北社路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.607008",
+    "longitude": "120.455376"
+  },
+  {
+    "id": "OFF_NPA_SPEED_65b2b20eae8998c8",
+    "source_location": "萬順路二段與南北路一段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.584911",
+    "longitude": "120.46638"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f0bc3d2c92c7bc54",
+    "source_location": "台27線68K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.574972",
+    "longitude": "120.48161"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b6e8bfe5deb3862c",
+    "source_location": "台27線62.1K公館外環道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.61914",
+    "longitude": "120.48206"
+  },
+  {
+    "id": "OFF_NPA_SPEED_36c21758af237202",
+    "source_location": "188線16.65K萬順路一段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.568169",
+    "longitude": "120.483116"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9b2682fa27468db6",
+    "source_location": "中興路二段與丹榮路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.578241",
+    "longitude": "120.484116"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8125c7972f3e1888",
+    "source_location": "189線16.62K萬丹國中前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.597172",
+    "longitude": "120.488625"
+  },
+  {
+    "id": "OFF_NPA_SPEED_251cd914d98af5cf",
+    "source_location": "台27線65.6K丹榮路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.589718",
+    "longitude": "120.49234"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9f657f31ed6eca16",
+    "source_location": "187甲線14.67K大學路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.591784",
+    "longitude": "120.49876"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d086ff3c7247b53a",
+    "source_location": "德和路與園西路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.720186",
+    "longitude": "120.53471"
+  },
+  {
+    "id": "OFF_NPA_SPEED_eff8e50b8ea2fa24",
+    "source_location": "台24線7.98K中興路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.693243",
+    "longitude": "120.54267"
+  },
+  {
+    "id": "OFF_NPA_SPEED_be9e38caa02c4bb2",
+    "source_location": "德新路與新榮路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.71414",
+    "longitude": "120.55233"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f237175a2bbc3f04",
+    "source_location": "台24線13.3K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.712639",
+    "longitude": "120.585976"
+  },
+  {
+    "id": "OFF_NPA_SPEED_16025f3955ff6088",
+    "source_location": "台3線423.66K九如林森路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.736715",
+    "longitude": "120.489494"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4103bb5773d7aded",
+    "source_location": "台22線19.1K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.76752",
+    "longitude": "120.47836"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d686893b7e09cad6",
+    "source_location": "台3線414.08K土庫段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.816883",
+    "longitude": "120.506744"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0db64eeeecad1eb7",
+    "source_location": "高樹大橋里港端下橋處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.780933",
+    "longitude": "120.5376"
+  },
+  {
+    "id": "OFF_NPA_SPEED_705707cb891a0d30",
+    "source_location": "大仁西街與新埔路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.726006",
+    "longitude": "120.53958"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7acb4b048494f00c",
+    "source_location": "台27線45K鹽埔彭厝路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.74935",
+    "longitude": "120.55449"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3ce9b306a712ced8",
+    "source_location": "台27線41.78K南華大橋鹽埔端",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.761547",
+    "longitude": "120.58167"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2cc7ac01333b65c4",
+    "source_location": "台24線14.87K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.718996",
+    "longitude": "120.59917"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1018193d104678a5",
+    "source_location": "世一路1號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.774559",
+    "longitude": "120.59788"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7301228d58edec54",
+    "source_location": "產業路225號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.792568",
+    "longitude": "120.61227"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3c7ed9cec3b30e3b",
+    "source_location": "大山一路37號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.827557",
+    "longitude": "120.62407"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9f9d2745b3039eaf",
+    "source_location": "185線0.95K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.871248",
+    "longitude": "120.64389"
+  },
+  {
+    "id": "OFF_NPA_SPEED_94096476de3b0d26",
+    "source_location": "富興路32-5號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.566614",
+    "longitude": "120.59149"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b811d24706050cb8",
+    "source_location": "185線39.43K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.598347",
+    "longitude": "120.62042"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a3df79a913e4660e",
+    "source_location": "185線41.88K赤心橋",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.576473",
+    "longitude": "120.622444"
+  },
+  {
+    "id": "OFF_NPA_SPEED_937d1836e29bc2aa",
+    "source_location": "營區路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.36148",
+    "longitude": "120.36428"
+  },
+  {
+    "id": "OFF_NPA_SPEED_846005e2c1e4e022",
+    "source_location": "台1線405.4K內埔豐田段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.626007",
+    "longitude": "120.552185"
+  },
+  {
+    "id": "OFF_NPA_SPEED_55e3846835377f11",
+    "source_location": "187線五穀宮前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.584297",
+    "longitude": "120.55959"
+  },
+  {
+    "id": "OFF_NPA_SPEED_94ba99590d8b4382",
+    "source_location": "台1線408.7K學人路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.599407",
+    "longitude": "120.5597"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6fbae9d0ec70913c",
+    "source_location": "信義路與大旺路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.675102",
+    "longitude": "120.57467"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1fe300ca5b3cb462",
+    "source_location": "187丙線18.6K科大路一段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.636942",
+    "longitude": "120.58574"
+  },
+  {
+    "id": "OFF_NPA_SPEED_21b36a26d2ba2630",
+    "source_location": "壽比路與和成巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.636143",
+    "longitude": "120.59659"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8f81a0acd0e538d0",
+    "source_location": "187線黎東路653巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.691055",
+    "longitude": "120.60961"
+  },
+  {
+    "id": "OFF_NPA_SPEED_99a134ef57773021",
+    "source_location": "185線33.1K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.653744",
+    "longitude": "120.62993"
+  },
+  {
+    "id": "OFF_NPA_SPEED_97ebdc2773122f26",
+    "source_location": "189線20.1K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.579426",
+    "longitude": "120.510124"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7544722afc4ae707",
+    "source_location": "188線19.9K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.565975",
+    "longitude": "120.51324"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5942fcf814c886ae",
+    "source_location": "台88線20.6K快速道路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.570349",
+    "longitude": "120.52277"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4836399c8719a52b",
+    "source_location": "屏50線文華路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.600435",
+    "longitude": "120.52638"
+  },
+  {
+    "id": "OFF_NPA_SPEED_94d2498055755949",
+    "source_location": "屏85線與屏83線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.569527",
+    "longitude": "120.54064"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f9fc63b8489b55ab",
+    "source_location": "台1線410.97K水源路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.582087",
+    "longitude": "120.54868"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b3402c0f06647d73",
+    "source_location": "台1線425.1K（台1線與中興路口）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.476171",
+    "longitude": "120.545456"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c05d85adee883a5f",
+    "source_location": "189線新埤國小前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.470507",
+    "longitude": "120.55165"
+  },
+  {
+    "id": "OFF_NPA_SPEED_03d7cd7439383c12",
+    "source_location": "屏112線4.13K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.504642",
+    "longitude": "120.5725"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1607faf2e712eb91",
+    "source_location": "185線56.9K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.46825",
+    "longitude": "120.60919"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dd271943b9487535",
+    "source_location": "台17線272.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.395622",
+    "longitude": "120.58827"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a5c64493e1eb2d8c",
+    "source_location": "185線62.62K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.420538",
+    "longitude": "120.60589"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f444ee73def48127",
+    "source_location": "185線65.25K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.399603",
+    "longitude": "120.616264"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c03b945ea7a33a94",
+    "source_location": "台17線251.6K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.497778",
+    "longitude": "120.440414"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b97ba6a87380c32e",
+    "source_location": "鹽洲路（義仁路口附近）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.48791",
+    "longitude": "120.44127"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5e1213fc92e010ea",
+    "source_location": "屏63線2.87K媽祖路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.513481",
+    "longitude": "120.44367"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9be8103b7e305cbb",
+    "source_location": "台17線253.5K與學仁路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.487177",
+    "longitude": "120.45548"
+  },
+  {
+    "id": "OFF_NPA_SPEED_44f052520ce93a02",
+    "source_location": "台17線東港大橋端",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.480755",
+    "longitude": "120.45667"
+  },
+  {
+    "id": "OFF_NPA_SPEED_63930c16cd1e6489",
+    "source_location": "台27線75.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.5101",
+    "longitude": "120.462135"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5f8a15f0089ecab3",
+    "source_location": "台27線74.3K興安段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.524467",
+    "longitude": "120.46287"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2da8b8f166f69e79",
+    "source_location": "台27線71.1K仙公廟",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.551638",
+    "longitude": "120.46607"
+  },
+  {
+    "id": "OFF_NPA_SPEED_abb223f4ad342c64",
+    "source_location": "屏75線3.8K崁頂南二高平面道路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.540958",
+    "longitude": "120.51865"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c56e978323562b67",
+    "source_location": "屏75線3.9K崁頂南二高平面道路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.540672",
+    "longitude": "120.518906"
+  },
+  {
+    "id": "OFF_NPA_SPEED_40d51b894471b000",
+    "source_location": "187線28.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.519917",
+    "longitude": "120.5195"
+  },
+  {
+    "id": "OFF_NPA_SPEED_86cbd28e2dc9d558",
+    "source_location": "台17線262K（中山路口附近）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.444584",
+    "longitude": "120.50651"
+  },
+  {
+    "id": "OFF_NPA_SPEED_27d14a7211a07a9e",
+    "source_location": "187乙線17.33K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.290691",
+    "longitude": "120.2927"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2b362f2a6bcc3e7b",
+    "source_location": "187乙線19.66K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.485254",
+    "longitude": "120.49082"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6911c90654e6b7c8",
+    "source_location": "187乙線勝利路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.48964",
+    "longitude": "120.52966"
+  },
+  {
+    "id": "OFF_NPA_SPEED_32aec02d40cc6b60",
+    "source_location": "台17線266.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.4201",
+    "longitude": "120.54043"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9352e1a901c86183",
+    "source_location": "台1線428.9K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.445898",
+    "longitude": "120.55943"
+  },
+  {
+    "id": "OFF_NPA_SPEED_75802da3c804d6ae",
+    "source_location": "台1線戰備道429.5-433K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.442274",
+    "longitude": "120.56305"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e55588cd2ccf05c0",
+    "source_location": "台26線尖山段8.5-13.7K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.140097",
+    "longitude": "120.70218"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fe9eaa9d7b839871",
+    "source_location": "屏152線0.93K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.086386",
+    "longitude": "120.7095"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d989729fc4681fda",
+    "source_location": "200線8.2K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.008692",
+    "longitude": "120.80329"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1a7998ba9b0cb9f1",
+    "source_location": "台1線453.39K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.252754",
+    "longitude": "120.656"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b905bcf007c33698",
+    "source_location": "台9線452.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.207375",
+    "longitude": "120.69537"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0a5dbf77c1196da0",
+    "source_location": "台24線27.98K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.741022",
+    "longitude": "120.680534"
+  },
+  {
+    "id": "OFF_NPA_SPEED_14f72a2382bff15e",
+    "source_location": "屏37線2.09K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.702955",
+    "longitude": "120.60866"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2da7cea054c5e60e",
+    "source_location": "台9線446.4K丹路外環道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.204168",
+    "longitude": "120.74505"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4cbaca35c3a70240",
+    "source_location": "台9線440K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.222355",
+    "longitude": "120.795944"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2ea621183a4037d2",
+    "source_location": "台9線438.2K草埔橋口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.234276",
+    "longitude": "120.801994"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ea283265dad5f943",
+    "source_location": "台9線草埔隧道434.4-437.2K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.241491",
+    "longitude": "120.805786"
+  }
+]

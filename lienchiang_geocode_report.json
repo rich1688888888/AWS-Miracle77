@@ -1,0 +1,52 @@
+[
+  {
+    "id": "LJC_PLAN_001",
+    "source_location": "介壽村中隴路段（原址更新設備）",
+    "status": "pending",
+    "query": "",
+    "matched_location": "",
+    "note": "官方消息：預計2027年3、4月執法，確切時間待公告；不能作為已啟用點位",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "LJC_PLAN_002",
+    "source_location": "福澳村中華電信及郵局前路段",
+    "status": "pending",
+    "query": "",
+    "matched_location": "",
+    "note": "官方消息：預計2027年3、4月執法，確切時間待公告；不能作為已啟用點位",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "LJC_PLAN_003",
+    "source_location": "坂里村遊客中心前路段",
+    "status": "pending",
+    "query": "",
+    "matched_location": "",
+    "note": "官方消息：預計2027年3、4月執法，確切時間待公告；不能作為已啟用點位",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "LJC_PLAN_004",
+    "source_location": "塘岐村中山路陳玉發議員服務處前路段",
+    "status": "pending",
+    "query": "",
+    "matched_location": "",
+    "note": "官方消息：預計2027年3、4月執法，確切時間待公告；不能作為已啟用點位",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "LJC_TECH_FUAO_001",
+    "source_location": "福澳港旅運大樓前路段",
+    "status": "review",
+    "query": "",
+    "matched_location": "",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  }
+]

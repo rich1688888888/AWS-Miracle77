@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-19T15:41:03.368Z",
+  "dataset_version": "118ba7226ad5caac0f366ad252ddc05c16b5c6cf91f2f02bd8237dae077b5ee4",
+  "published_at": "2026-12-19T15:40:46.692509+00:00",
+  "records": 3523,
+  "mapped": 2989,
+  "coordinate_not_verified": 534,
+  "core_rows": 1188,
+  "core_direction_unknown": 947,
+  "checks": {
+    "unique_ids": true,
+    "matching_core_snapshot": true,
+    "verified_coordinates_in_taiwan_bounds": true
+  },
+  "limitations": [
+    "Bounds verification does not establish exact road or lane identity.",
+    "Source verification does not guarantee every device is registered."
+  ]
+}

@@ -1,0 +1,37 @@
+const fs = require('node:fs');
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const row = {id:'active',coordinate_status:'verified',geometry_type:'Point',latitude:'24',longitude:'121',type:'科技執法',direction:'由南往北'};
+const rows = [row, {...row,id:'planned',operational_status:'planned'}, {...row,id:'review',coordinate_status:'review'}, {...row,id:'group',record_role:'group'}, {...row,id:'speed',type:'固定式測速照相'}];
+const requests = [];
+const context = vm.createContext({console, AbortSignal, window:{MIRACLE77_AUTH:{user:{vip:false}},MIRACLE77_TRAFFIC:()=>({scope:'all',rows})},
+    fetch:async url=>{requests.push(url);return {ok:true,json:async()=>({code:'Ok',routes:[{geometry:{type:'LineString',coordinates:[[121,23.999],[121,24.01]]},distance:1200,duration:120}],waypoints:[{distance:0},{distance:0}]})};}});
+vm.runInContext(fs.readFileSync('trip-local.js','utf8'),context);
+const api=context.window.MIRACLE77_LOCAL_TRIP;
+(async()=>{
+    assert.equal(api.activePoints(rows,false).length,1);
+    assert.throws(()=>api.activePoints(rows,true),/VIP/);
+    assert.ok(api.approach(row,[121,23.999],[121,24],{heading:0,accuracy:10,speed:8}).alert_eligible);
+    assert.equal(api.approach(row,[121,24.001],[121,24],{heading:0,accuracy:10,speed:8}).alert_eligible,false);
+    assert.equal(api.approach(row,[121.0005,23.999],[121,24],{heading:0,accuracy:10,speed:8}).alert_eligible,false);
+    assert.equal(api.approach({},[121,23.999],[121,24],{heading:0,accuracy:10,speed:8}).alert_eligible,false);
+    const nearby=await api.nearby({position:[121,24],include_speed:false});
+    assert.equal(nearby.points.length,1);
+    assert.equal(requests.length,0,'Nearby calculation must not transmit location');
+    rows.push({...row,id:'reverse',direction:'由北往南'},{...row,id:'parallel',direction:'',longitude:'121.0008'});
+    const route=await api.route({start:[121,23.999],end:[121,24.01],radius:300,include_speed:false});
+    assert.equal(route.points.length,3);
+    assert.match(route.points.find(p=>p.id==='reverse').route_note,/方向不符/);
+    assert.match(route.points.find(p=>p.id==='parallel').route_note,/其他道路.*方向未確認/);
+    rows.splice(-2);
+    assert.match(requests[0],/^https:\/\/router\.project-osrm\.org\//);
+    assert.equal(requests.length,1,'Route must work without a Lab API request');
+    context.window.MIRACLE77_AUTH.user.vip=true;
+    assert.equal(api.activePoints(rows,true).length,2);
+    await assert.rejects(api.nearby({position:[true,24]}));
+    await assert.rejects(api.nearby({position:[121,24],accuracy:NaN}));
+    const [offset,along]=api.segmentDistance([121.005,24.001],[121,24],[121.01,24]);
+    assert.ok(Math.abs(offset-111.195)<0.01);
+    assert.ok(along>400);
+    console.log('Device-side route and nearby regression checks passed.');
+})().catch(error=>{console.error(error);process.exitCode=1;});

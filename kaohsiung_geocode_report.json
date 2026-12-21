@@ -1,0 +1,2182 @@
+[
+  {
+    "id": "KHH_001",
+    "source_location": "左營區大中二路/華夏路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6832810",
+    "longitude": "120.3076150"
+  },
+  {
+    "id": "KHH_002",
+    "source_location": "左營區博愛二路/新庄仔路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6699860",
+    "longitude": "120.3034030"
+  },
+  {
+    "id": "KHH_003",
+    "source_location": "鳳山區過埤路/鳳頂路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5903729",
+    "longitude": "120.3593547"
+  },
+  {
+    "id": "KHH_004",
+    "source_location": "前鎮區中山四路/中安、中平路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5802680",
+    "longitude": "120.3294870"
+  },
+  {
+    "id": "KHH_005",
+    "source_location": "前鎮區中山四路/中安、中平路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5806080",
+    "longitude": "120.3288190"
+  },
+  {
+    "id": "KHH_006",
+    "source_location": "大寮區市道188號/鳳林二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5864040",
+    "longitude": "120.4046090"
+  },
+  {
+    "id": "KHH_007",
+    "source_location": "前鎮區新生路/金福路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5674580",
+    "longitude": "120.3237450"
+  },
+  {
+    "id": "KHH_008",
+    "source_location": "小港區沿海二路/永光街",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5495800",
+    "longitude": "120.3660420"
+  },
+  {
+    "id": "KHH_009",
+    "source_location": "小港區沿海二路/世全路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5458910",
+    "longitude": "120.3686360"
+  },
+  {
+    "id": "KHH_010",
+    "source_location": "前鎮區中華五路/復興二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6062780",
+    "longitude": "120.3048470"
+  },
+  {
+    "id": "KHH_011",
+    "source_location": "楠梓區鳳楠路/興西路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7216900",
+    "longitude": "120.3317670"
+  },
+  {
+    "id": "KHH_012",
+    "source_location": "楠梓區鳳楠路/興西路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7209180",
+    "longitude": "120.3325500"
+  },
+  {
+    "id": "KHH_013",
+    "source_location": "苓雅區中正一路/大順三路/河南路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6299252",
+    "longitude": "120.3226680"
+  },
+  {
+    "id": "KHH_014",
+    "source_location": "苓雅區中正一路/高速公路西側",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6281370",
+    "longitude": "120.3358620"
+  },
+  {
+    "id": "KHH_015",
+    "source_location": "苓雅區凱旋二、三路/三多二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6203330",
+    "longitude": "120.3253650"
+  },
+  {
+    "id": "KHH_016",
+    "source_location": "左營區翠華路/勝利路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6759846",
+    "longitude": "120.2948160"
+  },
+  {
+    "id": "KHH_017",
+    "source_location": "岡山區嘉新西路/岡山路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.8018780",
+    "longitude": "120.2926030"
+  },
+  {
+    "id": "KHH_018",
+    "source_location": "小港區中山四路/平和東路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5702530",
+    "longitude": "120.3374300"
+  },
+  {
+    "id": "KHH_019",
+    "source_location": "鳳山區鳳頂路/過埤路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5902688",
+    "longitude": "120.3583329"
+  },
+  {
+    "id": "KHH_020",
+    "source_location": "鼓山區馬卡道路/青海路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6519010",
+    "longitude": "120.2818440"
+  },
+  {
+    "id": "KHH_021",
+    "source_location": "前鎮區中山四路/鎮海路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5930620",
+    "longitude": "120.3183280"
+  },
+  {
+    "id": "KHH_022",
+    "source_location": "三民區民族一路/建工路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6473510",
+    "longitude": "120.3148700"
+  },
+  {
+    "id": "KHH_023",
+    "source_location": "前鎮區中山三路/光華三路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6014500",
+    "longitude": "120.3117990"
+  },
+  {
+    "id": "KHH_024",
+    "source_location": "三民區博愛一路/九如二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6416392",
+    "longitude": "120.3026007"
+  },
+  {
+    "id": "KHH_025",
+    "source_location": "三民區中山一路/建國二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6372888",
+    "longitude": "120.3025440"
+  },
+  {
+    "id": "KHH_026",
+    "source_location": "鼓山區北斗街/輕軌路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6327240",
+    "longitude": "120.2824610"
+  },
+  {
+    "id": "KHH_027",
+    "source_location": "鼓山區北斗街/輕軌路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6323360",
+    "longitude": "120.2831000"
+  },
+  {
+    "id": "KHH_028",
+    "source_location": "鼓山區五福四路/輕軌路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6263170",
+    "longitude": "120.2781000"
+  },
+  {
+    "id": "KHH_029",
+    "source_location": "鼓山區華安街/馬卡道路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6472200",
+    "longitude": "120.2815110"
+  },
+  {
+    "id": "KHH_030",
+    "source_location": "鼓山區華安街/馬卡道路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6478270",
+    "longitude": "120.2815540"
+  },
+  {
+    "id": "KHH_031",
+    "source_location": "鼓山區華安街/馬卡道路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6474960",
+    "longitude": "120.2820490"
+  },
+  {
+    "id": "KHH_032",
+    "source_location": "鼓山區大公路/鼓山一路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6291670",
+    "longitude": "120.2801390"
+  },
+  {
+    "id": "KHH_033",
+    "source_location": "苓雅區凱旋二路/四維二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6236670",
+    "longitude": "120.3241110"
+  },
+  {
+    "id": "KHH_034",
+    "source_location": "苓雅區凱旋二路/四維二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6238610",
+    "longitude": "120.3238060"
+  },
+  {
+    "id": "KHH_035",
+    "source_location": "苓雅區凱旋二路/四維二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6241110",
+    "longitude": "120.3238330"
+  },
+  {
+    "id": "KHH_036",
+    "source_location": "苓雅區凱旋二路/四維二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6241670",
+    "longitude": "120.3241670"
+  },
+  {
+    "id": "KHH_037",
+    "source_location": "苓雅區凱旋三路/武昌路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6168860",
+    "longitude": "120.3267040"
+  },
+  {
+    "id": "KHH_038",
+    "source_location": "苓雅區凱旋三路/武昌路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6171190",
+    "longitude": "120.3262630"
+  },
+  {
+    "id": "KHH_039",
+    "source_location": "苓雅區凱旋三路/武昌路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6175910",
+    "longitude": "120.3264380"
+  },
+  {
+    "id": "KHH_040",
+    "source_location": "苓雅區凱旋三路/武昌路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6174315",
+    "longitude": "120.3270631"
+  },
+  {
+    "id": "KHH_041",
+    "source_location": "前鎮區凱旋四路/中山三路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5963890",
+    "longitude": "120.3161110"
+  },
+  {
+    "id": "KHH_042",
+    "source_location": "前鎮區凱旋四路/中山三路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5955560",
+    "longitude": "120.3155560"
+  },
+  {
+    "id": "KHH_043",
+    "source_location": "苓雅區凱旋三路/二聖一路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6113890",
+    "longitude": "120.3266670"
+  },
+  {
+    "id": "KHH_044",
+    "source_location": "苓雅區凱旋三路/二聖一路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6121110",
+    "longitude": "120.3265375"
+  },
+  {
+    "id": "KHH_045",
+    "source_location": "苓雅區凱旋三路/二聖一路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6119440",
+    "longitude": "120.3272220"
+  },
+  {
+    "id": "KHH_046",
+    "source_location": "前鎮區凱旋四路/鎮興路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5938070",
+    "longitude": "120.3105000"
+  },
+  {
+    "id": "KHH_047",
+    "source_location": "前鎮區凱旋四路/前鎮街",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5928260",
+    "longitude": "120.3074000"
+  },
+  {
+    "id": "KHH_048",
+    "source_location": "鳳山區鳳松路/經武路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6422046",
+    "longitude": "120.3638002"
+  },
+  {
+    "id": "KHH_049",
+    "source_location": "三民區大中一路/鼎中路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6766113",
+    "longitude": "120.3236706"
+  },
+  {
+    "id": "KHH_050",
+    "source_location": "鳳山區五甲一路/凱旋路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6119053",
+    "longitude": "120.3502258"
+  },
+  {
+    "id": "KHH_051",
+    "source_location": "前金區中山一路/民生一路、民生二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6266765",
+    "longitude": "120.3015335"
+  },
+  {
+    "id": "KHH_052",
+    "source_location": "苓雅區武營路/三多一路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6244916",
+    "longitude": "120.3357465"
+  },
+  {
+    "id": "KHH_053",
+    "source_location": "楠梓區加昌路/海專路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7230640",
+    "longitude": "120.3175780"
+  },
+  {
+    "id": "KHH_054",
+    "source_location": "楠梓區後昌路/左楠路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7080180",
+    "longitude": "120.3030210"
+  },
+  {
+    "id": "KHH_055",
+    "source_location": "楠梓區楠陽路/鳳楠路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7238650",
+    "longitude": "120.3298110"
+  },
+  {
+    "id": "KHH_056",
+    "source_location": "大寮區市道188號(內坑路)與高72線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5892270",
+    "longitude": "120.3843880"
+  },
+  {
+    "id": "KHH_057",
+    "source_location": "林園區沿海路四段/王公路/東林西路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5033300",
+    "longitude": "120.3820631"
+  },
+  {
+    "id": "KHH_058",
+    "source_location": "前鎮區中安路/明鳳五街路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5829610",
+    "longitude": "120.3348380"
+  },
+  {
+    "id": "KHH_059",
+    "source_location": "左營區翠華路/大中二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6864970",
+    "longitude": "120.3026630"
+  },
+  {
+    "id": "KHH_060",
+    "source_location": "左營區翠華路/大中二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6861650",
+    "longitude": "120.3030880"
+  },
+  {
+    "id": "KHH_061",
+    "source_location": "仁武區高楠公路/八德二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7009717",
+    "longitude": "120.3235253"
+  },
+  {
+    "id": "KHH_062",
+    "source_location": "前金區中華三路/五褔三路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6229520",
+    "longitude": "120.2982970"
+  },
+  {
+    "id": "KHH_063",
+    "source_location": "前金區中華三路/五褔三路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6228650",
+    "longitude": "120.2985880"
+  },
+  {
+    "id": "KHH_064",
+    "source_location": "前鎮區中山四路/五甲三路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5882670",
+    "longitude": "120.3227630"
+  },
+  {
+    "id": "KHH_065",
+    "source_location": "左營區民族一路/大中二路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6793940",
+    "longitude": "120.3190610"
+  },
+  {
+    "id": "KHH_066",
+    "source_location": "楠梓區高楠公路/水管路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7071250",
+    "longitude": "120.3244630"
+  },
+  {
+    "id": "KHH_067",
+    "source_location": "苓雅區建國一路/高速公路東側便道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6303570",
+    "longitude": "120.3364870"
+  },
+  {
+    "id": "KHH_068",
+    "source_location": "仁武區澄觀路二段/水管路三段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7040410",
+    "longitude": "120.3597940"
+  },
+  {
+    "id": "KHH_069",
+    "source_location": "苓雅區中正一路/輔仁路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6280690",
+    "longitude": "120.3317920"
+  },
+  {
+    "id": "KHH_070",
+    "source_location": "苓雅區中正一路/高速公路東側便道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6266580",
+    "longitude": "120.3363230"
+  },
+  {
+    "id": "KHH_071",
+    "source_location": "左營區華夏路/新莊一路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6722490",
+    "longitude": "120.2978910"
+  },
+  {
+    "id": "KHH_072",
+    "source_location": "左營區博愛二路/裕誠路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6661700",
+    "longitude": "120.3031840"
+  },
+  {
+    "id": "KHH_073",
+    "source_location": "三民區九如一路/高速公路東側便道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6370870",
+    "longitude": "120.3376430"
+  },
+  {
+    "id": "KHH_074",
+    "source_location": "左營區翠華路/新庄仔路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6791860",
+    "longitude": "120.2978440"
+  },
+  {
+    "id": "KHH_075",
+    "source_location": "三民區自由一路/同盟一路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.6505240",
+    "longitude": "120.3089390"
+  },
+  {
+    "id": "KHH_076",
+    "source_location": "楠梓區德民路/海專路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7264360",
+    "longitude": "120.3101400"
+  },
+  {
+    "id": "KHH_077",
+    "source_location": "橋頭區成功北路/鐵道北路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.7671540",
+    "longitude": "120.3057430"
+  },
+  {
+    "id": "KHH_078",
+    "source_location": "小港區南星路/沿海三路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5102500",
+    "longitude": "120.3621390"
+  },
+  {
+    "id": "KHH_079",
+    "source_location": "小港區南星路/丹山一路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5095120",
+    "longitude": "120.3595560"
+  },
+  {
+    "id": "KHH_080",
+    "source_location": "小港區丹山一路/南星路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5092430",
+    "longitude": "120.3592800"
+  },
+  {
+    "id": "KHH_081",
+    "source_location": "鳳山區過埤路/過勇路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5898890",
+    "longitude": "120.3624440"
+  },
+  {
+    "id": "KHH_082",
+    "source_location": "林園區河堤路三段/工業一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5126600",
+    "longitude": "120.4124040"
+  },
+  {
+    "id": "KHH_083",
+    "source_location": "林園區河堤路三段/工業一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5132650",
+    "longitude": "120.4122510"
+  },
+  {
+    "id": "KHH_084",
+    "source_location": "大寮區河堤路三段/華中南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5495790",
+    "longitude": "120.4232850"
+  },
+  {
+    "id": "KHH_085",
+    "source_location": "大寮區河堤路三段/華中南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5501230",
+    "longitude": "120.4237750"
+  },
+  {
+    "id": "KHH_086",
+    "source_location": "大寮區河堤路三段/光華路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5833767",
+    "longitude": "120.4353012"
+  },
+  {
+    "id": "KHH_087",
+    "source_location": "大寮區河堤路三段/光華路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5824107",
+    "longitude": "120.4349427"
+  },
+  {
+    "id": "KHH_088",
+    "source_location": "林園區沿海路四段/王公路、東林西路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5032747",
+    "longitude": "120.3829518"
+  },
+  {
+    "id": "KHH_089",
+    "source_location": "林園區王公路/沿海路四段口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5039531",
+    "longitude": "120.3828253"
+  },
+  {
+    "id": "KHH_090",
+    "source_location": "林園區沿海路二段/文賢南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5003054",
+    "longitude": "120.3937630"
+  },
+  {
+    "id": "KHH_091",
+    "source_location": "林園區沿海路二段與鳳林路、中芸三路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "22.5005980",
+    "longitude": "120.3974790"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a4287a82d30c86cd",
+    "source_location": "鼓山三路、青峰街",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.659279",
+    "longitude": "120.27578"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a36ed877aa28eeff",
+    "source_location": "鼓山區鼓山三路與九如四路1991巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.667778",
+    "longitude": "120.28233"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c15dc8e9bc77fa8d",
+    "source_location": "左營高架橋(中華陸橋)往南下橋處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.667456",
+    "longitude": "120.28902"
+  },
+  {
+    "id": "OFF_NPA_SPEED_97eb1dd1bebc6f1a",
+    "source_location": "中華一路與大順一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.65287",
+    "longitude": "120.29224"
+  },
+  {
+    "id": "OFF_NPA_SPEED_864d67f4402f34fe",
+    "source_location": "左營區先鋒路293號對面",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.678333",
+    "longitude": "120.28276"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e420d62e38c3fb0b",
+    "source_location": "左營高架橋(中華陸橋)往北下橋處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.669052",
+    "longitude": "120.28896"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f355f16f95b30a71",
+    "source_location": "左營區軍校路國軍高雄總醫院左營分院前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.702114",
+    "longitude": "120.29237"
+  },
+  {
+    "id": "OFF_NPA_SPEED_14a6f8e3ba015dc5",
+    "source_location": "大中高架道路華夏匝道口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.684856",
+    "longitude": "120.30621"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8277fa94d2de3bb7",
+    "source_location": "大中高架道路文川匝道口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.68351",
+    "longitude": "120.30761"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e1cce9fe0d03ed28",
+    "source_location": "左營區民族一路/大中一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.679394",
+    "longitude": "120.31906"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a17f1a25cb6343c2",
+    "source_location": "德中路與大學二十九路口(向南)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.723606",
+    "longitude": "120.27692"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fbe99af4c16b8d6f",
+    "source_location": "楠梓區加昌路/瑞屏路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.721043",
+    "longitude": "120.31293"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fe970a10cd30125a",
+    "source_location": "高楠公路與德民路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.732939",
+    "longitude": "120.320145"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b15095b18c31dff5",
+    "source_location": "高楠公路1015-6號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.717821",
+    "longitude": "120.325356"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5829cacd4889d8e9",
+    "source_location": "同盟三路與十全三路口往西220公尺處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.647367",
+    "longitude": "120.28429"
+  },
+  {
+    "id": "OFF_NPA_SPEED_82ad9d59adb61ce2",
+    "source_location": "九如三路(中都街與九如大橋中段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.643929",
+    "longitude": "120.28611"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2748747a638cbbe7",
+    "source_location": "三民區民族一路與建工路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.64735",
+    "longitude": "120.31487"
+  },
+  {
+    "id": "OFF_NPA_SPEED_efc5e0b10398a2de",
+    "source_location": "明誠一路 528 號對面",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.65996",
+    "longitude": "120.320015"
+  },
+  {
+    "id": "OFF_NPA_SPEED_586d7b99f8460d67",
+    "source_location": "大中一路/鼎中路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.676704",
+    "longitude": "120.32359"
+  },
+  {
+    "id": "OFF_NPA_SPEED_65488efa92533b82",
+    "source_location": "明誠一路280號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.6596",
+    "longitude": "120.32598"
+  },
+  {
+    "id": "OFF_NPA_SPEED_934d7921345fcbf1",
+    "source_location": "大昌二路28號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.641333",
+    "longitude": "120.33226"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2b86243a7ed8f8f3",
+    "source_location": "中山二路432號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.619112",
+    "longitude": "120.30265"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4eeb991f51ec50f3",
+    "source_location": "中山二路361號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.616146",
+    "longitude": "120.303604"
+  },
+  {
+    "id": "OFF_NPA_SPEED_16e447251ea3cdfb",
+    "source_location": "中正地下道(東向西出口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.630129",
+    "longitude": "120.32004"
+  },
+  {
+    "id": "OFF_NPA_SPEED_268959a1d1cae81a",
+    "source_location": "中正地下道(西向東出口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.629728",
+    "longitude": "120.32502"
+  },
+  {
+    "id": "OFF_NPA_SPEED_77c985d23f6fa006",
+    "source_location": "中正一路國軍高雄總醫院旁",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.625673",
+    "longitude": "120.33946"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f47564d892128848",
+    "source_location": "新生高架道路0.82K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.583641",
+    "longitude": "120.30965"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7e6d87d2b7321f80",
+    "source_location": "過港隧道北孔〈前鎮往旗津方向〉機車道1100M處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.56297",
+    "longitude": "120.31369"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f5b35be15e14704c",
+    "source_location": "過港隧道北孔（前鎮往旗津方向）汽車道850M處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.56438",
+    "longitude": "120.31559"
+  },
+  {
+    "id": "OFF_NPA_SPEED_11036305a550a445",
+    "source_location": "中山三路與凱旋四路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.595959",
+    "longitude": "120.316284"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0e026cb4ade94be8",
+    "source_location": "高速公路接金福路之高架聯絡道北上（離金福路出口500公尺處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.575134",
+    "longitude": "120.32586"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0d7e5779e6bd8e9d",
+    "source_location": "高速公路接金福路之高架聯絡道南下（離金福路出口900公尺處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.578098",
+    "longitude": "120.326035"
+  },
+  {
+    "id": "OFF_NPA_SPEED_71fba9f75a381256",
+    "source_location": "過港隧道南孔〈旗津往前鎮方向〉汽車道1361M處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.56024",
+    "longitude": "120.30972"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d84becd6e46d3151",
+    "source_location": "過港隧道南孔〈旗津往前鎮方向〉機車道1110M處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.56284",
+    "longitude": "120.31384"
+  },
+  {
+    "id": "OFF_NPA_SPEED_41a8fc5cc0eff7e7",
+    "source_location": "東亞南路、平和7路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.561941",
+    "longitude": "120.33221"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8ff565dea58f70c9",
+    "source_location": "東亞南路、平和2路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.55905",
+    "longitude": "120.33443"
+  },
+  {
+    "id": "OFF_NPA_SPEED_420db14c0ebdcfc3",
+    "source_location": "中山四路/平和東路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.570253",
+    "longitude": "120.33743"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d6cf4aa23c17d3d2",
+    "source_location": "中安路223號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.58326",
+    "longitude": "120.34073"
+  },
+  {
+    "id": "OFF_NPA_SPEED_64898852736a0d98",
+    "source_location": "中山四路/大業北路以南60公尺處（高雄公園前））",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.569653",
+    "longitude": "120.34452"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f02865cf99300c60",
+    "source_location": "沿海一路與宏平路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.568972",
+    "longitude": "120.35012"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cb5b407aa12ab735",
+    "source_location": "南星路段(沿海路以北700公尺處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.513891",
+    "longitude": "120.35464"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1b9e9d87c1db420f",
+    "source_location": "小港區飛機路153號濟南里活動中心旁",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.573195",
+    "longitude": "120.35929"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d8655bfef809af0d",
+    "source_location": "沿海三路與鳳鳴路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.51092",
+    "longitude": "120.362404"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f4bdf11a31e4d8f4",
+    "source_location": "高松、松正路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.57036",
+    "longitude": "120.376785"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5d48ce2f97563f8c",
+    "source_location": "小港區高坪二十二路近高坪七路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.556417",
+    "longitude": "120.381226"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fc193343110b2fc7",
+    "source_location": "高坪18路與高坪15路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.554989",
+    "longitude": "120.39456"
+  },
+  {
+    "id": "OFF_NPA_SPEED_019b4e7f0f6875ae",
+    "source_location": "三商街高速公路口機慢車專用道往南415公尺處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.59266",
+    "longitude": "120.33633"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2a13961431e9277f",
+    "source_location": "鳳山區南華一路與鳳甲路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.595001",
+    "longitude": "120.34401"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8cf3eccd61010f01",
+    "source_location": "國泰路二段與南京路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.620205",
+    "longitude": "120.346664"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b051d0ab11bc286a",
+    "source_location": "鳳頂路與過埤路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.593834",
+    "longitude": "120.35902"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8cb5e15d37f57844",
+    "source_location": "鳳頂路(台糖加油站對面)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.598097",
+    "longitude": "120.360016"
+  },
+  {
+    "id": "OFF_NPA_SPEED_57002dfb7d854c06",
+    "source_location": "中門路與南星路口(快車道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.510351",
+    "longitude": "120.3628"
+  },
+  {
+    "id": "OFF_NPA_SPEED_04557daaff195f35",
+    "source_location": "中門路與南星路口(慢車道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.510414",
+    "longitude": "120.36288"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7ef740e7f238461d",
+    "source_location": "台25線14.5公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.531473",
+    "longitude": "120.40353"
+  },
+  {
+    "id": "OFF_NPA_SPEED_abd4dfd35e48675b",
+    "source_location": "台29線108.4公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.532354",
+    "longitude": "120.41476"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8c62bddb565c3d76",
+    "source_location": "市道188 號(內坑路)與高72線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.589376",
+    "longitude": "120.38432"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f879ed5b62788dd9",
+    "source_location": "大寮區新厝路296-1號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.561409",
+    "longitude": "120.40384"
+  },
+  {
+    "id": "OFF_NPA_SPEED_40513d8a2a4866a4",
+    "source_location": "台88線快速道路西向東7.4公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.58654",
+    "longitude": "120.409294"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c1e54cf3440bbb5f",
+    "source_location": "光明路三段與翁園路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.625937",
+    "longitude": "120.411224"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a6bd4c4bf5bed50a",
+    "source_location": "鳳屏二路/鳳屏二路180巷口(高屏大橋下橋處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.641577",
+    "longitude": "120.41329"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1b1e42d88d7fbb6e",
+    "source_location": "台29線96.5公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.625746",
+    "longitude": "120.42427"
+  },
+  {
+    "id": "OFF_NPA_SPEED_da88ca43f98390e0",
+    "source_location": "華中南路373號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.558868",
+    "longitude": "120.42732"
+  },
+  {
+    "id": "OFF_NPA_SPEED_51d15a72d6e7d31c",
+    "source_location": "台88線快速道路東向西10公里處大發交流道前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.592665",
+    "longitude": "120.43338"
+  },
+  {
+    "id": "OFF_NPA_SPEED_da4d722d04205af2",
+    "source_location": "河堤路三段與公園街",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.569546",
+    "longitude": "120.433495"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ea39bffad4dc6075",
+    "source_location": "大寮區河堤路三段/光華路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.58241",
+    "longitude": "120.434944"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0d72893360ad9802",
+    "source_location": "大樹區高186甲線(三和路)仙峰宮前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.727495",
+    "longitude": "120.422745"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6d7d8ef578941dea",
+    "source_location": "大樹區竹寮路60-1號前(台29線91.1K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.672127",
+    "longitude": "120.42602"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2c17a135dedec649",
+    "source_location": "大樹區台22線14K處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.775007",
+    "longitude": "120.43045"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d71f289817e1a0d1",
+    "source_location": "大坑路台29線86.5K處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.70776",
+    "longitude": "120.439255"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1641ac74e83eec04",
+    "source_location": "大樹區(台29線)興田路82-2號前路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.742186",
+    "longitude": "120.44719"
+  },
+  {
+    "id": "OFF_NPA_SPEED_660349c611b4b4d4",
+    "source_location": "和平路一段710-1號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.732006",
+    "longitude": "120.360504"
+  },
+  {
+    "id": "OFF_NPA_SPEED_58f17a9642f18d8b",
+    "source_location": "大社區翠屏路112巷1-11號旁",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.730991",
+    "longitude": "120.37311"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b9c436555b15fdea",
+    "source_location": "大社區嘉保路與大社路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.743828",
+    "longitude": "120.38296"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fe23afc9419eaf04",
+    "source_location": "大社區學府路202號對面(往大社市區)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.73897",
+    "longitude": "120.38318"
+  },
+  {
+    "id": "OFF_NPA_SPEED_907eb474b1211320",
+    "source_location": "鳳仁路183線2.45公里中央分隔島",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.710386",
+    "longitude": "120.33939"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f1d00ee0c0e04630",
+    "source_location": "仁雄路與澄仁路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.67725",
+    "longitude": "120.345924"
+  },
+  {
+    "id": "OFF_NPA_SPEED_41f94d4ad15a67c7",
+    "source_location": "澄觀路1段(新庄路以西150公尺處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.694105",
+    "longitude": "120.35793"
+  },
+  {
+    "id": "OFF_NPA_SPEED_272bc8cb1cd51c76",
+    "source_location": "鳳仁路5-13號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.675001",
+    "longitude": "120.359085"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ddc65ed32354cf70",
+    "source_location": "水管路與澄觀路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.703672",
+    "longitude": "120.36052"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ea3f0680cc2d930b",
+    "source_location": "義大二路與公館1巷3號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.715528",
+    "longitude": "120.39001"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a791faac042a4f75",
+    "source_location": "松藝路段",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.669724",
+    "longitude": "120.34302"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0cd58b41703c5d2f",
+    "source_location": "鳥松區大埤路32號自來水廠前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.654182",
+    "longitude": "120.35681"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a922064ce05d092c",
+    "source_location": "鳥松區環湖路近文前路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.661678",
+    "longitude": "120.357925"
+  },
+  {
+    "id": "OFF_NPA_SPEED_53cf2cae3b096e28",
+    "source_location": "神農路54-6號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.659475",
+    "longitude": "120.36719"
+  },
+  {
+    "id": "OFF_NPA_SPEED_054bca4dc048aee8",
+    "source_location": "岡山區石潭路89號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.77218",
+    "longitude": "120.2685"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6932660844d6c927",
+    "source_location": "國軒路/鵬程東二路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.78207",
+    "longitude": "120.29023"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7a11cbc2bc39329a",
+    "source_location": "岡山區嘉新東路與新庄路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.807652",
+    "longitude": "120.30407"
+  },
+  {
+    "id": "OFF_NPA_SPEED_58912b9ed0211a00",
+    "source_location": "介壽東路與和平路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.785051",
+    "longitude": "120.30418"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c9b7111cf00c9519",
+    "source_location": "岡山區聖森路與聖森路160巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.797258",
+    "longitude": "120.312096"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c2643e6145eb0729",
+    "source_location": "嘉峰路高鐵橋下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.832905",
+    "longitude": "120.315475"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d538754d96d7eab1",
+    "source_location": "岡山區大莊路60巷90號對面",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.812801",
+    "longitude": "120.3271"
+  },
+  {
+    "id": "OFF_NPA_SPEED_59b3965741060d7e",
+    "source_location": "白樹路175號對面",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.757471",
+    "longitude": "120.301926"
+  },
+  {
+    "id": "OFF_NPA_SPEED_64d2877bcd239680",
+    "source_location": "橋頭區成功南路與經武路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.743444",
+    "longitude": "120.3169"
+  },
+  {
+    "id": "OFF_NPA_SPEED_72375b176840bb27",
+    "source_location": "旗楠路段〈鳳旗路44號之10旁〉",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.755226",
+    "longitude": "120.35628"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cfd7c906c7114aa4",
+    "source_location": "鳳澄路7之32號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.758595",
+    "longitude": "120.36395"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b4657a58466f8d16",
+    "source_location": "燕巢區深興路130號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.772102",
+    "longitude": "120.3888"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6f8f7ed34d17f4d6",
+    "source_location": "燕巢區深中路（台22線）國立高雄科學大學燕巢校區前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.77223",
+    "longitude": "120.39946"
+  },
+  {
+    "id": "OFF_NPA_SPEED_89783f00e4f435aa",
+    "source_location": "古亭路(台28線)18號以東67.5公尺處(往阿蓮方向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.89416",
+    "longitude": "120.40055"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e70ced96c118b4d7",
+    "source_location": "鹿埔路19號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.887613",
+    "longitude": "120.42328"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9c1dfe4df7b917b8",
+    "source_location": "復安路與玉庫路口(台19甲線往阿蓮市區)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.84498",
+    "longitude": "120.32285"
+  },
+  {
+    "id": "OFF_NPA_SPEED_77e35388f8a3d527",
+    "source_location": "路竹區環球路與樹人醫事學校前路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.880974",
+    "longitude": "120.26041"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5f16a325e813104d",
+    "source_location": "南科高雄園區中山高聯絡道往西進園區方向(0.25K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.829601",
+    "longitude": "120.26319"
+  },
+  {
+    "id": "OFF_NPA_SPEED_20fae8f8d6daca24",
+    "source_location": "路竹區復興路327巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.847017",
+    "longitude": "120.27446"
+  },
+  {
+    "id": "OFF_NPA_SPEED_aeb211600779a38a",
+    "source_location": "復興路與復興路1133巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.831896",
+    "longitude": "120.28646"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1ecf35aba1f69bae",
+    "source_location": "和平路與東方路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.876429",
+    "longitude": "120.22501"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ff3e222cce487be5",
+    "source_location": "茄萣區正順北路近正順東路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.882696",
+    "longitude": "120.200676"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f4b6171b65a9a700",
+    "source_location": "台17線(保安路)201.2K處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.818577",
+    "longitude": "120.24047"
+  },
+  {
+    "id": "OFF_NPA_SPEED_03c5422eb12704a3",
+    "source_location": "彌陀區中正東路91號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.779778",
+    "longitude": "120.252304"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5adf773cda771de2",
+    "source_location": "台29線(旗南三路)75.3K處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.805735",
+    "longitude": "120.460945"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8892ea33351b8dea",
+    "source_location": "旗山區旗南三路8號以北50公尺處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.836103",
+    "longitude": "120.462395"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dcb9699b43ec548a",
+    "source_location": "台28線29.2公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.883623",
+    "longitude": "120.4732"
+  },
+  {
+    "id": "OFF_NPA_SPEED_892d78657094904c",
+    "source_location": "旗山區中華路與延平一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.892141",
+    "longitude": "120.483376"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e149b240888792a5",
+    "source_location": "旗甲路一段(圓潭橋前）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.91339",
+    "longitude": "120.4934"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1c6e29b59891dd15",
+    "source_location": "旗山區台3線(旗屏二路)與高92線口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.845268",
+    "longitude": "120.50472"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0742a0b083b7bad3",
+    "source_location": "旗山區台29線(旗甲路三段)58K+274",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.943382",
+    "longitude": "120.50848"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b4a4884b97e52f47",
+    "source_location": "美興街232號前(月光山隧道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.912996",
+    "longitude": "120.53655"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ce96b5af81301f41",
+    "source_location": "復興街一段480號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.870377",
+    "longitude": "120.5492"
+  },
+  {
+    "id": "OFF_NPA_SPEED_8ad2546f1c7bd4a7",
+    "source_location": "美濃區台28線(中興路一段)37K+412",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.88204",
+    "longitude": "120.549644"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a2c101c4742e4dbb",
+    "source_location": "中華路(台28線)與獅山街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.878002",
+    "longitude": "120.57057"
+  },
+  {
+    "id": "OFF_NPA_SPEED_26af583a99d70d6b",
+    "source_location": "三民路37號前(台28線45.7K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.881773",
+    "longitude": "120.616135"
+  },
+  {
+    "id": "OFF_NPA_SPEED_21756780b6c98cc5",
+    "source_location": "台28線茂林國家風景區管理處前路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.88964",
+    "longitude": "120.62428"
+  },
+  {
+    "id": "OFF_NPA_SPEED_418f139e01f9e34b",
+    "source_location": "旗六公路新威國小前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.897558",
+    "longitude": "120.62668"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f0e9ff8729a5aa46",
+    "source_location": "杉林區市道181線(杉美路1段)2K+675",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.93752",
+    "longitude": "120.52882"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d37583b2dc726bb0",
+    "source_location": "杉林區台29線53K+207",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.96999",
+    "longitude": "120.54155"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ba33013a4d188887",
+    "source_location": "內門區市道182號28.9K至31.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.924803",
+    "longitude": "120.421616"
+  },
+  {
+    "id": "OFF_NPA_SPEED_92f5994719a3c440",
+    "source_location": "旗文路(台三線401.88K)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.9106",
+    "longitude": "120.46642"
+  },
+  {
+    "id": "OFF_NPA_SPEED_41d344038a7e94b5",
+    "source_location": "內門區台3線389.5K至392.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "22.975607",
+    "longitude": "120.46869"
+  }
+]

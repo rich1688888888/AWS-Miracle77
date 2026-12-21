@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>POC 概念驗證 - 奇蹟77</title>
+<link href="style.css?v=20261220g" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Noto+Sans+TC:wght@400;500;600;700;900&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+        .badge-pass {
+            background: #dcfce7;
+            color: #15803d;
+            padding: 3px 10px;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 0.8rem;
+            font-family: 'JetBrains Mono', monospace;
+            border: 1px solid #bbf7d0;
+        }
+        .trouble-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #002147;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 14px;
+        }
+        .trouble-card h4 {
+            margin: 0 0 6px 0;
+            color: #002147;
+            font-size: 0.98rem;
+            font-weight: 700;
+        }
+        .trouble-card p {
+            margin: 0;
+            font-size: 0.88rem;
+            color: #64748b;
+            line-height: 1.6;
+        }
+    </style>
+<link href="insights.css" rel="stylesheet"/>
+<link rel="stylesheet" href="dark-hud.css?v=20261220m">
+</head>
+<body>
+<div class="sidebar">
+<div class="logo">
+<h2>奇蹟77</h2>
+<p>AWS 專題展示</p>
+</div>
+<nav>
+<a href="index.html">🏠 專案首頁 (Portal)</a>
+<a href="map.html">🗺️ 科技執法地圖</a>
+<a href="analytics.html">📊 罰單熱區分析</a>
+<a href="architecture.html">⚙️ AWS 架構說明</a>
+<a class="active" href="poc.html">🚀 POC 概念驗證</a>
+<a href="budget.html">💰 預算經費評估</a>
+<a href="log.html">📝 專題工作紀錄</a>
+</nav>
+</div>
+<main class="main-content">
+<!-- SYNC:banner:START -->
+<aside class="site-sync-note">網站資訊更新：2026-12-20　·　<a href="log.html#week-current">本週工作紀錄</a>　·　<a href="poc.html#current-status">功能狀態與限制</a></aside>
+<!-- SYNC:banner:END --><div style="font-weight:700;color:#5fe5d2;background:#0d1c30;padding:9px 15px;line-height:1.6;margin:0 0 14px;border-left:3px solid #5fe5d2">期末新增｜AWS API 實測、日誌比對與復原演練</div>
+<div class="header-top"><h1>🚀 POC 概念驗證與功能狀態</h1></div>
+<section class="card" id="drill" style="overflow-wrap:anywhere;scroll-margin-top:5rem"><h2>AWS 實測紀錄</h2><p>2026/12/20 21:14（臺灣時間）｜正式 API 與 CloudWatch Logs</p>
+<p><strong>GET /status</strong>　HTTP 200　用戶端 3,921 ms　Lambda 處理 2,738.23 ms<br><code>4f6007e9-109b-46f2-b80c-13450b11278e</code></p>
+<p><strong>GET /sources</strong>　HTTP 200　用戶端 1,086 ms　Lambda 處理 306.38 ms<br><code>35079db8-940c-4887-9b5f-bbe885eeb90f</code></p>
+<p>兩次回應的 X-Miracle-Trace、路徑與狀態碼均與日誌一致。此次狀態查詢在函式內多花約 2.43 秒，應先檢查這段處理。差額還含連線與閘道等時間，單次測試無法判定瓶頸。</p>
+<details><summary>如何重做測試、驗證備份與減少上傳？</summary>
+<p>使用本頁 API 測試取得新的追蹤編號。管理員在 CloudWatch Logs 的 /aws/lambda/Miracle77FinalApi 搜尋編號，核對 route、code 和 elapsed_ms。</p>
+<p><strong>可靠性</strong>　從私人 S3 下載 12/20 備份，還原至本機隔離目錄並逐檔回讀。35 / 35 個 SHA-256 均相符，共 10.69 秒。範圍僅限公開檔案，未切換正式站或還原資料庫。</p>
+<p><strong>永續性</strong>　工作紀錄和概念驗證頁以內容比對後發布。重跑相同版本時，兩頁均跳過寫入。仍有比對請求，未估算碳排。</p></details></section>
+<section class="card"><h2>驗證範圍</h2><p>在 AWS Academy Learner Lab 的 LabRole 與 $50 額度限制下，驗證 S3 靜態網站、Lambda Function URL、DynamoDB／S3 版本快照、每月更新及歷史查詢。整個 Lab 累計支出目標約 $20；此目標不是帳戶停費上限。</p><p>本頁列出有實測或部署紀錄支持的結果，將已驗證、部分可用與尚待測試分開呈現，不把店家涵蓋率、設備完整率或效能推測寫成實測數據。</p></section>
+<!-- SYNC:tests:START -->
+<section class="card"><h2>本版驗證紀錄</h2><div class="site-info-table"><table><thead><tr><th>項目</th><th>驗證依據與結果</th><th>狀態</th></tr></thead><tbody><tr><td>資料發布與點位顯示</td><td>2026/12/19 已比對 S3 與 Supabase 版本，檢查唯一編號、座標範圍與免費資料一致性。</td><td>已驗證</td></tr><tr><td>會員登入與 VIP</td><td>VIP 依 Supabase 帳號紀錄核對；一般會員／訪客不能向會員地圖端點取得測速類結果；行程測速查詢需有效 VIP 工作階段。</td><td>已驗證</td></tr><tr><td>店家與地址搜尋</td><td>11 項搜尋／行程 API 測試通過；正式網站可搜尋分店並選為起點，來源失敗時保留其他結果並提示。</td><td>已驗證</td></tr><tr><td>沿線顯示</td><td>公開地址測試路線約 5.7 km、5 處候選；編號圖示位於路線上層，沒有更動實際座標。</td><td>已驗證</td></tr><tr><td>每月來源與 PDF</td><td>2026/12/19 九份 CSV 均取得資料，其中三份使用近期核對的官方備援檔。四份 PDF 與已核對版本相同。</td><td>部分來源仍受限</td></tr><tr><td>舉發與歷史統計</td><td>官方舉發依月份與單位篩選，涵蓋 2025-01 至 2026-04 並標示當月未公布縣市；累計欄位不重複加總。歷史分析使用實際 Athena 查詢與 S3 快照。</td><td>已驗證</td></tr><tr><td>手機背景提醒</td><td>Android 已通過編譯及簽章驗證；iPhone 只有程式與設定，尚需 Mac 簽署。</td><td>待實機驗證</td></tr><tr><td>帳務與受限服務</td><td>已讀取本 Lab 帳戶的 AWS Cost Explorer 服務費用與抵扣；當期仍為估算，不等於網站專屬費用或 Lab 額度餘額。每日臺灣時間 10:15 更新；Lab 錯過排程時，10:30 後由健康檢查補跑當日更新，頁面讀取 S3 摘要。 CloudFront／Amazon Location 仍因 Lab 權限未啟用。</td><td>帳務已讀取／部分受限</td></tr><tr><td>備份與健康檢查</td><td>實際 Lambda 執行、每日 ZIP 校驗、私人隔離目錄還原讀回；排程、警報與郵件訂閱狀態另於頁面顯示。</td><td>已部署；郵件訂閱已確認</td></tr><tr><td>後台權限與回饋</td><td>訪客、老師及一般／其他 VIP 禁止讀取；四位組員登入後直接查看，不需私人啟用碼。滿意度與紀錄只保存在私人資料表，前端以純文字顯示意見。</td><td>已部署；四個帳號登入即可</td></tr><tr><td>Lab 關閉時的免費地圖</td><td>2026/11/30：17 項 Python 測試、地圖回歸與模擬 API 斷線測試通過；正式站縣市查詢及 6 個上傳檔案內容已核對。快照資料發布日仍為 2026/10/27。</td><td>已部署並驗證</td></tr><tr><td>Lab 外會員與行程</td><td>2026/12/07：正式站管理員登入、VIP 點位、OSRM 沿線、本機附近預覽及後台讀取通過；教師帳號無後台權限。18 個上傳檔案 SHA-256 核對一致。</td><td>已部署並驗證</td></tr><tr><td>期末 REST API 與更新工作流程</td><td>2026/12/07：CloudFormation 部署成功，API 讀取、匿名寫入拒絕、SQS 至 Step Functions 驗證工作及快照一致性通過；每月排程已替換。</td><td>已部署並驗證</td></tr><tr><td>資料同步與來源修復</td><td>2026/12/07：Supabase 正式點位 API 及版本檢查執行成功；CA 修正後四份官方 PDF 成功。7 項同步、5 項備援及 14 項座標測試通過；嘉義兩份來源保留待修。</td><td>部分修復已部署</td></tr></tbody></table></div></section>
+<!-- SYNC:tests:END -->
+<!-- SYNC:status:START -->
+<section id="current-status" class="card"><h2>目前限制與待完成事項</h2><ul><li>已提供課堂帳號登入與 VIP 資格；教師帳密公開作展示，學生初始密碼同學號，可自行修改。付款與訂閱尚未啟用；本系統不是校方單一登入。</li><li>免費科技執法地圖、縣市篩選、清單與基本統計讀取 S3 公開快照；會員、VIP 點位與管理後台改用 Supabase。沿線查詢使用 OSRM 並在瀏覽器比對點位，附近距離由瀏覽器計算。上述功能不需啟動 Learner Lab，但仍需網路與各服務可用；歷史 Athena 查詢、AWS 排程與帳務更新仍依賴 AWS。Supabase 點位查詢每小時最多觸發一次 S3 版本檢查；通過驗證後才更新，失敗保留上一版。這是存取時同步，不是獨立定時抓取。</li><li>未取得可靠座標的紀錄保留在清單；官方來源、PDF 格式與實際設備變更仍有待核對，不能保證全台設備全數收齊。</li><li>網頁定位只在前景運作；方向篩選不等於道路或車道匹配。原生手機程式尚待實機測試。</li><li>舉發統計僅涵蓋官方已公布期間與地點；未公布不視為 0 件。警政署資料由各縣市自行上傳，兩年內只有 11 縣市曾提供，臺北、新北、桃園、高雄等 11 縣市皆無資料。版本收錄增減不等於現場設備增減。</li><li>CloudFront 加速與 Amazon Location 路線、地理圍欄未啟用。</li><li>期末 API Gateway 及 SQS／Step Functions 更新流程已部署，但仍依賴 AWS 可用性；GitHub Actions 僅完成本機工作流程設定，尚待推送與雲端執行驗收。Supabase 已加入存取時驗證同步。嘉義縣兩份 CSV 與屏東 CSV 本次使用已核對的官方備援檔，期限 72 小時。雲端直連仍可能逾時，失敗時保留舊資料。</li><li>全站 3,523 筆，2,989 筆具可定位座標，534 筆尚待核對。路口和門牌定位不代表設備實測位置或車道。</li></ul><p><a href="analytics.html#coverage-panel">查看最新縣市完整度與來源狀態</a></p></section>
+<!-- SYNC:status:END -->
+<p class="member-caption"><a href="log.html#week-current">查看完整每週工作紀錄 →</a></p>
+<section class="card" id="operations-panel"><h2>服務健康與每日備份</h2>
+<h3 id="operations-health" role="status">讀取最近檢查紀錄中…</h3><p id="operations-time"></p><ul id="operations-checks"></ul>
+<h3>每日私人備份</h3><p id="operations-backup">讀取備份狀態中…</p>
+<p>每天臺灣時間 10:30 備份網站檔案、目前點位快照與發布標記至私人 S3 儲存桶，保留 30 天；ZIP 逐檔 SHA-256 校驗並讀回確認。備份不包含完整 DynamoDB 資料表、搜尋快取、原始 CSV 或 Lambda 程式，這些程式與來源仍需保留在專案。</p>
+<h3>故障與恢復通知</h3><p id="operations-notifications">確認通知訂閱狀態中…</p>
+<p>CloudWatch 依每 15 分鐘的健康指標判斷，連續兩個週期異常或沒有回報時通知。Lab 停用也可能產生缺少回報通知；CloudWatch、SNS 本身仍須可用。健康檢查不呼叫付費路線或搜尋供應商，不代表這些外部服務全面正常，也不是道路資料完整性保證。</p>
+<p>本版已在私人隔離目錄完成備份檔案還原與讀回測試，沒有覆蓋正式網站；正式還原需使用專案的 restore_backup.py，先預覽驗證，再明確指定 --apply。</p>
+</section>
+<section class="card" id="final-api-panel"><h2>測試兩支 AWS API（REST）</h2>
+<h3>1. 檢查網站功能</h3>
+<ol><li>開啟公開的<a href="map.html" target="_blank" rel="noopener">科技執法地圖</a>，選臺中市、搜尋「西屯區」。確認清單符合條件，點選有座標的紀錄，地圖應移到該點。</li>
+<li>到<a href="analytics.html" target="_blank" rel="noopener">熱區分析</a>切換測速舉發月份。核對公布單位、日期與收錄範圍是否同步改變。未收錄縣市不計為零件。</li></ol>
+<h3>2. 驗證雲端資料</h3>
+<p>這裡開放給其他組同學操作，不用登入，也不會改動資料。按下測試後，GET /status 應回傳版本與筆數，GET /sources 應列出來源及檢查時間。兩者都回傳 HTTP 200 且格式正確才算通過。沿用舊資料表示來源更新有缺漏。</p><p>API Gateway 提供資料版本及來源檢查狀態，供其他組直接測試；更新工作以 SQS 排隊，由 Step Functions 協調驗證與通知。寫入介面需要 AWS IAM 簽章，網站不提供公開更新按鈕。</p><p id="final-pipeline-status" role="status">正在讀取工作流程驗收狀態…</p><p><code id="final-api-url">部署驗收中</code></p><p><a href="assets/data-quality.json" target="_blank" rel="noopener">查看全量資料一致性稽核（不等於現場逐點驗證）</a></p><p><a href="assets/final-openapi.json" target="_blank" rel="noopener">下載 OpenAPI 規格</a></p><button id="final-api-test" type="button" disabled>開始測試兩支 API</button> <button type="button" id="save-test" hidden>下載測試紀錄</button>
+<p id="timings" style="white-space:pre-line;overflow-wrap:anywhere"></p>
+<details><summary>如何核對後端紀錄？</summary><p>下載 JSON，若有 trace 欄位，可在 CloudWatch Logs 搜尋該 Lambda 請求識別碼。若沒有，記下 UTC 時間與路徑。管理員可在 CloudWatch Logs 的 API Lambda 日誌群組查同時段的 REPORT，核對執行次數、耗時與記憶體。若同時有多筆請求，僅憑時間無法逐筆配對。頁面耗時包含網路及讀取回應，與 Lambda 執行時間不同。</p></details><p id="final-api-status" role="status">正在讀取部署狀態…</p><pre id="final-api-result" hidden style="overflow:auto;white-space:pre-wrap"></pre></section>
+</main>
+<script src="operations.js"></script>
+<script src="auth.js"></script><script src="insights.js?v=20261220nav"></script>
+<script src="final-api.js?v=20261220j"></script>
+</body></html>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>科技執法地圖 - 奇蹟77</title>
+    <link rel="stylesheet" href="style.css?v=20261220g">
+    <link rel="stylesheet" href="trip.css?v=20261220g">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        .result-toolbar{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:18px}.result-toolbar h2{margin:0;font-size:20px}.result-hint{color:#64748b;font-size:13px;margin:6px 0 0}.result-search{display:block;width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:6px;margin:6px 0 18px;font:inherit;font-size:13px}.result-table-wrap{overflow-x:auto}.result-table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}.result-table th{background:#f1f5f9;color:#475569;font-size:12px;white-space:nowrap}.result-table th,.result-table td{padding:13px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top}.result-table td:first-child{min-width:190px}.result-table td:nth-child(2){min-width:210px}.result-table small{display:block;color:#64748b;line-height:1.7}.result-table a{color:#2563eb}.result-action,.result-page button{border:1px solid #cbd5e1;border-radius:6px;background:#fff;color:#1d4ed8;padding:7px 10px;cursor:pointer;font:inherit;font-size:12px;white-space:nowrap}.result-page{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:18px;font-size:13px;color:#475569}.result-page button:disabled{color:#94a3b8;cursor:default}.coordinate-state{display:inline-block;border-radius:5px;padding:3px 7px;background:#eff6ff;color:#1d4ed8;font-size:12px;white-space:nowrap}.coordinate-state.pending{background:#fff7ed;color:#9a3412}.coverage-summary{margin:0 0 20px;padding:14px 16px;border:1px solid #e2e8f0;border-radius:8px;background:#f8fafc;font-size:13px}.coverage-summary summary{cursor:pointer;font-weight:600}.coverage-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:8px;margin-top:14px}.coverage-grid button{text-align:left;border:1px solid #dbe3ef;border-radius:6px;background:#fff;padding:10px;cursor:pointer;color:#334155}.coverage-grid button strong,.coverage-grid button small{display:block}.coverage-grid button small{color:#64748b;margin-top:4px}.coverage-grid button[aria-pressed="true"]{border-color:#2563eb;background:#eff6ff}.result-empty{padding:24px!important;color:#64748b;text-align:center}
+    </style>
+    <link rel="stylesheet" href="auth.css">
+<link rel="stylesheet" href="insights.css">
+<link rel="stylesheet" href="dark-hud.css?v=20261220m">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h2>奇蹟77</h2>
+            <p>AWS 專題展示</p>
+        </div>
+        <a href="index.html">🏠 專案首頁 (Portal)</a>
+        <a href="map.html" class="active">🗺️ 科技執法地圖</a>
+        <a href="analytics.html">📊 罰單熱區分析</a>
+        <a href="architecture.html">⚙️ AWS 架構說明</a>
+        <a href="poc.html">🚀 POC 概念驗證</a>
+        <a href="budget.html">💰 預算經費評估</a>
+        <a href="log.html">📝 專題工作紀錄</a>
+    </div>
+
+    <div class="main-content">
+<!-- SYNC:banner:START -->
+<aside class="site-sync-note">網站資訊更新：2026-12-20　·　<a href="log.html#week-current">本週工作紀錄</a>　·　<a href="poc.html#current-status">功能狀態與限制</a></aside>
+<!-- SYNC:banner:END --><div style="font-weight:700;color:#5fe5d2;background:#0d1c30;padding:9px 15px;line-height:1.6;margin:0 0 14px;border-left:3px solid #5fe5d2">期末新增｜AI 語音問答　·　期末強化｜公開快照與道路參考</div>
+        <header class="trip-hero"><div><p class="trip-eyebrow">MIRACLE77 / TAIWAN ROAD INTELLIGENCE</p><h1>科技執法，沿路掌握。</h1><p>查點位、看沿線、掌握周邊。從出發前的規劃，到行程中的前景定位提醒。</p><div class="trip-hero-links"><a href="#trip-tools">規劃行程 ↓</a><a href="analytics.html#history-panel">查看歷史變化 ↗</a><a href="#m77help">語音問 AI ↗</a></div></div><div class="trip-hero-stat"><strong id="trip-total">—</strong><span>可查詢紀錄</span><small id="trip-version">正在讀取資料版本</small></div></header>
+
+        <section class="card trip-tools" id="trip-tools" aria-labelledby="trip-heading">
+            <div class="trip-title-row"><div><p class="trip-eyebrow">PLAN YOUR DRIVE</p><h2 id="trip-heading">你的路線助手</h2></div><div class="trip-tabs" role="tablist" aria-label="行程工具"><button type="button" role="tab" aria-selected="true" aria-controls="route-panel" id="route-tab">沿線查詢</button><button type="button" role="tab" aria-selected="false" aria-controls="nearby-panel" id="nearby-tab">附近提醒</button></div></div>
+            <div id="route-panel" role="tabpanel" aria-labelledby="route-tab">
+                <div class="trip-fields"><div class="trip-place"><label for="trip-start">起點</label><div class="trip-search"><input id="trip-start" type="search" placeholder="店名、地標或地址" maxlength="80" autocomplete="off"><button type="button" data-search="start" aria-label="搜尋起點">搜尋</button></div><div class="trip-place-results" id="trip-start-results"></div><button class="trip-pick" type="button" data-pick="start">在地圖選起點 ↗</button></div><div class="trip-place"><label for="trip-end">終點</label><div class="trip-search"><input id="trip-end" type="search" placeholder="店名、地標或地址" maxlength="80" autocomplete="off"><button type="button" data-search="end" aria-label="搜尋終點">搜尋</button></div><div class="trip-place-results" id="trip-end-results"></div><button class="trip-pick" type="button" data-pick="end">在地圖選終點 ↗</button></div><div class="trip-radius"><label for="trip-radius">沿線範圍</label><select id="trip-radius"><option value="100">100 公尺</option><option value="300" selected>300 公尺</option><option value="500">500 公尺</option></select></div><button type="button" class="trip-primary" id="trip-route">查詢沿線點位 →</button></div>
+                <div class="trip-footnote">起終點會傳送至 OSRM 示範路線服務，沿線點位比對在瀏覽器內進行；店家與地標搜尋由 <a href="https://photon.komoot.io/" target="_blank" rel="noopener">Photon</a>／© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> 提供，地址搜尋由國土測繪中心提供；輸入內容會傳送至相應服務。沿線距離也可能包含平行道路與不同方向的設備。固定測速圖資依登入帳號的 VIP 資格顯示。</div>
+                <div id="trip-message" class="trip-message" role="status" aria-live="polite">搜尋後選擇地點，或直接在地圖上選取起終點。</div>
+                <div id="trip-summary" hidden></div><div id="trip-points"></div>
+                <div class="trip-actions"><button type="button" class="trip-secondary" id="trip-clear">清除行程</button><small>路線：<a href="https://project-osrm.org/" target="_blank" rel="noopener noreferrer">OSRM</a> / © OpenStreetMap contributors · 非即時交通導航</small></div>
+            </div>
+            <div id="nearby-panel" role="tabpanel" aria-labelledby="nearby-tab" hidden>
+                <div class="nearby-intro"><div class="nearby-radar" aria-hidden="true">◎</div><div><h3>留意前方，也掌握周邊。</h3><p>列出 1 公里內的候選點位。只有前方 250 公尺、定位精度與速度足夠、官方明確方向吻合才發聲；方向不明只列候選。定位與距離在瀏覽器內計算，不傳送目前位置至會員後端；網頁僅在前景執行，停止或離開後不再定位。</p></div></div>
+                <div class="trip-actions"><button type="button" class="trip-primary" id="nearby-start">同意定位，啟用提醒</button><button type="button" class="trip-secondary" id="nearby-stop" disabled>停止提醒</button><button type="button" class="trip-secondary" id="nearby-preview">用地圖中心預覽</button><label class="trip-sound"><input type="checkbox" id="nearby-sound"> 提示音</label></div>
+                <p id="nearby-status" class="trip-message" role="status" aria-live="polite">尚未啟用定位。你也可以先用地圖中心預覽。</p><div id="nearby-results"></div>
+                <p class="trip-footnote">已排除後方、明確反向及側向偏移過大的發聲候選，仍非道路或車道匹配；近距離平行道路仍可能誤判。移動式公告不代表當下有設備。尚未啟用、宣導公告及缺少座標的紀錄不列入接近提醒。Android 原生背景提醒已有測試安裝檔，尚未實機驗證；iPhone 版尚待 Mac 編譯簽署。</p>
+                <p class="trip-footnote"><a href="downloads/miracle77-reminder-test.apk">下載 Android 背景提醒測試版 APK</a>（本機測試簽署，尚未實機驗證，非商店正式版）。<a href="analytics.html#coverage-panel">查看各縣市資料與來源狀態</a>。</p>
+            </div>
+        </section>
+
+        <div class="grid-2 trip-map-layout" style="grid-template-columns: 3fr 1fr;">
+            <!-- Map Area -->
+            <div class="card" style="padding: 0; position: relative;">
+                <div id="map" style="height: 600px; border-radius: 8px; z-index: 1;"></div>
+            </div>
+
+            <!-- Filter Panel -->
+            <div class="card">
+                <h3>點位查詢過濾器</h3>
+
+                <!-- VIP Membership Badge / Toggle Card -->
+                <div class="member-status-card">
+                    <div class="member-status-heading">
+                        <span id="vip-badge" style="background: #2563eb;">一般使用者</span>
+                        <span id="vip-status-label" style="color: #94a3b8;">科技執法免費版</span>
+                    </div>
+                    <p class="member-status-description">
+                        <span>全台科技執法免費開放。</span>
+                        <span>固定式測速照相為 VIP 圖資。</span>
+                        <span>僅顯示已驗證座標的點位。</span>
+                    </p>
+                    <button id="btn-toggle-vip" type="button" style="width: 100%; background: linear-gradient(135deg, #f59e0b, #d97706); color: #fff; border: none; padding: 8px 10px; border-radius: 6px; font-weight: bold; font-size: 0.82rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 5px; box-shadow: 0 2px 6px rgba(245,158,11,0.3); transition: all 0.2s;">
+                        👑 <span id="vip-btn-text">登入會員</span>
+                    </button>
+                </div>
+                
+                <div style="margin-top: 10px;">
+                    <label style="font-size: 0.9rem; color: #555; display: block; margin-bottom: 5px;">選擇縣市：</label>
+                    <select id="city-select" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; margin-bottom: 15px;">
+                        <option>全部顯示</option>
+                        <option>台北市</option>
+                        <option>新北市</option>
+                        <option>基隆市</option>
+                        <option>桃園市</option>
+                        <option>新竹市</option>
+                        <option>新竹縣</option>
+                        <option>苗栗縣</option>
+                        <option>台中市</option>
+                        <option>彰化縣</option>
+                        <option>南投縣</option>
+                        <option>雲林縣</option>
+                        <option>嘉義市</option>
+                        <option>嘉義縣</option>
+                        <option>台南市</option>
+                        <option>高雄市</option>
+                        <option>屏東縣</option>
+                        <option>宜蘭縣</option>
+                        <option>花蓮縣</option>
+                        <option>台東縣</option>
+                        <option>澎湖縣</option>
+                        <option>金門縣</option>
+                        <option>連江縣</option>
+                        <option>國道及其他道路</option>
+                    </select>
+
+                    <label style="font-size: 0.9rem; color: #555; display: block; margin-bottom: 5px;">取締類型：</label>
+                    <select id="type-select" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; margin-bottom: 20px;">
+                        <option value="全部展示">全部展示 (👑 VIP 專屬)</option>
+                        <option value="科技執法" selected>科技執法 (免費核心)</option>
+                        <option value="固定式測速照相">固定式測速照相 (👑 VIP 專屬)</option>
+                    </select>
+                    
+                    <div style="background: #f8f9fa; border-left: 4px solid #003b7e; padding: 15px; border-radius: 4px; margin-bottom: 20px;">
+                        <p style="margin: 0; font-size: 0.9rem; color: #333;">ℹ️ <strong>查詢結果狀態：</strong><br><br><span id="status-text" role="status">⏳ 等待查詢中...</span><br><small style="display: block; margin-top: 8px; color: #64748b;">資料已收錄不代表已取得可驗證座標；黃色虛線圓只供核對，非設備位置。參考來源為 <a href="https://data.gov.tw/dataset/7040">公路局里程牌</a>及 <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>。</small></p>
+                    </div>
+
+                    <label for="keyword-search" style="font-size:0.9rem;color:#555;">搜尋道路、地點或取締項目：</label>
+                    <input id="keyword-search" class="result-search" type="search" placeholder="例如：中山路、違規停車、未停讓行人">
+                    <label for="point-state">顯示狀態</label>
+                    <select class="result-search" id="point-state"><option value="">所有紀錄</option><option value="mapped">可定位</option><option value="pending">座標待核實</option><option value="reference">有路網或里程參考</option><option value="mobile">移動式公告</option><option value="planned">尚未啟用</option><option value="saved">★ 本機收藏</option></select>
+                    <div class="query-tools"><button id="share-filter" type="button">複製查詢連結</button><button id="reset-filter" type="button">清除條件</button></div>
+                    <small id="filter-note" role="status"></small>
+                    <button id="btn-search" style="width: 100%; background: #d90429; color: white; border: none; padding: 12px; border-radius: 4px; cursor: pointer; font-weight: bold; margin-bottom: 10px;">🔍 查詢地圖與清單</button>
+                </div>
+            </div>
+        </div>
+        <section class="card" style="margin-top:24px;" aria-labelledby="results-heading">
+            <div class="result-toolbar"><div><h2 id="results-heading">科技執法查詢清單</h2><p class="result-hint">地圖與清單使用相同條件；尚未確認座標的紀錄也會列出，不會因為沒有圖釘就消失。</p></div><button id="btn-refresh-data" class="result-action" type="button">重新載入最新資料</button></div>
+            <details class="coverage-summary"><summary>查看 22 縣市收錄與定位狀況</summary><p class="result-hint">此為目前公開來源的收錄狀況，不等於當地所有設備總數。點選縣市可切換查詢。</p><div id="county-coverage" class="coverage-grid"></div></details>
+            <p id="results-count" class="result-hint" aria-live="polite">等待資料載入。</p>
+            <div class="result-table-wrap"><table class="result-table"><thead><tr><th scope="col">縣市 / 設置地點</th><th scope="col">類型 / 取締項目</th><th scope="col">定位狀態</th><th scope="col">來源與地圖</th></tr></thead><tbody id="results-body"><tr><td colspan="4" class="result-empty">等待資料載入。</td></tr></tbody></table></div>
+            <div class="result-page"><button id="results-prev" type="button">上一頁</button><span id="results-page">第 1 頁</span><button id="results-next" type="button">下一頁</button></div>
+        </section>
+    </div>
+
+<!-- Membership login -->
+    <dialog id="vip-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" style="position:fixed;inset:0;background:transparent;border:none;padding:0;margin:0;width:100%;height:100%;max-height:none;max-width:none;align-items:center;justify-content:center">
+      <div class="member-dialog">
+        <button id="btn-close-modal" type="button" class="member-close" aria-label="關閉登入視窗">×</button>
+        <h2 id="auth-title">登入奇蹟77</h2>
+        <div id="auth-demo-note" class="member-demo"><strong>教師公開展示帳號（VIP）</strong><br>帳號：<code>jdwang</code>　密碼：<code>jdwang</code><br>提供課堂展示，沒有管理權限。<br><strong>學生預設帳號密碼為學號</strong></div>
+        <form id="auth-login-form">
+          <label for="auth-username">帳號</label><input id="auth-username" name="username" autocomplete="username" placeholder="輸入學號或教師帳號" maxlength="32" required>
+          <label for="auth-password">密碼</label><input id="auth-password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+          <p class="member-caption">班上同學以學號作為帳號與初始密碼。登入後可自行修改密碼；VIP 資格依帳號分配，尚未開放付費訂閱。</p>
+          <button id="auth-submit" type="submit">登入</button>
+        </form>
+        <button id="recovery-open" type="button" style="background:none;color:#65ddec;padding:8px;text-decoration:underline">忘記密碼？</button>
+        <form id="recovery-form" hidden>
+          <p>請聯絡小組管理員核對身分，取得 15 分鐘內有效的一次性重設碼。教師展示帳號不適用。</p>
+          <label for="recovery-id">學號</label><input id="recovery-id" autocomplete="username" pattern="[0-9]{8,10}" required>
+          <label for="recovery-code">一次性重設碼</label><input id="recovery-code" autocomplete="one-time-code" maxlength="32" required>
+          <label for="recovery-new">新密碼（至少 10 字）</label><input id="recovery-new" type="password" autocomplete="new-password" minlength="10" maxlength="128" required>
+          <label for="recovery-repeat">確認新密碼</label><input id="recovery-repeat" type="password" autocomplete="new-password" minlength="10" maxlength="128" required>
+          <button type="submit">重設密碼</button><button type="button" id="recovery-back">返回登入</button>
+        </form>
+        <div id="auth-account" hidden><p id="auth-account-name"></p><p id="auth-account-role"></p><button id="auth-logout" type="button">登出帳號</button>
+          <form id="auth-password-form"><h3>修改自己的密碼</h3><label for="auth-old-password">原密碼</label><input id="auth-old-password" type="password" autocomplete="current-password" maxlength="128" required>
+          <label for="auth-new-password">新密碼（至少 10 字）</label><input id="auth-new-password" type="password" autocomplete="new-password" minlength="10" maxlength="128" required><button id="auth-password-submit" type="submit">更新密碼並重新登入</button></form>
+        </div>
+        <p id="auth-message" role="status" aria-live="polite"></p>
+      </div>
+    </dialog>
+    
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="auth.js?v=20261221reset"></script>
+    <script src="traffic-data.js?v=20261220k"></script>
+    <script src="script.js?v=20261221legend2"></script>
+    <script src="trip-config.js"></script>
+    <script src="trip-local.js"></script>
+    <script src="trip.js?v=20261220g"></script>
+<script src="insights.js?v=20261220nav"></script>
+<details id="m77help"><summary><i class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></i> AI 地圖問答 <span class="voice-label">語音・文字</span></summary>
+<div><strong>奇蹟77 路線與點位助理</strong><button type="button" id="voice-size" aria-pressed="false">放大</button>
+<button type="button" id="help-login" aria-haspopup="dialog">會員登入</button><span id="help-account" hidden>已登入</span><p>登入後可查本站點位，不限次數。操作問題由 NVIDIA 回答，每日 12 次。請勿輸入個資、密碼或目前位置。</p>
+<button type="button" class="sample">為什麼圖釘比收錄少？</button><button type="button" class="sample">怎麼查沿線點位？</button><button type="button" class="sample">台中市西屯區有哪些科技執法？</button>
+<section class="voice-actions" aria-label="語音控制">
+<button type="button" id="voice-input" aria-pressed="false"><span>語音輸入</span></button>
+<button type="button" id="voice-play" disabled aria-pressed="false">朗讀回答</button>
+<label><input type="checkbox" id="voice-auto"> 自動朗讀</label></section>
+<small id="voice-note" aria-live="polite"></small>
+<form><textarea aria-label="地圖操作問題" placeholder="輸入縣市、道路或網站操作問題" maxlength="300" required></textarea><button>送出問題</button></form>
+<p role="status" style="white-space:pre-wrap;overflow-wrap:anywhere"></p><small>NVIDIA Nemotron · 回答僅供參考，以官方公告為準</small></div></details>
+<style>
+#m77help{position:fixed;right:16px;bottom:18px;z-index:1050;background:#fff;color:#16304c;border-radius:15px;box-shadow:0 5px 30px #001d4040;max-width:min(360px,92vw);font:15px/1.6 sans-serif;overflow:auto;max-height:75dvh}
+#m77help summary{background:#073554;color:white;cursor:pointer;padding:11px 18px;font-weight:bold;position:sticky;top:0}
+#m77help div{padding:16px}#m77help button{background:#ecf5ff;color:#154b77;border:0;border-radius:8px;padding:8px;margin:3px;cursor:pointer}
+#m77help #help-login{background:#10466a;color:white;font-weight:bold;padding:9px 16px;margin-left:10px}
+#m77help #help-account{margin-left:12px;color:#05645e}
+#m77help button:disabled{opacity:.8;cursor:wait}
+#m77help textarea{display:block;width:100%;box-sizing:border-box;margin:10px 0;padding:10px;border:1px solid #a8bfd4;border-radius:8px;font-size:16px}
+#m77help form button{background:#05645e;color:white;width:100%}
+</style>
+<script>
+(()=>{
+ const box=document.getElementById('m77help'), get=id=>document.getElementById(id);
+ const q=box.querySelector('textarea'), form=box.querySelector('form'), out=box.querySelector('[role=status]');
+ const mic=get('voice-input'), read=get('voice-play'), auto=get('voice-auto'), note=get('voice-note'), expand=get('voice-size');
+ const Rec=window.SpeechRecognition||window.webkitSpeechRecognition, synth=window.speechSynthesis;
+ let rec=null,utter=null,answer='',before='',timeout;
+ const canHear=!!Rec&&window.isSecureContext,canSpeak=!!synth&&!!window.SpeechSynthesisUtterance;
+ mic.disabled=!canHear;auto.disabled=!canSpeak;
+ const hint=(!canHear?'此瀏覽器無法語音輸入，請打字。':'語音可能由瀏覽器的服務商處理，請勿說出個資。辨識後請確認再送出。')+(!canSpeak?'此裝置無法朗讀。':'');
+ note.textContent=hint;
+ function silence(){
+   const active=utter;utter=null;
+   if(active)synth.cancel();
+   read.textContent='朗讀回答';read.setAttribute('aria-pressed','false');
+ }
+ function finish(){
+   clearTimeout(timeout);rec=null;mic.setAttribute('aria-pressed','false');
+   mic.querySelector('span').textContent='語音輸入';q.readOnly=form.querySelector('button').disabled;
+   read.disabled=!answer||!canSpeak;
+   box.querySelectorAll('.sample').forEach(b=>b.disabled=q.readOnly);
+ }
+ function cancel(){
+   if(rec){const prev=rec;finish();prev.abort()}
+   silence();note.textContent=hint;
+ }
+ function speak(){
+   if(!answer||!canSpeak||!box.open||rec)return;
+   silence();
+   const parts=answer.match(/[\s\S]{1,120}(?:[。！？；\n]|$)|[\s\S]{1,120}/g)||[];
+   function next(){
+     if(!parts.length){silence();return}
+     const u=utter=new SpeechSynthesisUtterance(parts.shift());u.lang='zh-TW';
+     u.onend=()=>{if(utter===u)next()};
+     u.onerror=()=>{if(utter===u){silence();note.textContent='朗讀失敗，請確認裝置有可用的中文語音。'}};
+     read.textContent='停止朗讀';read.setAttribute('aria-pressed','true');synth.speak(u);
+   }
+   next();
+ }
+ read.onclick=()=>utter?silence():speak();
+ mic.onclick=()=>{
+   if(rec){rec.stop();return}
+   if(q.readOnly||!canHear)return;
+   silence();before=q.value;
+   try{
+     const r=rec=new Rec();r.lang='zh-TW';r.interimResults=true;r.continuous=false;
+     let final=false;
+     r.onresult=e=>{
+       if(rec!==r)return;
+       const words=Array.from(e.results,x=>x[0].transcript).join('');
+       final=e.results[e.results.length-1].isFinal;
+       q.value=(before+words).slice(0,q.maxLength);
+       note.textContent=(before+words).length>q.maxLength?'超過 300 字，請檢查內容。':final?'辨識完成，請確認文字後送出。':'正在聆聽…';
+     };
+     r.onerror=e=>{
+       if(rec!==r)return;
+       q.value=before;finish();
+       note.textContent=({'not-allowed':'麥克風權限未開啟，請允許使用或改用打字。','audio-capture':'找不到可用的麥克風。','network':'語音辨識連線失敗，請重試或打字。','no-speech':'沒有聽到聲音，請再試一次。'})[e.error]||'無法使用語音辨識，請改用打字。';
+     };
+     r.onend=()=>{if(rec===r){if(!final)note.textContent='已停止聆聽，請確認文字。';finish()}};
+     q.readOnly=true;read.disabled=true;box.querySelectorAll('.sample').forEach(b=>b.disabled=true);
+     mic.setAttribute('aria-pressed','true');mic.querySelector('span').textContent='停止聆聽';
+     note.textContent='正在聆聽…';r.start();
+     timeout=setTimeout(()=>{if(rec===r){cancel();note.textContent='聆聽已結束，請確認文字。'}},30000);
+   }catch{finish();note.textContent='無法啟動麥克風，請改用打字。'}
+ };
+ form.addEventListener('submit',e=>{
+   if(rec){e.preventDefault();e.stopImmediatePropagation();note.textContent='請先停止聆聽，再確認問題。';return}
+   silence();answer='';read.disabled=true;
+ },true);
+ box.voiceBusy=busy=>{mic.disabled=busy||!canHear;box.classList.toggle('thinking',busy)};
+ box.voiceAnswer=()=>{
+   answer=out.innerText.trim();read.disabled=!answer||!canSpeak;
+   if(auto.checked&&box.open)speak();
+   if(box.open&&out.getBoundingClientRect().top>box.getBoundingClientRect().bottom-80)out.scrollIntoView({block:'nearest'});
+ };
+ expand.onclick=()=>{
+   const wide=box.classList.toggle('wide');expand.setAttribute('aria-pressed',String(wide));expand.textContent=wide?'縮小':'放大';
+ };
+ box.ontoggle=()=>{if(!box.open){cancel();box.scrollTop=0;if(location.hash==='#m77help')history.replaceState(history.state,'',location.pathname+location.search)}};
+ box.addEventListener('keydown',e=>{if(e.key==='Escape'){box.open=false;box.querySelector('summary').focus()}});
+ get('help-login').addEventListener('click',cancel);
+ document.addEventListener('auth-changed',()=>{cancel();answer='';read.disabled=true});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});
+ window.addEventListener('pagehide',cancel);
+ function openHelp(){if(location.hash==='#m77help'){box.open=true;box.querySelector('summary').focus({preventScroll:true})}}
+ document.querySelector('a[href="#m77help"]').addEventListener('click',()=>{box.open=true});
+ addEventListener('hashchange',openHelp);openHelp();
+})();
+</script>
+<script>
+(()=>{
+ const box=document.querySelector('#m77help'),q=box.querySelector('textarea'),out=box.querySelector('[role=status]'),send=box.querySelector('form button');
+ const login=box.querySelector('#help-login');
+ function account(){
+  login.hidden=!!window.MIRACLE77_AUTH?.user;
+  box.querySelector('#help-account').hidden=!login.hidden;
+ }
+ login.onclick=()=>openVipModal();
+ window.MIRACLE77_AUTH?.ready.then(account);
+ box.querySelectorAll('button.sample').forEach(b=>b.onclick=()=>{q.value=b.textContent;q.focus()});
+ let requestId=0,timer;
+ const examples=box.querySelectorAll('button.sample');
+ function resetForm(){
+  clearInterval(timer);
+  send.disabled=false;box.voiceBusy?.(false);
+  send.textContent='送出問題';
+  q.readOnly=false;
+  examples.forEach(b=>b.disabled=false);
+ }
+ box.querySelector('form').onsubmit=async e=>{
+ e.preventDefault();if(send.disabled)return;
+ const auth=window.MIRACLE77_AUTH;
+ if(!auth?.user){out.textContent='請先登入，再送出問題。';login.click();return}
+ if(!q.value.trim()){out.textContent='請輸入問題。';return}
+ send.disabled=true;box.voiceBusy?.(true);send.textContent='正在查詢…';q.readOnly=true;
+ const ticket=++requestId;
+ const user=auth.user;
+ examples.forEach(b=>b.disabled=true);
+ out.textContent='正在查詢點位…';
+ try{
+ const question=q.value.trim();
+ if(!question)return;
+ const data=window.MIRACLE77_TRAFFIC();
+ const rows=data.rows;
+ if(!rows?.length || (user.vip && data.scope!=='all'))throw Error('點位尚未載入，請稍後再查詢。');
+ const norm=x=>String(x||'').normalize('NFKC').replaceAll('臺','台').replace(/\s/g,'');
+ let text=norm(question);
+ const cities=[...new Set(rows.map(r=>norm(r.city)))].filter(Boolean);
+ const exactCity=cities.find(c=>text.includes(c));
+ const possible=cities.filter(c=>text.includes(c.slice(0,-1)));
+ if(!exactCity&&possible.length>1)throw Error('請指定完整縣市，例如 '+possible.join(' 或 '));
+ const city=exactCity||possible[0];
+ const district=[...new Set(rows.filter(r=>!city||norm(r.city)===city).map(r=>norm(r.district)))].find(d=>d.length>=2&&text.includes(d));
+ const speed=/測速/.test(text),tech=/科技執法/.test(text);
+ if(city||district||/路|街|大道|全台|全國/.test(text)&&!/路線|路徑|平行道路/.test(text)){
+ if(speed&&!user.vip)throw Error('固定測速需登入 VIP 帳號查詢。');
+ const road=text.replace(exactCity||city?.slice(0,-1)||'','').replace(district||'','').match(/[一-龥0-9]+(?:大道|路|街)(?:[一二三四五六七八九0-9]+段)?/)?.[0].replace(/^(?:幫我查詢|查詢|幫我查|請問|查一下|請查|查|在|找)+/,'');
+ if(!city&&!district&&!road&&!/全台|全國/.test(text))throw Error('請提供縣市、行政區或完整路名。');
+ const found=rows.filter(r=>r.record_role!=='group'&&(!isSpeedCameraItem(r)||user.vip)&&(!city||norm(r.city)===city)&&(!district||norm(r.district)===district||norm(r.location).includes(district))&&(!road||norm(r.location).includes(road))&&(speed===tech||isSpeedCameraItem(r)===speed));
+ const mapped=found.filter(hasVerifiedCoordinates);
+ out.textContent=[city,district,road,speed!==tech?(speed?'固定測速':'科技執法'):(user.vip?'全部類型':'免費科技執法')].filter(Boolean).join(' · ')+'\n收錄 '+found.length+' 筆，可定位 '+mapped.length+' 筆。'+(found.length>8?'列出前 8 筆，請縮小範圍。':'');
+ for(const r of [...mapped,...found.filter(r=>!hasVerifiedCoordinates(r))].slice(0,8)){
+ const ok=hasVerifiedCoordinates(r),canShow=ok&&typeof map!=='undefined'&&map,b=document.createElement(canShow?'button':'small');
+ b.style.display='block';b.style.textAlign='left';
+ b.textContent=[r.city,r.district,r.location,r.type,r.direction,r.operational_status==='planned'?'尚未啟用':'',r.equipment_mode==='mobile'?'移動式公告':'',canShow?'查看地圖':ok?'有座標，地圖暫停':'無定位'].filter(Boolean).join(' ');
+ if(canShow)b.onclick=()=>{box.open=false;map.setView([+r.latitude,+r.longitude],17);L.popup().setLatLng([+r.latitude,+r.longitude]).setContent(escapeHtml(r.location)+'<br>'+escapeHtml(r.rules||r.type)).openOn(map);document.getElementById('map').scrollIntoView({block:'center'})};
+ out.append(b);
+ }
+ }else{
+ const started=Date.now();
+ send.textContent='等待回答中…';
+ out.textContent='AI 正在整理回答，最長等待 30 秒。';
+ send.scrollIntoView({block:'nearest'});
+ timer=setInterval(()=>{
+  if(auth.user!==user)return;
+  const seconds=Math.floor((Date.now()-started)/1000);
+  send.textContent='等待回答中 · '+seconds+' 秒';
+  if(seconds===10)out.textContent='回答需要多一點時間，請勿重複送出。逾時後可重試。';
+ },1000);
+ const reply=await auth.request('assistant',{question});
+ if(ticket!==requestId||auth.user!==user)return;
+ if(typeof reply?.answer!=='string'||!reply.answer.trim())throw Error('未收到有效回答，請重新送出問題。');
+ out.textContent=reply.answer;
+ }
+ box.voiceAnswer?.();
+ }
+ catch(err){
+  if(ticket!==requestId||auth.user!==user)return;
+  if(err.name==='TimeoutError')out.textContent='等待超過 30 秒，請重新送出問題。';
+  else if(err.name==='TypeError')out.textContent='無法連線，請檢查網路後重新送出。';
+  else if(err.name==='SyntaxError')out.textContent='回應格式異常，請稍後重試。';
+  else out.textContent=err.message||'目前無法取得回答，請稍後再試。';
+ }
+ finally{if(ticket===requestId)resetForm()}
+ };
+ document.addEventListener('auth-changed',()=>{
+  const interrupted=send.disabled;
+  requestId++;
+  resetForm();
+  account();
+  if(!window.MIRACLE77_AUTH.user)q.value='';
+  out.textContent=interrupted&&!window.MIRACLE77_AUTH.user?'登入已結束，請重新登入後查詢。':'';
+ });
+})();
+</script>
+</body>
+</html>

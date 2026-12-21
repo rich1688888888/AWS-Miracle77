@@ -1,0 +1,10 @@
+{
+  "api": "https://ynfeiguazlvgrqxqvhzz.supabase.co/functions/v1/miracle77",
+  "routingProvider": "OSRM",
+  "nearbyProvider": "瀏覽器本機計算",
+  "cloudFront": null,
+  "limitations": [
+    "Amazon Location and CloudFront denied by Learner Lab"
+  ],
+  "historyApi": "https://cdj3wbura65ka2eyzvcivhiaqe0rprxi.lambda-url.us-east-1.on.aws/"
+}

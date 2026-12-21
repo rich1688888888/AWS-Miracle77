@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "HCI_001",
+    "source_location": "新竹市北區經國路二段、中正路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.811973",
+    "longitude": "120.96447"
+  },
+  {
+    "id": "HCI_002",
+    "source_location": "新竹市東區經國路一段、公道五路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.815077",
+    "longitude": "120.98523"
+  },
+  {
+    "id": "HCI_003",
+    "source_location": "新竹市東區中華路、經國路(北端)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.815729",
+    "longitude": "120.993423"
+  },
+  {
+    "id": "HCI_004",
+    "source_location": "新竹市北區西大路、北大路口(雙向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.806153",
+    "longitude": "120.962406"
+  },
+  {
+    "id": "HCI_005",
+    "source_location": "新竹市東區光復路二段、學府路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.801134",
+    "longitude": "120.986768"
+  },
+  {
+    "id": "HCI_006",
+    "source_location": "新竹市東區慈雲路、公道五路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.795645",
+    "longitude": "121.013286"
+  },
+  {
+    "id": "HCI_007",
+    "source_location": "新竹市東區慈雲路、埔頂二路口(雙向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.791551",
+    "longitude": "121.012156"
+  },
+  {
+    "id": "HCI_008",
+    "source_location": "新竹市東區中央路、民生路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.809816",
+    "longitude": "120.977266"
+  },
+  {
+    "id": "HCI_009",
+    "source_location": "新竹市東區中央路、民權路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.808844",
+    "longitude": "120.974432"
+  },
+  {
+    "id": "HCI_010",
+    "source_location": "新竹市東區火車站前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.801601",
+    "longitude": "120.971588"
+  },
+  {
+    "id": "HCI_011",
+    "source_location": "新竹市北區都城隍廟周邊道路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.804623",
+    "longitude": "120.965637"
+  },
+  {
+    "id": "HCI_012",
+    "source_location": "新竹市東區公道五路三段、溪埔路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.816643",
+    "longitude": "120.984621"
+  },
+  {
+    "id": "HCI_013",
+    "source_location": "新竹市北區西大路、林森路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.800558",
+    "longitude": "120.966685"
+  },
+  {
+    "id": "HCI_014",
+    "source_location": "新竹市東區公道五路三段、湳雅街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.823846",
+    "longitude": "120.978552"
+  },
+  {
+    "id": "HCI_015",
+    "source_location": "新竹市東區寶山路、高翠路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.786063",
+    "longitude": "120.988334"
+  },
+  {
+    "id": "HCI_016",
+    "source_location": "新竹市香山區台61線西濱快速公路、美山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.778894",
+    "longitude": "120.914822"
+  },
+  {
+    "id": "HCI_017",
+    "source_location": "新竹市香山區台61線西濱快速公路、海山港路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.763174",
+    "longitude": "120.908692"
+  },
+  {
+    "id": "HCI_018",
+    "source_location": "新竹市香山區台61線西濱快速公路、高濱路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.744459",
+    "longitude": "120.898518"
+  },
+  {
+    "id": "HCI_019",
+    "source_location": "新竹市北區中華路與林森路口(南端)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.796886",
+    "longitude": "120.960926"
+  },
+  {
+    "id": "HCI_020",
+    "source_location": "新竹市香山區中華路四段、經國路三段(南端)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.796474",
+    "longitude": "120.952353"
+  },
+  {
+    "id": "HCI_021",
+    "source_location": "新竹市北區中正路、竹光路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.815166",
+    "longitude": "120.962033"
+  },
+  {
+    "id": "HCI_022",
+    "source_location": "新竹市北區東大路二段、武陵路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.817046",
+    "longitude": "120.964177"
+  },
+  {
+    "id": "HCI_023",
+    "source_location": "新竹市北區東大路一段、北大路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.811005",
+    "longitude": "120.970059"
+  },
+  {
+    "id": "HCI_024",
+    "source_location": "新竹市東區光復路544巷與光復路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.788756",
+    "longitude": "121.011466"
+  },
+  {
+    "id": "HCI_025",
+    "source_location": "新竹市東區公道五路交流道口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.798022",
+    "longitude": "121.008019"
+  },
+  {
+    "id": "HCI_026",
+    "source_location": "新竹市北區大雅路88號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.819554",
+    "longitude": "120.969811"
+  },
+  {
+    "id": "HCI_027",
+    "source_location": "新竹市東區東門圓環",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.804173",
+    "longitude": "120.971017"
+  },
+  {
+    "id": "HCI_028",
+    "source_location": "新竹市東區西大路、文昌街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.801779",
+    "longitude": "120.965733"
+  },
+  {
+    "id": "HCI_029",
+    "source_location": "新竹市東區中華路二段、林森路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.801759",
+    "longitude": "120.970942"
+  },
+  {
+    "id": "HCI_030",
+    "source_location": "新竹市東區關新路、關新北路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.786575",
+    "longitude": "121.01903"
+  },
+  {
+    "id": "HCI_031",
+    "source_location": "新竹市東區公道五路、建功一路104巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.801221",
+    "longitude": "121.000983"
+  },
+  {
+    "id": "HCI_032",
+    "source_location": "新竹市東區金山街、介壽路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.778811",
+    "longitude": "121.01916"
+  },
+  {
+    "id": "HCI_033",
+    "source_location": "新竹市東區經國路、鐵道路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.814802",
+    "longitude": "120.980948"
+  },
+  {
+    "id": "HCI_034",
+    "source_location": "新竹市北區西大路、民富街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "24.807822",
+    "longitude": "120.961088"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c13c2419576522f9",
+    "source_location": "柴橋路255巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.762646",
+    "longitude": "120.96173"
+  },
+  {
+    "id": "OFF_NPA_SPEED_62cdec59523932dc",
+    "source_location": "東大高架民族路上方",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.80587",
+    "longitude": "120.973694"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9caec7c1dc895e9f",
+    "source_location": "東大高架花園街上方",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.803886",
+    "longitude": "120.97689"
+  },
+  {
+    "id": "OFF_NPA_SPEED_12ca3136b8cd6513",
+    "source_location": "經國路、鐵道路二段口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.814762",
+    "longitude": "120.98113"
+  },
+  {
+    "id": "OFF_NPA_SPEED_901a67bebd8ed9dc",
+    "source_location": "寶山路317巷口(高峰植物園)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.788258",
+    "longitude": "120.98239"
+  },
+  {
+    "id": "OFF_NPA_SPEED_32adc1b5d0cb4e0b",
+    "source_location": "自由路、民族路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.810917",
+    "longitude": "120.982635"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ed194d68e769048b",
+    "source_location": "中華路二段2號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.809292",
+    "longitude": "120.98313"
+  },
+  {
+    "id": "OFF_NPA_SPEED_58a132436d0d03a3",
+    "source_location": "高翠路311號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.778402",
+    "longitude": "120.98497"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7d40b05e6dbdd3eb",
+    "source_location": "公道五路三段、經國路一段口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.814775",
+    "longitude": "120.98553"
+  },
+  {
+    "id": "OFF_NPA_SPEED_57174f2826e86b32",
+    "source_location": "中華路一段2巷137號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.822033",
+    "longitude": "120.98689"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bb0400b7106fd502",
+    "source_location": "中華路一段284巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.812634",
+    "longitude": "120.98927"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f2c21febad38d668",
+    "source_location": "光復路二段、忠孝路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.800165",
+    "longitude": "120.98983"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9e727cf24ed35b8c",
+    "source_location": "溪埔路、經國路一段156巷50弄口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.817444",
+    "longitude": "120.99061"
+  },
+  {
+    "id": "OFF_NPA_SPEED_68d8447c09fa80d4",
+    "source_location": "新竹科學園區園區三路近研新四路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.782099",
+    "longitude": "120.99193"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5b67c72a55612686",
+    "source_location": "新竹市東區中華路一段52號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.818113",
+    "longitude": "120.99483"
+  },
+  {
+    "id": "OFF_NPA_SPEED_62e4698e896b181b",
+    "source_location": "新竹科學園區園區三路世界先進前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.775665",
+    "longitude": "120.99644"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b58387f582b944e1",
+    "source_location": "光復路二段、建功路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.795918",
+    "longitude": "120.99802"
+  },
+  {
+    "id": "OFF_NPA_SPEED_caac131729bf5d8f",
+    "source_location": "園區三路121號台積電旁",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.774435",
+    "longitude": "120.99819"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d1b99479528dce46",
+    "source_location": "新竹科學園區新安路近展業一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.781939",
+    "longitude": "121.00155"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e3cbf3fe4c38ff51",
+    "source_location": "新竹科學園區新安路近園區一路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.780663",
+    "longitude": "121.006386"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e8150ebf2149cc04",
+    "source_location": "新竹科學園區園區一路近竹村一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.784254",
+    "longitude": "121.006836"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e2703ac671834d7b",
+    "source_location": "新竹科學園區園區一路近竹村一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.784254",
+    "longitude": "121.006836"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d8f0edb5c3fbec50",
+    "source_location": "新竹科學園區園區一路慈雲路橋下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.78629",
+    "longitude": "121.00824"
+  },
+  {
+    "id": "OFF_NPA_SPEED_913dbb93a77663a4",
+    "source_location": "新竹科學園區園區三路辰鴻加油站對面",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.771814",
+    "longitude": "121.00926"
+  },
+  {
+    "id": "OFF_NPA_SPEED_84a5af27ab4afbe3",
+    "source_location": "新竹科學園區竹村七路近靜心湖出入口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.77858",
+    "longitude": "121.01094"
+  },
+  {
+    "id": "OFF_NPA_SPEED_337c17cbd4a23d6f",
+    "source_location": "新竹市東區光復路一段525巷67號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.781918",
+    "longitude": "121.01379"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1ec0ffb0b9fcbf54",
+    "source_location": "新竹科學園區.園區一路近園區三路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.775927",
+    "longitude": "121.014"
+  },
+  {
+    "id": "OFF_NPA_SPEED_aeb66007604f1ed4",
+    "source_location": "關新路、關新一街口(往光復路)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.784632",
+    "longitude": "121.01837"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2932b637b2cf18cb",
+    "source_location": "新竹科學園區力行路近世界先進便道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.770788",
+    "longitude": "121.02655"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d42f0fba62ec6078",
+    "source_location": "西濱路、海埔路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.818996",
+    "longitude": "120.9245"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a2a33e208edf2e85",
+    "source_location": "西濱路、榮濱南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.832527",
+    "longitude": "120.927216"
+  },
+  {
+    "id": "OFF_NPA_SPEED_293f110230e92d85",
+    "source_location": "西濱路、延平路三段口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.827642",
+    "longitude": "120.92734"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1dfd1cfebc71da2c",
+    "source_location": "台68線榮濱路匝道口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.845257",
+    "longitude": "120.9341"
+  },
+  {
+    "id": "OFF_NPA_SPEED_769de7f51925a1f6",
+    "source_location": "西濱路、東大路四段口(北上)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.842299",
+    "longitude": "120.93412"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2c4da191d418839c",
+    "source_location": "西濱路、東大路四段口(南下)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.842539",
+    "longitude": "120.9342"
+  },
+  {
+    "id": "OFF_NPA_SPEED_03ce4fd6d6e62801",
+    "source_location": "舊港1-1號前(舊港大橋)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.844084",
+    "longitude": "120.94274"
+  },
+  {
+    "id": "OFF_NPA_SPEED_96aac5d31f8b4b88",
+    "source_location": "公道五路五段、東大路三段430巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.838078",
+    "longitude": "120.94409"
+  },
+  {
+    "id": "OFF_NPA_SPEED_7e8cd73b3df2f91f",
+    "source_location": "天府路一段、東大路三段291巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.833956",
+    "longitude": "120.94431"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e51268430dae75c8",
+    "source_location": "東大路三段77巷口(往市區-彎道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.832504",
+    "longitude": "120.95176"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3db63558174848cc",
+    "source_location": "東大路三段110巷口(往南寮-機場彎道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.829601",
+    "longitude": "120.95478"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0b5420c0673d7c3c",
+    "source_location": "經國路二段、延平路一段口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.805037",
+    "longitude": "120.95555"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2a56a9bde60d3598",
+    "source_location": "經國路二段、磐石路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.807743",
+    "longitude": "120.958046"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f769fd43b0ed8c78",
+    "source_location": "公道五路四段、防汛道路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.830074",
+    "longitude": "120.95854"
+  },
+  {
+    "id": "OFF_NPA_SPEED_fcf5b695488949d4",
+    "source_location": "武陵路61巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.817877",
+    "longitude": "120.96524"
+  },
+  {
+    "id": "OFF_NPA_SPEED_453eec25ffc60942",
+    "source_location": "台68線東大路匝道口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.817825",
+    "longitude": "120.96534"
+  },
+  {
+    "id": "OFF_NPA_SPEED_3188a2f2bfdbd795",
+    "source_location": "經國路二段、水田街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.812773",
+    "longitude": "120.96576"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c5b8fbd7d470fa7e",
+    "source_location": "武陵路196巷口(武陵匝道口、荷蘭村)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.820688",
+    "longitude": "120.968094"
+  },
+  {
+    "id": "OFF_NPA_SPEED_03385233eeddfce6",
+    "source_location": "公道五路四段127號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.825012",
+    "longitude": "120.97564"
+  },
+  {
+    "id": "OFF_NPA_SPEED_48f1a84b18940a48",
+    "source_location": "湳雅街367號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.823582",
+    "longitude": "120.97796"
+  },
+  {
+    "id": "OFF_NPA_SPEED_f7a19304ed2e4c7d",
+    "source_location": "台61線西濱快速公路85.2公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.736444",
+    "longitude": "120.88559"
+  },
+  {
+    "id": "OFF_NPA_SPEED_556707da1a3e1ef3",
+    "source_location": "中華路六段、五福路一段口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.742622",
+    "longitude": "120.90828"
+  },
+  {
+    "id": "OFF_NPA_SPEED_73ead84c36083108",
+    "source_location": "中華路五段832號前(香山火車)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.76286",
+    "longitude": "120.913246"
+  },
+  {
+    "id": "OFF_NPA_SPEED_52bceaff9c066b2f",
+    "source_location": "中華路六段、南隘路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.731752",
+    "longitude": "120.915436"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e67e74b29c8b546d",
+    "source_location": "中華路五段644巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.767654",
+    "longitude": "120.91577"
+  },
+  {
+    "id": "OFF_NPA_SPEED_01ad160f1c465af2",
+    "source_location": "中華路六段807號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.720003",
+    "longitude": "120.916664"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6b24864518a45100",
+    "source_location": "中華路五段320巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.78108",
+    "longitude": "120.919235"
+  },
+  {
+    "id": "OFF_NPA_SPEED_08b0ac3c73f4ccc5",
+    "source_location": "西濱快速公路、宮口街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.793509",
+    "longitude": "120.919395"
+  },
+  {
+    "id": "OFF_NPA_SPEED_07c6fb0a986c289d",
+    "source_location": "中華路五段208巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.784409",
+    "longitude": "120.92019"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bb70630f53199825",
+    "source_location": "西濱路港南國小前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.81397",
+    "longitude": "120.92257"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4c7e8b6a5dd7fce7",
+    "source_location": "延平路二段961之1號旁",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.811949",
+    "longitude": "120.92646"
+  },
+  {
+    "id": "OFF_NPA_SPEED_dd8d673fdf88f57d",
+    "source_location": "中華路五段74號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.78748",
+    "longitude": "120.92676"
+  },
+  {
+    "id": "OFF_NPA_SPEED_73b23d7013d0897e",
+    "source_location": "南隘路南隘國小前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.725458",
+    "longitude": "120.92787"
+  },
+  {
+    "id": "OFF_NPA_SPEED_69cc2bd060509450",
+    "source_location": "中華路四段、牛埔南路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.788622",
+    "longitude": "120.92972"
+  },
+  {
+    "id": "OFF_NPA_SPEED_683f79abbc39d972",
+    "source_location": "南隘路2段76號對面（南隘國小）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.726501",
+    "longitude": "120.93"
+  },
+  {
+    "id": "OFF_NPA_SPEED_33ae883b659b1af1",
+    "source_location": "牛埔東路480號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.793715",
+    "longitude": "120.93678"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ffe7e48152866167",
+    "source_location": "新竹市香山區五福路二段120巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.751755",
+    "longitude": "120.93832"
+  },
+  {
+    "id": "OFF_NPA_SPEED_b522f7fe71ed98ae",
+    "source_location": "中華路四段、東華路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.79362",
+    "longitude": "120.945526"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c07f8c0295bd9aae",
+    "source_location": "中華路四段224巷口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.7953",
+    "longitude": "120.948944"
+  },
+  {
+    "id": "OFF_NPA_SPEED_13b6ed73a9ad7dee",
+    "source_location": "景觀大道201號前(觀景台)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.786226",
+    "longitude": "120.94983"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e345b183970414a2",
+    "source_location": "景觀大道、東香路二段口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.77316",
+    "longitude": "120.95296"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ca28aa10bc1e9b32",
+    "source_location": "新竹市香山區景觀大道、五福路二段口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.75506",
+    "longitude": "120.953094"
+  }
+]

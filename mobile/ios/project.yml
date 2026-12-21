@@ -1,0 +1,17 @@
+name: Miracle77
+options:
+  bundleIdPrefix: tw.miracle77
+targets:
+  Miracle77:
+    type: application
+    platform: iOS
+    deploymentTarget: '16.0'
+    sources:
+      - path: Miracle77.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: tw.miracle77.reminder
+        INFOPLIST_FILE: Info.plist
+        SWIFT_VERSION: '5.0'
+        TARGETED_DEVICE_FAMILY: '1'
+        CODE_SIGN_STYLE: Automatic

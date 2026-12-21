@@ -1,0 +1,695 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Transform": "AWS::Serverless-2016-10-31",
+  "Description": "Miracle77 final project REST API and recoverable official-data pipeline; existing LabRole only.",
+  "Parameters": {
+    "ExecutionRoleArn": {
+      "Type": "String"
+    },
+    "MonthlyFunctionArn": {
+      "Type": "String"
+    },
+    "AlertTopicArn": {
+      "Type": "String"
+    },
+    "WebsiteBucket": {
+      "Type": "String",
+      "Default": "miracle77-web"
+    },
+    "ScheduleEnabled": {
+      "Type": "String",
+      "Default": "DISABLED",
+      "AllowedValues": [
+        "DISABLED",
+        "ENABLED"
+      ]
+    }
+  },
+  "Globals": {
+    "Function": {
+      "Runtime": "python3.12",
+      "CodeUri": "runtime/",
+      "MemorySize": 128,
+      "Timeout": 30,
+      "Environment": {
+        "Variables": {
+          "WEBSITE_BUCKET": {
+            "Ref": "WebsiteBucket"
+          }
+        }
+      }
+    }
+  },
+  "Resources": {
+    "RestApi": {
+      "Type": "AWS::Serverless::Api",
+      "Properties": {
+        "Name": "Miracle77FinalApi",
+        "StageName": "v1",
+        "EndpointConfiguration": "REGIONAL",
+        "Auth": {
+          "DefaultAuthorizer": "AWS_IAM",
+          "InvokeRole": "NONE"
+        },
+        "MethodSettings": [
+          {
+            "ResourcePath": "/*",
+            "HttpMethod": "*",
+            "ThrottlingBurstLimit": 5,
+            "ThrottlingRateLimit": 2
+          }
+        ]
+      }
+    },
+    "DeadLetterQueue": {
+      "Type": "AWS::SQS::Queue",
+      "Properties": {
+        "QueueName": "Miracle77UpdateDeadLetters",
+        "SqsManagedSseEnabled": true,
+        "MessageRetentionPeriod": 1209600
+      }
+    },
+    "UpdateQueue": {
+      "Type": "AWS::SQS::Queue",
+      "Properties": {
+        "QueueName": "Miracle77UpdateRequests",
+        "SqsManagedSseEnabled": true,
+        "VisibilityTimeout": 180,
+        "MessageRetentionPeriod": 345600,
+        "RedrivePolicy": {
+          "deadLetterTargetArn": {
+            "Fn::GetAtt": [
+              "DeadLetterQueue",
+              "Arn"
+            ]
+          },
+          "maxReceiveCount": 3
+        }
+      }
+    },
+    "RunsTable": {
+      "Type": "AWS::DynamoDB::Table",
+      "Properties": {
+        "TableName": "Miracle77PipelineRuns",
+        "BillingMode": "PAY_PER_REQUEST",
+        "AttributeDefinitions": [
+          {
+            "AttributeName": "id",
+            "AttributeType": "S"
+          }
+        ],
+        "KeySchema": [
+          {
+            "AttributeName": "id",
+            "KeyType": "HASH"
+          }
+        ],
+        "TimeToLiveSpecification": {
+          "AttributeName": "expires_at",
+          "Enabled": true
+        }
+      }
+    },
+    "ApiFunction": {
+      "Type": "AWS::Serverless::Function",
+      "Properties": {
+        "FunctionName": "Miracle77FinalApi",
+        "Handler": "final_project.http_handler",
+        "Environment": {
+          "Variables": {
+            "QUEUE_URL": {
+              "Ref": "UpdateQueue"
+            }
+          }
+        },
+        "Events": {
+          "Status": {
+            "Type": "Api",
+            "Properties": {
+              "RestApiId": {
+                "Ref": "RestApi"
+              },
+              "Path": "/status",
+              "Method": "GET",
+              "Auth": {
+                "Authorizer": "NONE"
+              }
+            }
+          },
+          "Sources": {
+            "Type": "Api",
+            "Properties": {
+              "RestApiId": {
+                "Ref": "RestApi"
+              },
+              "Path": "/sources",
+              "Method": "GET",
+              "Auth": {
+                "Authorizer": "NONE"
+              }
+            }
+          },
+          "RequestUpdate": {
+            "Type": "Api",
+            "Properties": {
+              "RestApiId": {
+                "Ref": "RestApi"
+              },
+              "Path": "/updates",
+              "Method": "POST",
+              "Auth": {
+                "Authorizer": "AWS_IAM"
+              }
+            }
+          }
+        },
+        "Role": {
+          "Ref": "ExecutionRoleArn"
+        }
+      }
+    },
+    "AuditFunction": {
+      "Type": "AWS::Serverless::Function",
+      "Properties": {
+        "FunctionName": "Miracle77PipelineAudit",
+        "Handler": "final_project.audit_handler",
+        "Environment": {
+          "Variables": {
+            "RUNS_TABLE": {
+              "Ref": "RunsTable"
+            }
+          }
+        },
+        "Role": {
+          "Ref": "ExecutionRoleArn"
+        }
+      }
+    },
+    "UpdateWorkflow": {
+      "Type": "AWS::StepFunctions::StateMachine",
+      "Properties": {
+        "StateMachineName": "Miracle77OfficialUpdate",
+        "StateMachineType": "STANDARD",
+        "RoleArn": {
+          "Ref": "ExecutionRoleArn"
+        },
+        "Definition": {
+          "Comment": "Serialized update, verification, warnings and recovery. No user location or account data.",
+          "StartAt": "AcquireLock",
+          "TimeoutSeconds": 1500,
+          "States": {
+            "AcquireLock": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": {
+                  "Fn::GetAtt": [
+                    "AuditFunction",
+                    "Arn"
+                  ]
+                },
+                "Payload": {
+                  "operation": "acquire",
+                  "owner.$": "$$.Execution.Id"
+                }
+              },
+              "ResultPath": "$.audit",
+              "Next": "ChooseMode",
+              "Catch": [
+                {
+                  "ErrorEquals": [
+                    "UpdateBusy"
+                  ],
+                  "Next": "AlreadyRunning",
+                  "ResultPath": "$.audit"
+                },
+                {
+                  "ErrorEquals": [
+                    "States.ALL"
+                  ],
+                  "Next": "LockFailed",
+                  "ResultPath": "$.audit"
+                }
+              ]
+            },
+            "AlreadyRunning": {
+              "Type": "Succeed"
+            },
+            "LockFailed": {
+              "Type": "Fail",
+              "Error": "UnableToAcquireUpdateLock"
+            },
+            "UpdateOfficialSources": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": {
+                  "Ref": "MonthlyFunctionArn"
+                },
+                "Payload": {}
+              },
+              "ResultSelector": {
+                "report.$": "$.Payload"
+              },
+              "ResultPath": "$.update",
+              "TimeoutSeconds": 960,
+              "Retry": [
+                {
+                  "ErrorEquals": [
+                    "Lambda.ServiceException",
+                    "Lambda.AWSLambdaException",
+                    "Lambda.SdkClientException",
+                    "Lambda.TooManyRequestsException"
+                  ],
+                  "IntervalSeconds": 5,
+                  "MaxAttempts": 2,
+                  "BackoffRate": 2
+                }
+              ],
+              "Next": "CheckUpdateResult",
+              "Catch": [
+                {
+                  "ErrorEquals": [
+                    "States.ALL"
+                  ],
+                  "ResultPath": "$.failure",
+                  "Next": "FinishFailed"
+                }
+              ]
+            },
+            "CheckUpdateResult": {
+              "Type": "Choice",
+              "Choices": [
+                {
+                  "Variable": "$.update.report.result",
+                  "StringEquals": "published",
+                  "Next": "VerifyPublication"
+                },
+                {
+                  "Variable": "$.update.report.result",
+                  "StringEquals": "unchanged",
+                  "Next": "VerifyPublication"
+                }
+              ],
+              "Default": "FinishFailed"
+            },
+            "VerifyPublication": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": {
+                  "Fn::GetAtt": [
+                    "AuditFunction",
+                    "Arn"
+                  ]
+                },
+                "Payload": {
+                  "operation": "verify",
+                  "owner.$": "$$.Execution.Id"
+                }
+              },
+              "ResultPath": "$.audit",
+              "Next": "CheckSourceWarnings",
+              "Catch": [
+                {
+                  "ErrorEquals": [
+                    "States.ALL"
+                  ],
+                  "ResultPath": "$.failure",
+                  "Next": "FinishFailed"
+                }
+              ]
+            },
+            "CheckSourceWarnings": {
+              "Type": "Choice",
+              "Choices": [
+                {
+                  "Variable": "$.update.report.source_errors",
+                  "NumericGreaterThan": 0,
+                  "Next": "FinishWarning"
+                }
+              ],
+              "Default": "FinishSucceeded"
+            },
+            "FinishWarning": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": {
+                  "Fn::GetAtt": [
+                    "AuditFunction",
+                    "Arn"
+                  ]
+                },
+                "Payload": {
+                  "operation": "finish",
+                  "owner.$": "$$.Execution.Id",
+                  "result": "succeeded",
+                  "source_warnings": true
+                }
+              },
+              "ResultPath": "$.audit",
+              "Next": "NotifyWarning"
+            },
+            "NotifyWarning": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::sns:publish",
+              "Parameters": {
+                "TopicArn": {
+                  "Ref": "AlertTopicArn"
+                },
+                "Subject": "Miracle77 official source warning",
+                "Message": "Data publication validated, but some official sources were unavailable. Previous source records were retained. Review the source-status page."
+              },
+              "Next": "Done"
+            },
+            "FinishSucceeded": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": {
+                  "Fn::GetAtt": [
+                    "AuditFunction",
+                    "Arn"
+                  ]
+                },
+                "Payload": {
+                  "operation": "finish",
+                  "owner.$": "$$.Execution.Id",
+                  "result": "succeeded"
+                }
+              },
+              "ResultPath": "$.audit",
+              "Next": "Done"
+            },
+            "FinishFailed": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": {
+                  "Fn::GetAtt": [
+                    "AuditFunction",
+                    "Arn"
+                  ]
+                },
+                "Payload": {
+                  "operation": "finish",
+                  "owner.$": "$$.Execution.Id",
+                  "result": "failed"
+                }
+              },
+              "ResultPath": "$.audit",
+              "Next": "NotifyFailure"
+            },
+            "NotifyFailure": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::sns:publish",
+              "Parameters": {
+                "TopicArn": {
+                  "Ref": "AlertTopicArn"
+                },
+                "Subject": "Miracle77 update pipeline failed",
+                "Message": "The update workflow failed. Review Step Functions execution and official source status. Existing source records are retained when validation rejects new data."
+              },
+              "Next": "Failed"
+            },
+            "Failed": {
+              "Type": "Fail",
+              "Error": "OfficialUpdateFailed"
+            },
+            "Done": {
+              "Type": "Succeed"
+            },
+            "ChooseMode": {
+              "Type": "Choice",
+              "Choices": [
+                {
+                  "Variable": "$.verification_only",
+                  "BooleanEquals": true,
+                  "Next": "VerifyOnly"
+                }
+              ],
+              "Default": "UpdateOfficialSources"
+            },
+            "VerifyOnly": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": {
+                  "Fn::GetAtt": [
+                    "AuditFunction",
+                    "Arn"
+                  ]
+                },
+                "Payload": {
+                  "operation": "verify",
+                  "owner.$": "$$.Execution.Id"
+                }
+              },
+              "ResultPath": "$.audit",
+              "Next": "FinishVerified",
+              "Catch": [
+                {
+                  "ErrorEquals": [
+                    "States.ALL"
+                  ],
+                  "ResultPath": "$.failure",
+                  "Next": "FinishFailed"
+                }
+              ]
+            },
+            "FinishVerified": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": {
+                  "Fn::GetAtt": [
+                    "AuditFunction",
+                    "Arn"
+                  ]
+                },
+                "Payload": {
+                  "operation": "finish",
+                  "owner.$": "$$.Execution.Id",
+                  "result": "verified"
+                }
+              },
+              "ResultPath": "$.audit",
+              "Next": "Done"
+            }
+          }
+        }
+      }
+    },
+    "QueueWorker": {
+      "Type": "AWS::Serverless::Function",
+      "Properties": {
+        "FunctionName": "Miracle77UpdateDispatcher",
+        "Handler": "final_project.queue_handler",
+        "ReservedConcurrentExecutions": 2,
+        "Environment": {
+          "Variables": {
+            "STATE_MACHINE_ARN": {
+              "Ref": "UpdateWorkflow"
+            }
+          }
+        },
+        "Events": {
+          "Requests": {
+            "Type": "SQS",
+            "Properties": {
+              "Queue": {
+                "Fn::GetAtt": [
+                  "UpdateQueue",
+                  "Arn"
+                ]
+              },
+              "BatchSize": 1,
+              "FunctionResponseTypes": [
+                "ReportBatchItemFailures"
+              ]
+            }
+          }
+        },
+        "Role": {
+          "Ref": "ExecutionRoleArn"
+        }
+      }
+    },
+    "MonthlySchedule": {
+      "Type": "AWS::Events::Rule",
+      "Properties": {
+        "Name": "Miracle77QueuedMonthlyUpdate",
+        "Description": "Monthly official refresh through SQS and Step Functions",
+        "ScheduleExpression": "cron(0 2 1 * ? *)",
+        "State": {
+          "Ref": "ScheduleEnabled"
+        },
+        "Targets": [
+          {
+            "Id": "queue",
+            "Arn": {
+              "Fn::GetAtt": [
+                "UpdateQueue",
+                "Arn"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "ScheduleQueuePolicy": {
+      "Type": "AWS::SQS::QueuePolicy",
+      "Properties": {
+        "Queues": [
+          {
+            "Ref": "UpdateQueue"
+          }
+        ],
+        "PolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Principal": {
+                "Service": "events.amazonaws.com"
+              },
+              "Action": "sqs:SendMessage",
+              "Resource": {
+                "Fn::GetAtt": [
+                  "UpdateQueue",
+                  "Arn"
+                ]
+              },
+              "Condition": {
+                "ArnEquals": {
+                  "aws:SourceArn": {
+                    "Fn::GetAtt": [
+                      "MonthlySchedule",
+                      "Arn"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "DeadLetterAlarm": {
+      "Type": "AWS::CloudWatch::Alarm",
+      "Properties": {
+        "AlarmName": "Miracle77UpdateDeadLetters",
+        "Namespace": "AWS/SQS",
+        "MetricName": "ApproximateNumberOfMessagesVisible",
+        "Dimensions": [
+          {
+            "Name": "QueueName",
+            "Value": {
+              "Fn::GetAtt": [
+                "DeadLetterQueue",
+                "QueueName"
+              ]
+            }
+          }
+        ],
+        "Statistic": "Maximum",
+        "Period": 300,
+        "EvaluationPeriods": 1,
+        "Threshold": 0,
+        "ComparisonOperator": "GreaterThanThreshold",
+        "TreatMissingData": "notBreaching",
+        "AlarmActions": [
+          {
+            "Ref": "AlertTopicArn"
+          }
+        ]
+      }
+    },
+    "ApiFunctionLogs": {
+      "Type": "AWS::Logs::LogGroup",
+      "Properties": {
+        "LogGroupName": {
+          "Fn::Sub": "/aws/lambda/${ApiFunction}"
+        },
+        "RetentionInDays": 7
+      }
+    },
+    "AuditFunctionLogs": {
+      "Type": "AWS::Logs::LogGroup",
+      "Properties": {
+        "LogGroupName": {
+          "Fn::Sub": "/aws/lambda/${AuditFunction}"
+        },
+        "RetentionInDays": 7
+      }
+    },
+    "QueueWorkerLogs": {
+      "Type": "AWS::Logs::LogGroup",
+      "Properties": {
+        "LogGroupName": {
+          "Fn::Sub": "/aws/lambda/${QueueWorker}"
+        },
+        "RetentionInDays": 7
+      }
+    },
+    "ApiServerErrorAlarm": {
+      "Type": "AWS::CloudWatch::Alarm",
+      "Properties": {
+        "AlarmName": "Miracle77FinalApi5xx",
+        "Namespace": "AWS/ApiGateway",
+        "MetricName": "5XXError",
+        "Dimensions": [
+          {
+            "Name": "ApiName",
+            "Value": "Miracle77FinalApi"
+          },
+          {
+            "Name": "Stage",
+            "Value": "v1"
+          }
+        ],
+        "Statistic": "Sum",
+        "Period": 300,
+        "EvaluationPeriods": 1,
+        "Threshold": 3,
+        "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+        "TreatMissingData": "notBreaching",
+        "AlarmActions": [
+          {
+            "Ref": "AlertTopicArn"
+          }
+        ]
+      }
+    },
+    "ApiDashboard": {
+      "Type": "AWS::CloudWatch::Dashboard",
+      "Properties": {
+        "DashboardName": "Miracle77-Final-API",
+        "DashboardBody": "{\"start\": \"-PT3H\", \"widgets\": [{\"type\": \"metric\", \"x\": 0, \"y\": 0, \"width\": 12, \"height\": 6, \"properties\": {\"title\": \"Requests and errors\", \"region\": \"us-east-1\", \"period\": 300, \"stat\": \"Sum\", \"metrics\": [[\"AWS/ApiGateway\", \"Count\", \"ApiName\", \"Miracle77FinalApi\", \"Stage\", \"v1\"], [\"AWS/ApiGateway\", \"4XXError\", \"ApiName\", \"Miracle77FinalApi\", \"Stage\", \"v1\"], [\"AWS/ApiGateway\", \"5XXError\", \"ApiName\", \"Miracle77FinalApi\", \"Stage\", \"v1\"]]}}, {\"type\": \"metric\", \"x\": 12, \"y\": 0, \"width\": 12, \"height\": 6, \"properties\": {\"title\": \"Latency (ms)\", \"region\": \"us-east-1\", \"period\": 300, \"stat\": \"Average\", \"metrics\": [[\"AWS/ApiGateway\", \"Latency\", \"ApiName\", \"Miracle77FinalApi\", \"Stage\", \"v1\"], [\"AWS/ApiGateway\", \"IntegrationLatency\", \"ApiName\", \"Miracle77FinalApi\", \"Stage\", \"v1\"]]}}, {\"type\": \"log\", \"x\": 0, \"y\": 6, \"width\": 24, \"height\": 6, \"properties\": {\"title\": \"Lambda transactions by route and response\", \"region\": \"us-east-1\", \"view\": \"table\", \"query\": \"SOURCE '/aws/lambda/Miracle77FinalApi' | filter event = 'api_request' | stats count(*) as requests, avg(elapsed_ms) as mean_ms, pct(elapsed_ms, 95) as p95_ms by route, code | sort requests desc\"}}]}"
+      }
+    }
+  },
+  "Outputs": {
+    "ApiUrl": {
+      "Value": {
+        "Fn::Sub": "https://${RestApi}.execute-api.${AWS::Region}.amazonaws.com/v1"
+      }
+    },
+    "QueueUrl": {
+      "Value": {
+        "Ref": "UpdateQueue"
+      }
+    },
+    "StateMachineArn": {
+      "Value": {
+        "Ref": "UpdateWorkflow"
+      }
+    },
+    "DeadLetterQueueUrl": {
+      "Value": {
+        "Ref": "DeadLetterQueue"
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>專題工作紀錄 - 奇蹟77</title>
+    <link rel="stylesheet" href="style.css?v=20261220g">
+<link rel="stylesheet" href="insights.css">
+<link rel="stylesheet" href="dark-hud.css?v=20261220m">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h2>奇蹟77</h2>
+            <p>AWS 專題展示</p>
+        </div>
+        <a href="index.html">🏠 專案首頁 (Portal)</a>
+        <a href="map.html">🗺️ 科技執法地圖</a>
+        <a href="analytics.html">📊 罰單熱區分析</a>
+        <a href="architecture.html">⚙️ AWS 架構說明</a>
+        <a href="poc.html">🚀 POC 概念驗證</a>
+        <a href="budget.html">💰 預算經費評估</a>
+        <a href="log.html" class="active">📝 專題工作紀錄</a>
+    </div>
+
+    <div class="main-content">
+<!-- SYNC:banner:START -->
+<aside class="site-sync-note">網站資訊更新：2026-12-20　·　<a href="log.html#week-current">本週工作紀錄</a>　·　<a href="poc.html#current-status">功能狀態與限制</a></aside>
+<!-- SYNC:banner:END --><div style="font-weight:700;color:#5fe5d2;background:#0d1c30;padding:9px 15px;line-height:1.6;margin:0 0 14px;border-left:3px solid #5fe5d2">期末紀錄｜系統驗收與 AI 協作</div>
+<div class="header-top">
+            <h1>📝 歷次專題工作紀錄 (Work Log)</h1>
+        </div>
+
+<section class="card" id="team-notes"><h3>小組討論與 AI 協作紀錄</h3>
+<p id="final-entry">期末整理｜逐頁標示期末改動，修正統計區塊跳轉、登入入口與功能搜尋，說明其他組如何測試 API。首頁新增<a href="index.html#final-progress">期中與期末功能比較</a>，並將系統整合心得收錄於報告第 24 頁。</p><p>王保富、何婕寧、林加堤共同參與專題。以下依開發紀錄整理，日期為工作日。兩張現場會議照片收錄於期末報告。</p><ul><li><strong>11/30｜Lab 暫停時還能查地圖嗎？</strong> 與 Codex 討論後，公開點位改讀 S3 快照，會員權限另行驗證。</li><li><strong>深色介面如何凸顯操作？</strong> Antigravity 協助調整介面並打包 dark-hud.css，Codex 協助發布與檢查。後續依操作回饋簡化按鈕外框，保留原功能。</li><li><strong>12/20｜如何驗證服務可靠？</strong> 與 Codex 核對 API 日誌、測試隔離還原與增量發布。<a href="poc.html#drill">查看結果</a></li></ul></section><div class="card"><h3>2026/12/21｜地圖圖例</h3><p>新增學生密碼重設流程，採身分核對及限時一次性重設碼。地圖左下角新增可收合的圖例，標示科技執法、固定測速、移動式公告、尚未啟用與道路參考。</p></div><div class="card" id="drill-log"><h3>2026/12/20｜後端追蹤與復原演練</h3><p>比對 API Gateway 回應與 CloudWatch 日誌，從私人備份還原公開檔案，並加入依內容判斷是否上傳的部署流程。小組另保存兩張會議照片，收錄於期末報告。</p><a href="poc.html#drill">查看實測結果與驗證方法 →</a></div>
+        <div class="card">
+            <h3>專案進度追蹤 (每週持續更新)</h3>
+            <p style="color: #666; margin-bottom: 20px;">此頁面記錄本專題每週的開發進度、問題排除與會議決議，以標準化格式呈現，方便教授檢閱專題的持續性發展。</p>
+            
+            <div style="margin-top: 20px;">
+                
+<!-- SYNC:week:START -->
+<section id="week-current" class="card site-info-week"><h2>2026-12-20｜路網交叉比對與查詢工具</h2><ul><li><strong>座標核對：</strong>檢查 534 筆待核實公告，54 筆找到同省道、同縣市且里程差不超過 50 公尺的里程牌，24 筆找到 OpenStreetMap 路口或門牌參考。其餘 456 筆保留原公告。這 78 筆參考不計入已驗證設備、沿線或附近提醒。</li><li><strong>地圖工具：</strong>新增狀態篩選、查看黃色參考位置、Google 地圖與 OSM 搜尋、本機收藏、分享篩選條件及重設。</li><li><strong>全站導覽：</strong>按 Ctrl／Cmd＋K 搜尋頁面、功能與目前頁面標題。</li><li><strong>介面改善：</strong>提高首頁卡片文字對比，熱區統計預留表格空間並分列收錄月份與擷取日。地圖問答新增登入入口、等待秒數及逾時提示。</li><li><strong>深色版發布與本機驗證：</strong>S3 深色版 20261220f 已逐檔比對 12 個網站檔案，保留線上資料快照。後續本機修正瀏覽提示遮住問答的問題。390 與 1440 像素寬測試確認統計表載入前後區塊高度不變，登入視窗可開啟，模擬問答等待、逾時與重試通過。</li><li><strong>行動導覽：</strong>本機將手機導覽與搜尋按鈕的點按高度提高到至少 44 像素，補上鍵盤焦點框。九頁以 320、390、768、1024、1440 像素測試，45 種組合均未出現整頁橫向溢出。測試使用本機靜態資源，未連線至後端。</li><li><strong>深色版對比：</strong>地圖會員按鈕原有白字在琥珀色漸層上的最低端點對比僅 2.15 比 1，本機改用深色字並加上焦點框。九頁可判定的實色文字及不透明線性漸層端點檢查通過，未涵蓋半透明疊色。手機與桌機模擬問答重試通過。</li><li><strong>會員視窗鍵盤操作：</strong>本機改用原生對話框，開啟時聚焦帳號欄，關閉時回到原入口。地圖套件載入失敗時仍能打開登入視窗。已在 390 與 1440 像素寬驗證兩個入口、Shift＋Tab、Enter、Esc 及避免搜尋快捷鍵誤開，未連線登入。</li><li><strong>問答錯誤恢復：</strong>本機問答遇到斷線、空白答覆、格式異常或逾時會顯示重試提示。登出時清除提問並結束等待，舊請求不會覆蓋新帳號的查詢。390 與 1440 像素模擬測試通過，未連線至模型服務。</li><li><strong>舉發統計時效：</strong>依月份及單位顯示所選紀錄的公布日期範圍，未涵蓋月底時提示不可視為整月總數。區分資料擷取日與公布日，說明前 50 筆與合計範圍。已本機測試月份、單位切換及載入高度。</li><li><strong>會員地圖查詢備援：</strong>本機模擬固定測速服務中斷，改為清楚標示只顯示免費資料，避免誤讀成測速設備為零。保留原篩選，按查詢可重試。已測試恢復後套用原類型及登出後隱藏會員點位。</li><li><strong>地圖載入效能：</strong>本機測試兩次同時載入只發出一次公開快照請求，免費地圖首次繪製後不再立即重建圖釘。請求失敗後可重試，後續重新整理仍會核對新版，會員資料不共用。</li><li><strong>地圖元件失敗備援：</strong>本機模擬 Leaflet 載入失敗，保留公開快照、點位清單、收藏與篩選。隱藏需地圖才能操作的按鈕，提示重新載入。手機與桌機測試通過，另測試正常繪圖及會員資料斷線備援。</li><li><strong>熱區統計權限：</strong>本機改用與地圖相同的會員查詢介面，訪客只載入公開點位。會員權限變更時清空舊統計並忽略延遲回應。模擬訪客、VIP、降級與延遲回應測試通過，未測試線上帳號。</li><li><strong>舉發統計載入備援：</strong>本機新增 12 秒逾時、統計欄位檢查及單獨重試按鈕。390 和 1440 像素模擬斷線及無效資料後皆可重試恢復，焦點回到月份選單，表格區塊高度保持不變。</li><li><strong>全站搜尋鍵盤操作：</strong>支援上下鍵移動焦點、全半形及台／臺搜尋，並顯示搜尋結果數。中文輸入法組字時按 Enter 不會誤開第一筆。九頁本機測試涵蓋模擬組字、方向鍵、無結果及 Esc 關閉。</li><li><strong>地圖收藏與分享：</strong>本機複製查詢網址只保留公開版本號與篩選條件，排除其他網址參數及本機收藏。收藏時保留鍵盤焦點，移除最後一筆後回到篩選選單。已在手機及桌機尺寸以模擬剪貼簿驗證。</li><li><strong>首頁與地圖橫幅：</strong>保留統計數字、說明及版本文字，取消獨立底色、框線和光暈。手機改用可換行的純文字，已在五種寬度檢查。</li><li><strong>行程導覽：</strong>首頁和地圖頁改用無框文字連結，保留行程規劃、歷史變化和地圖選起終點功能，滑鼠移入顯示底線，鍵盤操作顯示焦點。</li><li><strong>縣市速限統計：</strong>檢索 22 縣市官方來源，新增警政署 2025 年縣市超速統計、桃園 2026 年 1–11 月及高雄 1–10 月第 40 條月報。按地點排行維持獨立來源，不以整市件數回填相機。每月檢查已接入的來源，單一來源失敗保留原紀錄。</li></ul></section>
+<section id="work-2026-12-19" class="card site-info-week"><h2>2026-12-19｜點位問答與官方資料更新</h2><ul><li><strong>地圖問答：</strong>可輸入縣市、行政區或道路及取締類型，依登入權限查詢，列出前八筆並可定位。點位查詢由瀏覽器比對，操作說明由 NVIDIA 回答。</li><li><strong>來源修復：</strong>嘉義縣改用 ECDHE 取得 16 筆測速和 13 筆科技執法。AWS 透過核對的備援檔匯入嘉義與屏東，九份 CSV 零錯誤。依官方來源、設備編號及位置合併 26 筆新舊方向重複紀錄。</li><li><strong>座標核對：</strong>重新查核 546 筆待定位資料，依國土測繪中心門牌及路口補入 12 筆，剩餘 534 筆包含區間、里程與有歧義的地點，仍保留清單。</li></ul></section>
+<section id="work-2026-12-14" class="card site-info-week"><h2>2026-12-14｜期末 API 測試與備援</h2><ul><li><strong>服務驗證：</strong>Lab 停止時兩個查詢端點回傳 500，啟動後皆回傳 200，免費核心共 1,184 筆。</li><li><strong>備援與來源：</strong>PoC 分別測試版本與來源，失敗時改讀 S3 並標明來源。嘉義縣兩份 CSV 連線仍失敗，保留舊資料。</li><li><strong>沿線與帳號：</strong>依最近路段比對已知方向，標示方向不符、方向未確認及偏離超過 25 公尺的候選，無法判定車道。學生用學號當密碼登入時提示更改，未強制更改。</li><li><strong>地圖問答：</strong>加入可收合的 NVIDIA Nemotron 操作助理，登入後可詢問地圖功能，僅傳送輸入問題及操作說明，限制每日用量。</li></ul></section>
+<section id="work-2026-12-07" class="card site-info-week"><h2>2026-12-07｜期末改善：Lab 外會員與 AWS 資料更新流程</h2><ul><li><strong>會員遷移：</strong>Supabase 已匯入 57 筆帳號紀錄（55 個啟用帳號、30 個 VIP、4 位管理員）及 3,522 筆點位，保留原有密碼雜湊與權限。網站設定已改接 Supabase 並上傳正式站；帳號資格沿用，既有登入工作階段需重新登入。</li><li><strong>沿線與附近提醒：</strong>沿線路線向 OSRM 取得，在瀏覽器比對已取得的點位；附近距離及方向篩選在裝置內計算，不送目前定位至會員後端。</li><li><strong>權限驗證：</strong>教師帳號可登入並取得 VIP 點位，後台請求被拒絕；指定管理員可讀取後台。已實測 Supabase 服務與正式網站來源的 CORS。 正式站實測管理員登入、2,338 筆測速紀錄／2,086 個可定位點位、亞洲大學至附屬醫院沿線查詢、本機附近預覽與後台瀏覽紀錄成功。18 個上傳檔案 SHA-256 與本機一致。</li><li><strong>保留功能與限制：</strong>AWS 歷史查詢、更新排程、備份與帳務仍依賴 AWS。Supabase 已加入存取時同步；Photon 店家搜尋可能逾時，可改地址或地圖選點。官方來源下載狀態與人工待核對資料另外標示。</li><li><strong>課堂服務整合：</strong>新增 API Gateway REST API、SQS 與死信佇列、Step Functions，透過 SAM／CloudFormation 建立 20 個展開後的資源。網站公開 API 規格，僅提供版本與來源中繼資訊，寫入需要 IAM 簽章。</li><li><strong>更新流程與失敗處理：</strong>每月更新改由 EventBridge 送入 SQS，派工啟動工作流程；訊息 ID 避免重複啟動，DynamoDB 更新鎖避免並行。完成後核對 S3 校驗碼、筆數及免費快照版本；來源異常或失敗通知 SNS，派工失敗重試後進入死信佇列。</li><li><strong>雲端驗收與排程切換：</strong>CloudFormation 堆疊建立成功；實測 GET /status、GET /sources、匿名 POST /updates 被拒絕，以及 SQS → Step Functions → 發布資料驗證成功。新排程啟用後停用原本直呼 Lambda 的排程；驗收未重新下載全部官方來源，既有來源連線問題仍需後續修復。</li><li><strong>API 展示與自動部署狀態：</strong>PoC 頁新增 REST API 測試與 OpenAPI 規格。GitHub Actions 的測試與手動部署工作流程已設定，但尚未在 GitHub 推送及執行驗證，仍列為待驗收。</li><li><strong>測試與修正依據：</strong>11 項期末流程測試及既有本機沿線、附近與 Lab 斷線地圖測試通過。修正 SAM 範本中的不支援共用角色設定與 CloudFormation 空值序列化，保留測試避免復發。</li><li><strong>資料正確性與同步修復：</strong>Supabase 已部署每小時最多一次的存取時版本同步，檢查重複 ID、筆數異常、臺灣座標範圍及免費／完整快照的一致性；資料庫比較版本與發布日期後更新，下載或驗證失敗保留舊版。7 項同步檢查及 14 項座標比對測試通過。</li><li><strong>官方來源修復與實際結果：</strong>補入更新的可信 CA 根後，AWS 已成功驗證新北三份及花蓮一份 PDF，內容均與已核對版相同。正式更新成功取得 7 份 CSV，屏東備援下載與 SHA-256 驗證通過。嘉義縣兩份仍連線失敗保留舊資料；已依政府平台更新其下載網址，未宣稱所有來源已修好。</li><li><strong>來源新鮮度與方向資料：</strong>最新正式來源檢查為 2026/12/07，資料內容版本仍為 2026/10/27。免費快照補回 237 筆既有方向資訊；無方向者仍視為未知，不推測方向或任意發聲。地圖改分別顯示資料發布日與快照建立日。</li><li><strong>全量一致性稽核與待辦：</strong>全量 3,522 筆 ID 無重複，免費核心 1,184 筆與完整資料一致，2,976 筆已驗證點位均在臺灣經緯度範圍內。546 筆座標未驗證仍不作已驗證圖釘。此為程式與來源一致性檢查，仍需逐點官方資料／道路核對，不等於百分之百現場正確。</li><li><strong>跨環境連線測試：</strong>另以 Supabase 及 GitHub Actions 嘗試固定官方網址備援；屏東成功，嘉義兩份在多環境仍失敗。GitHub 來源檢查分支保留失敗紀錄，失敗不替換舊來源；此備援測試不宣稱已完成整站 GitHub CI/CD。</li></ul></section>
+<section id="work-2026-11-30" class="card site-info-week"><h2>2026-11-30｜期末改善：Lab 關閉仍可查詢科技執法地圖</h2><ul><li><strong>問題與原因：</strong>原本地圖需呼叫會員 Lambda API 才能取得點位，Lab 後端無法連線時會顯示載入失敗。本次將免費核心資料改為瀏覽器直接讀取公開 JSON 快照。</li><li><strong>資料快照與版本：</strong>新增 assets/traffic-core.json，由已驗證資料版本產生，保留來源、定位與啟用狀態。正式站匯出 1,184 筆免費核心紀錄，其中群組列不計入實體點位；地圖查詢清單為 1,179 筆，可顯示 890 個驗證座標點位。版本 11ae5d2590，原資料發布日期為 2026/10/27；2026/11/30 為功能部署日期。</li><li><strong>地圖與基本統計：</strong>免費核心點位、22 縣市篩選、關鍵字搜尋、分頁清單及收錄／定位統計直接使用同一份快照，讀取時顯示資料版本與發布日期。會員服務等待連線不再阻擋免費地圖顯示。</li><li><strong>熱區分析備援：</strong>分析頁先顯示免費核心快照統計；完整雲端統計可連線時，再提供完整類型選項。雲端 API 無法連線時保留免費核心統計並標示資料範圍。</li><li><strong>更新與部署整合：</strong>人工資料發布及每月更新程式加入免費核心快照產生、版本檢查及上傳讀回驗證。來源失敗或資料需審核時沿用上一版快照。本次已更新 Miracle77MonthlyUpdate 程式；未以本次部署冒充重新完成官方來源查核。</li><li><strong>測試與正式站核對：</strong>17 項 Python 測試、既有地圖回歸測試及新增 Lab API 斷線測試通過。斷線測試驗證點位、縣市篩選、統計與 VIP 服務失敗時的核心資料保留。瀏覽器實測台東 27 筆／27 個圖釘，正式站花蓮 12 筆／8 個圖釘。6 個上傳檔案與本機內容逐一核對一致。</li><li><strong>本次範圍與後續限制：</strong>公開網站及快照沿用現有 S3 網址，基本地圖讀取已脫離 Lambda 與 DynamoDB，即使 Lab 後端無法使用仍可讀取公開快照。此安排仍依賴 S3 物件持續保留；登入、VIP 固定測速與沿線查詢仍依賴雲端後端。資料完整性與待補座標尚需後續核對。</li><li><strong>工作紀錄同步：</strong>本次功能、驗證依據與限制統一記錄於專題工作紀錄；同步更新網站資訊日期、架構服務說明與 PoC 限制。保留第六週及更早紀錄。</li></ul></section>
+<section id="week-20261026" class="card site-info-week"><h2>第六週：2026/10/26–10/30｜功能擴充與資訊同步</h2><ul><li><strong>資料整併與定位：</strong>本週已發布資料涵蓋 22 縣市及國道路段；截至本版共有 3,522 筆紀錄、2,976 個可顯示座標。群組列與宣導公告不冒充實體圖釘；收錄範圍不等於全台設備完整普查。</li><li><strong>地圖篩選與沿線高亮：</strong>保留科技執法免費核心；全部展示與固定式測速照相為 VIP 帳號選項。沿線候選以金色編號置於路線上層，移動式公告用紫色；保留實際座標。VIP 改由登入帳號資格判定；付款暫緩。</li><li><strong>店名、地標與地址搜尋：</strong>起終點整合 Photon／OpenStreetMap 店家地標及國土測繪中心地址搜尋。顯示來源與可取得的分店地址，篩除不相干候選，支援快取與全站請求間隔。</li><li><strong>行程與附近提醒：</strong>Lambda 整合 OSRM 示範行車路線及沿線 100／300／500 公尺查詢。網頁附近提醒加入方向、速度、精度及側向偏移條件；仍屬前景功能，相近平行道路可能誤判。</li><li><strong>官方舉發與歷史分析：</strong>舉發統計改採警政署實際公布件數，收錄最近兩個年度檔，本版整理出 2025 年 1 月至 2026 年 4 月共 1,680 筆月份／單位／地點紀錄，並標示各月未公布的縣市；不重複加總每日累計。點位密度另列，Glue／Athena 查詢實際版本快照。</li><li><strong>每月更新與來源監控：</strong>EventBridge 每月 1 日臺灣時間 10:00 觸發 Lambda，檢查九份已登錄 CSV；另監控新北三份與花蓮一份 PDF。來源失敗保留舊資料，文字 PDF 變更時擷取全文，未核對內容不直接發布圖釘。</li><li><strong>原生手機測試：</strong>Android 背景提醒測試 APK 已編譯、簽章及發布；iPhone 已準備 SwiftUI／CoreLocation 程式。兩者尚未完成實機驗證，iPhone 仍需 Mac 編譯與簽署；目前不是完整網站功能的 App。</li><li><strong>AWS 部署與限制：</strong>網站、點位 API、行程 API、每月更新與歷史查詢已部署。CloudFront 與 Amazon Location 建立權限遭 Lab 拒絕；第二區域來源連線測試未改善後，已移除測試函式。</li><li><strong>帳務明細同步：</strong>已讀取本 Lab 帳戶的 AWS Cost Explorer 服務費用與抵扣；當期仍為估算，不等於網站專屬費用或 Lab 額度餘額。每日臺灣時間 10:15 更新；Lab 錯過排程時，10:30 後由健康檢查補跑當日更新，頁面讀取 S3 摘要。</li><li><strong>健康檢查、通知與每日備份：</strong>每 15 分鐘檢查網站、點位 API 版本及校驗碼、行程 API 連線、備份與更新紀錄新鮮度；CloudWatch 連續兩期異常或缺少回報時透過 SNS 通知，郵件須先確認訂閱。每天臺灣時間 10:30 私人 S3 備份，保留 30 天；Lab 錯過上午排程時，啟動後由健康檢查補跑當日帳單與備份；已完成隔離還原讀回測試。</li><li><strong>班級會員登入與 VIP 資格：</strong>依第二版名單建立 54 位同學及教師展示帳號；四位組員固定 VIP，其餘 50 位隨機抽 25 位，含教師共 30 位 VIP、25 位一般會員。學生初始帳密同學號；教師公開展示帳密為 jdwang，不具管理權限。密碼加鹽雜湊、工作階段 8 小時，可登出或修改自己的密碼。 已逐組核對 13 組皆至少一位 VIP；未列入新版名單的舊帳號已停用。</li><li><strong>管理後台與滿意度回饋：</strong>四位專題組員使用自己的帳號登入後，可查看站內瀏覽紀錄與滿意度回覆；教師展示帳號沒有後台權限。瀏覽紀錄須訪客同意才記錄頁面、時間及登入帳號，不記錄站外瀏覽、搜尋或定位。滿意度 1–5 分，可選擇不顯示帳號；紀錄保留 30 天。</li><li><strong>交件前來源與排程修正：</strong>重新取得嘉義縣、屏東、南投共四個官方 CSV，內容核對無變更；更新屏東下載網址。AWS 連線受限來源可使用 72 小時內經校驗的主機重新查核副本，逾期仍須直接連線成功或保留原資料並標記失敗；不代表永久排除來源連線限制。</li><li><strong>10/30 實作困難紀錄與期末改善：</strong>新北三份 PDF 公告在 AWS Lambda 因 HTTPS 憑證鏈驗證失敗，暫時無法自動檢查新版；目前保留既有資料，地圖與一般查詢仍可使用。期末將完成憑證鏈及下載流程修復，驗證三份公告可定期檢查與更新，並保留 HTTPS 安全驗證。</li></ul></section>
+<!-- SYNC:week:END -->
+<p>下方為當週歷史紀錄，資料筆數及待辦狀態僅代表該週；目前部署結果見上方第六週與 POC 頁。</p>
+                <h4 style="color: #d90429; border-left: 4px solid #ffb703; padding-left: 10px;">第五週：2026/10/19 (全台資料整併、座標修正與地圖優化)</h4>
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #eee;">
+                    <strong>完成事項：</strong>
+                    <ul style="margin-top: 10px; line-height: 1.6; color: #444;">
+                        <li><strong>全台資料整併與清理：</strong>完成 22 縣市科技執法及固定式測速資料盤點，共整理 3,594 筆紀錄，並保留官方來源、設備狀態與座標驗證資訊。</li>
+                        <li><strong>座標比對修正：</strong>修正地圖服務多筆候選結果、行政區及道路分段名稱的比對問題；目前共有 2,826 筆通過座標驗證，可安全顯示於地圖，無法唯一確認的位置保留於查詢清單。</li>
+                        <li><strong>地圖效能與查詢介面優化：</strong>改用 Leaflet Canvas 繪製大量點位，降低固定式測速資料造成的卡頓；新增道路／地點／取締項目搜尋、分頁清單及 22 縣市收錄狀況。</li>
+                        <li><strong>資料分類調整：</strong>將路口多功能與違規停車科技執法併入「科技執法（免費核心）」，篩選選項精簡為科技執法及固定式測速照相。</li>
+                        <li><strong>AWS 架構與發布流程強化：</strong>重製雲端拓樸圖，並完成 DynamoDB 發布標記、S3 版本快照、gzip 回應及網站檔案雜湊驗證流程；最新補點版本待 Learner Lab 啟動後發布。</li>
+                    </ul>
+                </div>
+
+                <!-- =================【已完成紀錄】================= -->
+                <h4 style="color: #d90429; border-left: 4px solid #ffb703; padding-left: 10px;">第四週：2026/10/12 (PoC 概念驗證交付：架構驗證與書面報告)</h4>
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #eee;">
+                    <strong>完成事項：</strong>
+                    <ul style="margin-top: 10px; line-height: 1.6; color: #444;">
+                        <li><strong>端到端 PoC 驗證：</strong>完成 AWS Infrastructure (S3 + Lambda + DynamoDB + Leaflet) 整合測試，驗證可承受連續多點查詢與快速響應。</li>
+                        <li><strong>PoC 書面報告 (PDF) 產出：</strong>整理系統架構、驗證指標、TC-01~05 測試數據與三大困難排除分析，製作符合規範之專案概念驗證報告。</li>
+                        <li><strong>Portal 與成果整合：</strong>於概念驗證頁面 (poc.html) 提供 PDF 線上預覽/列印功能，方便隨時檢閱下載。</li>
+                    </ul>
+                </div>
+
+                <h4 style="color: #d90429; border-left: 4px solid #ffb703; padding-left: 10px;">架構檢核：2026/10/07 (AWS Learner Lab 架構拓樸圖確立)</h4>
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #eee;">
+                    <strong>完成事項：</strong>
+                    <ul style="margin-top: 10px; line-height: 1.6; color: #444;">
+                        <li><strong>AWS Learner Lab 規範調適：</strong>針對學生帳號之 IAM <code>LabRole</code> 權限、暫時性 Session Token 與美東一區 (us-east-1) 進行全面調試。</li>
+                        <li><strong>架構圖視覺化 (Mermaid.js)：</strong>於 <code>architecture.html</code> 導入動態雲端拓樸圖，清楚標示 S3、Lambda、DynamoDB 與 OpenStreetMap 之 6 步資料流。</li>
+                        <li><strong>成本精算策略：</strong>確立以開源圖資取代高計費 Location Service，守住 $50 USD 配額。</li>
+                    </ul>
+                </div>
+
+                <h4 style="color: #d90429; border-left: 4px solid #ffb703; padding-left: 10px;">第三週：2026/10/05 (動機／貢獻／困難點確立、API 串接與地圖實作)</h4>
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #eee;">
+                    <strong>完成事項：</strong>
+                    <ul style="margin-top: 10px; line-height: 1.6; color: #444;">
+                        <li><strong>專案核心指標收斂：</strong>完成專題「動機 (Motivation)」、「預期貢獻 (Contribution)」與「遭遇困難點 (Obstacles)」之論述定稿。</li>
+                        <li><strong>後端 API 建置：</strong>完成 AWS Lambda (Python) 程式碼撰寫，並配置 Function URL 與 CORS 跨域請求設定，成功將 DynamoDB 的資料導出為 JSON API。</li>
+                        <li><strong>前端地圖串接：</strong>導入 Leaflet.js 與 OpenStreetMap 開源圖資，取代高成本的付費地圖服務，符合零成本預算策略。</li>
+                        <li><strong>動態資料綁定：</strong>撰寫 JavaScript (script.js) 透過 fetch() 呼叫 Lambda API，成功將科技執法點位經緯度繪製為地圖上的互動式圖釘。</li>
+                        <li><strong>防呆機制與 Bug 排除：</strong>修復政府開放資料常見的異體字問題 (將「臺」統一轉換為「台」以利搜尋比對)，並統一全站 HTML 側邊欄與修復 Big5 亂碼問題。</li>
+                        <li><strong>一鍵部署優化：</strong>優化 S3 靜態網頁上傳腳本 (一鍵上傳S3.bat)，大幅提升團隊協作與部署效率。</li>
+                    </ul>
+                </div>
+
+                <h4 style="color: #d90429; border-left: 4px solid #ffb703; padding-left: 10px;">第二週：2026/09/28 (資料庫建置)</h4>
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #eee;">
+                    <strong>完成事項：</strong>
+                    <ul style="margin-top: 10px; line-height: 1.6; color: #444;">
+                        <li>蒐集台中市科技執法地點 CSV 開放資料。</li>
+                        <li>於 AWS DynamoDB 建立 TrafficEnforcement 資料表，並將資料匯入雲端。</li>
+                    </ul>
+                </div>
+
+                <h4 style="color: #d90429; border-left: 4px solid #ffb703; padding-left: 10px;">第一週：2026/09/21 (專案發想與架構)</h4>
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #eee;">
+                    <strong>完成事項：</strong>
+                    <ul style="margin-top: 10px; line-height: 1.6; color: #444;">
+                        <li>團隊討論確認專題名稱為「奇蹟77」。</li>
+                        <li>經過多次討論，確立專題主題為「全台科技執法點位與罰單熱區查詢平台」。</li>
+                        <li>完成入口網頁 (Portal) 的 UI/UX 設計與切版架構。</li>
+                        <li>確認符合 50 鎂預算內的「AWS Serverless」架構方案。</li>
+                    </ul>
+                    <figure style="margin: 15px 0 0;">
+                        <p>小組討論紀錄（公開原始碼版省略合照）</p>
+                        <figcaption style="margin-top: 8px; color: #666; font-size: 14px;">團隊討論專題方向與分工</figcaption>
+                    </figure>
+                </div>
+                <!-- =================【已完成紀錄結束】================= -->
+
+            </div>
+        </div>
+    </div>
+<script src="auth.js"></script><script src="insights.js?v=20261220nav"></script>
+</body>
+</html>

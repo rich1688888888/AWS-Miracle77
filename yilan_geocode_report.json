@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "YIL_001",
+    "source_location": "台9線78k中山路五段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.778543",
+    "longitude": "121.75933"
+  },
+  {
+    "id": "YIL_002",
+    "source_location": "台9線79k+550m環市東路與192甲線路口北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.767035",
+    "longitude": "121.770744"
+  },
+  {
+    "id": "YIL_003",
+    "source_location": "台9線80k+700m環市東路黎霧橋南端南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.756819",
+    "longitude": "121.771355"
+  },
+  {
+    "id": "YIL_004",
+    "source_location": "台9線81k+595m環市東路北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.74875",
+    "longitude": "121.77163"
+  },
+  {
+    "id": "YIL_005",
+    "source_location": "宜蘭市191 線與宜14 線路口北 上",
+    "status": "review",
+    "query": "宜蘭縣宜蘭市191線和宜14線交叉路口",
+    "matched_location": "宜蘭縣宜蘭市宜興路二段和宜興路二段４２巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_006",
+    "source_location": "中山路1段560號前北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.738028",
+    "longitude": "121.76105"
+  },
+  {
+    "id": "YIL_007",
+    "source_location": "宜16線5.5K南津路東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.71843",
+    "longitude": "121.76466"
+  },
+  {
+    "id": "YIL_008",
+    "source_location": "台7線123k+900m東港段西向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.749315",
+    "longitude": "121.77766"
+  },
+  {
+    "id": "YIL_009",
+    "source_location": "台7線113k+357ｍ內城段東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.717842",
+    "longitude": "121.700935"
+  },
+  {
+    "id": "YIL_010",
+    "source_location": "台7線115k+865m八甲段西向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.732752",
+    "longitude": "121.71639"
+  },
+  {
+    "id": "YIL_011",
+    "source_location": "宜61線900ｍ深溝段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.720016",
+    "longitude": "121.717964"
+  },
+  {
+    "id": "YIL_012",
+    "source_location": "宜61線1ｋ+200ｍ深溝段北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.71743",
+    "longitude": "121.71865"
+  },
+  {
+    "id": "YIL_013",
+    "source_location": "宜18-2線9ｋ深溝段西向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.707457",
+    "longitude": "121.709625"
+  },
+  {
+    "id": "YIL_014",
+    "source_location": "宜18-2線溪洲路150號西向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.719",
+    "longitude": "121.748116"
+  },
+  {
+    "id": "YIL_015",
+    "source_location": "宜18-2線溪洲路346號東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.714243",
+    "longitude": "121.738594"
+  },
+  {
+    "id": "YIL_016",
+    "source_location": "公正路324號東西雙向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.68059",
+    "longitude": "121.76142"
+  },
+  {
+    "id": "YIL_017",
+    "source_location": "台7丙線28k+98ｍ中山路東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.672573",
+    "longitude": "121.78949"
+  },
+  {
+    "id": "YIL_018",
+    "source_location": "台9線94k+450ｍ冬山段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.645603",
+    "longitude": "121.78557"
+  },
+  {
+    "id": "YIL_019",
+    "source_location": "宜25線1K五結中路三段東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.703253",
+    "longitude": "121.78074"
+  },
+  {
+    "id": "YIL_020",
+    "source_location": "台7丙線29K+743M親河路西向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.673485",
+    "longitude": "121.80519"
+  },
+  {
+    "id": "YIL_021",
+    "source_location": "191線與宜24線路口南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.688986",
+    "longitude": "121.791145"
+  },
+  {
+    "id": "YIL_022",
+    "source_location": "191線與196線路口北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.683813",
+    "longitude": "121.79258"
+  },
+  {
+    "id": "YIL_023",
+    "source_location": "五結鄉191 線與傳藝路口南下",
+    "status": "review",
+    "query": "宜蘭縣五結鄉191線和傳藝路交叉路口",
+    "matched_location": "宜蘭縣五結鄉傳藝路一段２巷和傳藝路一段５６巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_024",
+    "source_location": "台2線157k+200m利澤段北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.664686",
+    "longitude": "121.82835"
+  },
+  {
+    "id": "YIL_025",
+    "source_location": "宜22線1k+500ｍ二結段東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.710798",
+    "longitude": "121.76619"
+  },
+  {
+    "id": "YIL_026",
+    "source_location": "宜22線6ｋ錦草段西向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.709387",
+    "longitude": "121.81058"
+  },
+  {
+    "id": "YIL_027",
+    "source_location": "台2線118k+49m大里段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.970085",
+    "longitude": "121.92609"
+  },
+  {
+    "id": "YIL_028",
+    "source_location": "台9線68.6K北宜路一段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.849024",
+    "longitude": "121.79389"
+  },
+  {
+    "id": "YIL_029",
+    "source_location": "頭城鎮台2 線122k+634m 大溪 段南下",
+    "status": "review",
+    "query": "宜蘭縣頭城鎮台2線122k+634m大溪段南下",
+    "matched_location": "宜蘭縣頭城鎮二城路１６巷和二城路１６巷５５弄交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_030",
+    "source_location": "台2線123ｋ+642ｍ大溪段北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.939224",
+    "longitude": "121.89127"
+  },
+  {
+    "id": "YIL_031",
+    "source_location": "台2線129k+309m梗枋國小南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.900974",
+    "longitude": "121.86346"
+  },
+  {
+    "id": "YIL_032",
+    "source_location": "台2線131k+121m外澳段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.891298",
+    "longitude": "121.85049"
+  },
+  {
+    "id": "YIL_033",
+    "source_location": "台2線133k+769ｍ港口段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.871765",
+    "longitude": "121.83554"
+  },
+  {
+    "id": "YIL_034",
+    "source_location": "台2線139k+738ｍ竹安段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.824112",
+    "longitude": "121.82069"
+  },
+  {
+    "id": "YIL_035",
+    "source_location": "191甲線2ｋ+50ｍ中崙段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.828068",
+    "longitude": "121.80138"
+  },
+  {
+    "id": "YIL_036",
+    "source_location": "台9線69ｋ+20ｍ北宜路一段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.84562",
+    "longitude": "121.79265"
+  },
+  {
+    "id": "YIL_037",
+    "source_location": "宜3線3k+850m宜三路南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.84921",
+    "longitude": "121.79603"
+  },
+  {
+    "id": "YIL_038",
+    "source_location": "191線4K瑪僯段北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.79072",
+    "longitude": "121.78079"
+  },
+  {
+    "id": "YIL_039",
+    "source_location": "191甲線6ｋ+600ｍ玉田段北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.789581",
+    "longitude": "121.784225"
+  },
+  {
+    "id": "YIL_040",
+    "source_location": "宜4線4k+280m大塭段東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.818115",
+    "longitude": "121.810684"
+  },
+  {
+    "id": "YIL_041",
+    "source_location": "份尾三路北上(份尾橋南側100公尺處)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.8297",
+    "longitude": "121.78401"
+  },
+  {
+    "id": "YIL_042",
+    "source_location": "台2線142k+480ｍ大福段北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.79972",
+    "longitude": "121.81658"
+  },
+  {
+    "id": "YIL_043",
+    "source_location": "台2線150ｋ+199m公館段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.73036",
+    "longitude": "121.81915"
+  },
+  {
+    "id": "YIL_044",
+    "source_location": "壯圍鄉191 線與雪隧路口南下",
+    "status": "review",
+    "query": "宜蘭縣壯圍鄉191線和雪隧路交叉路口",
+    "matched_location": "宜蘭縣壯圍鄉大福路二段１５０巷和踏踏一路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_045",
+    "source_location": "台2線147ｋ+40ｍ過嶺國小南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.758747",
+    "longitude": "121.81548"
+  },
+  {
+    "id": "YIL_046",
+    "source_location": "台2線148k+400m後埤段北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.746742",
+    "longitude": "121.816315"
+  },
+  {
+    "id": "YIL_047",
+    "source_location": "宜20線1ｋ+150m新南段西向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.727465",
+    "longitude": "121.808556"
+  },
+  {
+    "id": "YIL_048",
+    "source_location": "宜9線3k+100m中央路三段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.761602",
+    "longitude": "121.79351"
+  },
+  {
+    "id": "YIL_049",
+    "source_location": "宜16線7k+500ｍ新南段西向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.720304",
+    "longitude": "121.783035"
+  },
+  {
+    "id": "YIL_050",
+    "source_location": "宜16線9ｋ+500ｍ美福段東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.719269",
+    "longitude": "121.80265"
+  },
+  {
+    "id": "YIL_051",
+    "source_location": "台2線128k+65m梗枋地磅站北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.906073",
+    "longitude": "121.87091"
+  },
+  {
+    "id": "YIL_052",
+    "source_location": "頭城鎮台9 線68k+600m 至 56k+600m 南往北,速限40 公里",
+    "status": "pending",
+    "query": "宜蘭縣頭城鎮台9線68k+600m至56k+600m南往北,速限40公里",
+    "matched_location": "宜蘭縣宜蘭市七張免費共乘停車場(橋下)，宜蘭七張免費共乘停車場(橋下)",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_053",
+    "source_location": "頭城鎮台9 線56k+600m 至 68k+600m 北往南,速限40 公里",
+    "status": "pending",
+    "query": "宜蘭縣頭城鎮台9線56k+600m至68k+600m北往南,速限40公里",
+    "matched_location": "宜蘭縣宜蘭市七張免費共乘停車場(橋下)，宜蘭七張免費共乘停車場(橋下)",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_054",
+    "source_location": "台2線164k+390m港邊段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.611954",
+    "longitude": "121.85278"
+  },
+  {
+    "id": "YIL_055",
+    "source_location": "台2戊線12k+215m移山路北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.590792",
+    "longitude": "121.8595"
+  },
+  {
+    "id": "YIL_056",
+    "source_location": "台2線166k+259m蘇澳港段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.598513",
+    "longitude": "121.856255"
+  },
+  {
+    "id": "YIL_057",
+    "source_location": "台9線100k+224m新城段北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.615463",
+    "longitude": "121.821266"
+  },
+  {
+    "id": "YIL_058",
+    "source_location": "台9線102k+200m聖湖段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.60313",
+    "longitude": "121.83417"
+  },
+  {
+    "id": "YIL_059",
+    "source_location": "台9線117k+772m新澳隧道北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.490236",
+    "longitude": "121.83023"
+  },
+  {
+    "id": "YIL_060",
+    "source_location": "台9線103k+562m南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.59536",
+    "longitude": "121.84053"
+  },
+  {
+    "id": "YIL_061",
+    "source_location": "台9線123ｋ+570ｍ南澳段北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.46758",
+    "longitude": "121.80645"
+  },
+  {
+    "id": "YIL_062",
+    "source_location": "台9線109k+240m東澳隧道南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.551931",
+    "longitude": "121.84039"
+  },
+  {
+    "id": "YIL_063",
+    "source_location": "台9線110k+300m東澳隧道北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.547905",
+    "longitude": "121.83988"
+  },
+  {
+    "id": "YIL_064",
+    "source_location": "台9線130k+492m觀音隧道南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.42525",
+    "longitude": "121.78068"
+  },
+  {
+    "id": "YIL_065",
+    "source_location": "台9線133k+289m觀音隧道南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.401218",
+    "longitude": "121.78592"
+  },
+  {
+    "id": "YIL_066",
+    "source_location": "台9線135K+910m觀音隧道南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.377888",
+    "longitude": "121.78324"
+  },
+  {
+    "id": "YIL_067",
+    "source_location": "台9線130k+347m觀音隧道北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.426088",
+    "longitude": "121.780174"
+  },
+  {
+    "id": "YIL_068",
+    "source_location": "台9線133k+174m觀音隧道北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.401888",
+    "longitude": "121.78618"
+  },
+  {
+    "id": "YIL_069",
+    "source_location": "台9線135K+841m觀音隧道北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.378277",
+    "longitude": "121.7837"
+  },
+  {
+    "id": "YIL_070",
+    "source_location": "台9線138k+677m谷風隧道南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.355694",
+    "longitude": "121.771545"
+  },
+  {
+    "id": "YIL_071",
+    "source_location": "台9線139k+667m谷風隧道北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.347893",
+    "longitude": "121.7668"
+  },
+  {
+    "id": "YIL_072",
+    "source_location": "蘇澳鎮台9 線108k+269m 至南 澳鄉台9 線110k+995m(東澳隧 道南下),速限70 公里，最低速 限50 公里",
+    "status": "pending",
+    "query": "宜蘭縣蘇澳鎮台9線108k+269m至南澳鄉台9線110k+995m,速限70公里,最低速限50公里",
+    "matched_location": "宜蘭縣南澳鄉蘇花路三段１６９巷和蘇花路三段１３９巷８弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_073",
+    "source_location": "南澳鎮台9 線110k+960m 至蘇 澳鎮台9 線108k+224m(東澳隧 道北上),速限70 公里，最低速 限50 公里",
+    "status": "pending",
+    "query": "宜蘭縣南澳鎮台9線110k+960m至蘇澳鎮台9線108k+224m,速限70公里,最低速限50公里",
+    "matched_location": "宜蘭縣南澳鄉蘇花路三段１９３巷和蘇花路三段１３９巷８弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_074",
+    "source_location": "南澳鄉台9 線129k+404m 至 131k+860m(觀音隧道南下),速 限70 公里，最低速限50 公里",
+    "status": "pending",
+    "query": "宜蘭縣南澳鄉台9線129k+404m至131k+860m,速限70公里,最低速限50公里",
+    "matched_location": "宜蘭縣壯圍鄉中央路一段２６３巷和中央路一段２６３巷５０弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_075",
+    "source_location": "南澳鄉台9 線131k+860m 至 134k+538m(觀音隧道南下),速 限70 公里，最低速限50 公里",
+    "status": "pending",
+    "query": "宜蘭縣南澳鄉台9線131k+860m至134k+538m,速限70公里,最低速限50公里",
+    "matched_location": "宜蘭縣員山鄉員山路一段１００巷和員山路一段１００巷９弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_076",
+    "source_location": "南澳鄉台9 線134k+538m 至 136k+883m(觀音隧道南下),速 限70 公里，最低速限50 公里",
+    "status": "pending",
+    "query": "宜蘭縣南澳鄉台9線134k+538m至136k+883m,速限70公里,最低速限50公里",
+    "matched_location": "宜蘭縣羅東鎮中山路四段４５０巷和中山路四段４５０巷５０弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_077",
+    "source_location": "南澳鄉台9 線136k+912m 至 134k+405m(觀音隧道北上),速 限70 公里，最低速限50 公里",
+    "status": "pending",
+    "query": "宜蘭縣南澳鄉台9線136k+912m至134k+405m,速限70公里,最低速限50公里",
+    "matched_location": "彰化縣芬園鄉大彰路三段４６４巷和大彰路三段４６４巷５０弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_078",
+    "source_location": "南澳鄉台9 線134k+405m 至 131k+849m(觀音隧道北上),速 限70 公里，最低速限50 公里",
+    "status": "pending",
+    "query": "宜蘭縣南澳鄉台9線134k+405m至131k+849m,速限70公里,最低速限50公里",
+    "matched_location": "彰化縣彰化市彰南路三段４５０巷和彰南路三段４５０巷７０弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_079",
+    "source_location": "南澳鄉台9 線131k+849m 至 129k+360m(觀音隧道北上),速 限70 公里，最低速限50 公里",
+    "status": "pending",
+    "query": "宜蘭縣南澳鄉台9線131k+849m至129k+360m,速限70公里,最低速限50公里",
+    "matched_location": "彰化縣田尾鄉中正路三段５０巷和中正路三段５０巷(海豐崙五號橋)交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_080",
+    "source_location": "南澳鄉台9 線137k+295m 至 141k+458m(谷風隧道南下),速 限70 公里，最低速限50 公里",
+    "status": "pending",
+    "query": "宜蘭縣南澳鄉台9線137k+295m至141k+458m,速限70公里,最低速限50公里",
+    "matched_location": "新竹縣新埔鎮關埔路內立段３８０巷和關埔路內立段３８０巷７０弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_081",
+    "source_location": "南澳鄉台9 線141k+420m 至 137k+205m(谷風隧道北上),速 限70 公里，最低速限50 公里",
+    "status": "pending",
+    "query": "宜蘭縣南澳鄉台9線141k+420m至137k+205m,速限70公里,最低速限50公里",
+    "matched_location": "宜蘭縣宜蘭市中山路五段１５１巷和中山路五段１５１巷５０弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_082",
+    "source_location": "台7丙線18ｋ+342ｍ大隱段東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.667261",
+    "longitude": "121.697624"
+  },
+  {
+    "id": "YIL_083",
+    "source_location": "台7丙線19ｋ+865m大隱段西向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.670204",
+    "longitude": "121.71217"
+  },
+  {
+    "id": "YIL_084",
+    "source_location": "宜61線3ｋ+800ｍ大洲段北上",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.696066",
+    "longitude": "121.72893"
+  },
+  {
+    "id": "YIL_085",
+    "source_location": "宜61線3ｋ+600ｍ大洲段南下",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.69807",
+    "longitude": "121.72788"
+  },
+  {
+    "id": "YIL_086",
+    "source_location": "196線3ｋ+800ｍ萬富段東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.677273",
+    "longitude": "121.67725"
+  },
+  {
+    "id": "YIL_087",
+    "source_location": "196線7ｋ+900ｍ大埔段西向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.687069",
+    "longitude": "121.71839"
+  },
+  {
+    "id": "YIL_088",
+    "source_location": "196線11ｋ大洲段東向",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.700827",
+    "longitude": "121.74223"
+  },
+  {
+    "id": "YIL_089",
+    "source_location": "東澳隧道北上及南下路段",
+    "status": "review",
+    "query": "宜蘭縣東澳隧道北上及南下路段",
+    "matched_location": "宜蘭縣南澳鄉東澳國民小學附設幼兒園，東澳國小附幼",
+    "note": "Road segment requires verified endpoints, not a single search result",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_090",
+    "source_location": "觀音隧道北上及南下路段",
+    "status": "review",
+    "query": "宜蘭縣觀音隧道北上及南下路段",
+    "matched_location": "宜蘭縣宜蘭市凱旋路和縣政南路交叉路口",
+    "note": "Road segment requires verified endpoints, not a single search result",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_091",
+    "source_location": "谷風隧道北上及南下路段",
+    "status": "review",
+    "query": "宜蘭縣谷風隧道北上及南下路段",
+    "matched_location": "宜蘭縣宜蘭市南津路和環市南路交叉路口",
+    "note": "Road segment requires verified endpoints, not a single search result",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_092",
+    "source_location": "宜蘭市舊城南路、神農 路、中山路口",
+    "status": "verified",
+    "query": "宜蘭縣宜蘭市舊城南路和神農路交叉路口",
+    "matched_location": "宜蘭縣宜蘭市神農路二段和舊城南路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.754536",
+    "longitude": "121.751966"
+  },
+  {
+    "id": "YIL_093",
+    "source_location": "宜蘭市泰山路、女中路、 嵐峰路口",
+    "status": "verified",
+    "query": "宜蘭縣宜蘭市泰山路和女中路交叉路口",
+    "matched_location": "宜蘭縣宜蘭市女中路三段和泰山路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.748395",
+    "longitude": "121.732325"
+  },
+  {
+    "id": "YIL_094",
+    "source_location": "宜蘭市林森路、校舍路口",
+    "status": "verified",
+    "query": "宜蘭縣宜蘭市林森路和校舍路交叉路口",
+    "matched_location": "宜蘭縣宜蘭市林森路和校舍路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.750254",
+    "longitude": "121.757951"
+  },
+  {
+    "id": "YIL_095",
+    "source_location": "宜蘭市中山路五段、環市 東路三段路口",
+    "status": "verified",
+    "query": "宜蘭縣宜蘭市中山路五段、環市東路三段路口",
+    "matched_location": "宜蘭縣宜蘭市中山路五段和環市東路三段(辛仔罕橋)交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.778929",
+    "longitude": "121.759490"
+  },
+  {
+    "id": "YIL_096",
+    "source_location": "宜蘭市中山路一段370 號 前",
+    "status": "verified",
+    "query": "宜蘭縣宜蘭市中山路一段370號",
+    "matched_location": "宜蘭縣宜蘭市凱旋里１０鄰中山路一段３７０號",
+    "note": "NLSC matched the source house number and road",
+    "latitude": "24.731157",
+    "longitude": "121.764983"
+  },
+  {
+    "id": "YIL_097",
+    "source_location": "宜蘭市中山路一段、環市 東路、環市南路口",
+    "status": "verified",
+    "query": "宜蘭縣宜蘭市中山路一段和環市東路交叉路口",
+    "matched_location": "宜蘭縣宜蘭市中山路一段和環市東路一段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.723085",
+    "longitude": "121.769183"
+  },
+  {
+    "id": "YIL_098",
+    "source_location": "五結鄉中正路二段、中正 東路、中正西路口",
+    "status": "verified",
+    "query": "宜蘭縣五結鄉中正路二段和中正東路交叉路口",
+    "matched_location": "宜蘭縣五結鄉中正東路和中正路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.698728",
+    "longitude": "121.768925"
+  },
+  {
+    "id": "YIL_099",
+    "source_location": "羅東鎮中山路、純精路口",
+    "status": "verified",
+    "query": "宜蘭縣羅東鎮中山路和純精路交叉路口",
+    "matched_location": "宜蘭縣羅東鎮中山路三段和純精路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.674271",
+    "longitude": "121.763637"
+  },
+  {
+    "id": "YIL_100",
+    "source_location": "羅東鎮公正路、大同路、 中正路、中正北路口",
+    "status": "verified",
+    "query": "宜蘭縣羅東鎮公正路和大同路交叉路口",
+    "matched_location": "宜蘭縣羅東鎮大同路和公正路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.678019",
+    "longitude": "121.772217"
+  },
+  {
+    "id": "YIL_101",
+    "source_location": "羅東鎮南昌街聖母醫院前",
+    "status": "pending",
+    "query": "宜蘭縣羅東鎮南昌街聖母醫院前",
+    "matched_location": "宜蘭縣羅東鎮站東路１７０巷和南昌東街(地下道)交叉路口",
+    "note": "No auditable exact NLSC match",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_102",
+    "source_location": "羅東鎮河濱路、仁愛路三 段、復興路三段",
+    "status": "verified",
+    "query": "宜蘭縣羅東鎮河濱路和仁愛路三段交叉路口",
+    "matched_location": "宜蘭縣羅東鎮仁愛路三段和河濱路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.703176",
+    "longitude": "121.755393"
+  },
+  {
+    "id": "YIL_103",
+    "source_location": "礁溪鄉礁溪路五段90 巷 口",
+    "status": "review",
+    "query": "宜蘭縣礁溪鄉礁溪路五段90巷口",
+    "matched_location": "宜蘭縣礁溪鄉湯圍街和礁溪路五段９０巷交叉路口",
+    "note": "NLSC matched a road but not an exact house number or intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_104",
+    "source_location": "礁溪鄉礁溪路四段與育才 路口",
+    "status": "verified",
+    "query": "宜蘭縣礁溪鄉礁溪路四段和育才路交叉路口",
+    "matched_location": "宜蘭縣礁溪鄉育才路和礁溪路四段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.821408",
+    "longitude": "121.769671"
+  },
+  {
+    "id": "YIL_105",
+    "source_location": "頭城鎮台2 線梗枋地磅站 出入口",
+    "status": "pending",
+    "query": "宜蘭縣頭城鎮台2線梗枋地磅站出入口",
+    "matched_location": "宜蘭縣頭城鎮青雲路二段６２９巷和頂埔路一段交叉路口",
+    "note": "No auditable exact NLSC match",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_106",
+    "source_location": "頭城鎮台9 線北宜石牌縣 界公園入口",
+    "status": "pending",
+    "query": "宜蘭縣頭城鎮台9線北宜石牌縣界公園入口",
+    "matched_location": "宜蘭縣頭城鎮青雲路一段２８３巷和北宜路一段(猴洞橋)交叉路口",
+    "note": "No auditable exact NLSC match",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_107",
+    "source_location": "頭城鎮台2 線131k+150m (濱海路二段465 巷路口)",
+    "status": "review",
+    "query": "宜蘭縣頭城鎮台2線131k+150m",
+    "matched_location": "宜蘭縣頭城鎮復興路６１巷和復興路６１巷２１弄交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_108",
+    "source_location": "頭城鎮台2 線131k+275m (濱海路二段427 巷路口)",
+    "status": "review",
+    "query": "宜蘭縣頭城鎮台2線131k+275m",
+    "matched_location": "宜蘭縣頭城鎮復興路６１巷和復興路６１巷２５弄交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_109",
+    "source_location": "頭城鎮台2 線132k+100m (外澳車站前)",
+    "status": "review",
+    "query": "宜蘭縣頭城鎮台2線132k+100m",
+    "matched_location": "宜蘭縣頭城鎮三和路６１２巷和中崙路１０５巷(港墘橋)交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_110",
+    "source_location": "頭城鎮濱海路一段與烏石 港路",
+    "status": "verified",
+    "query": "宜蘭縣頭城鎮濱海路一段和烏石港路交叉路口",
+    "matched_location": "宜蘭縣頭城鎮烏石港路和濱海路一段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.870921",
+    "longitude": "121.834568"
+  },
+  {
+    "id": "YIL_111",
+    "source_location": "頭城鎮烏石港路301 號旁 （烏石港北堤）",
+    "status": "verified",
+    "query": "宜蘭縣頭城鎮烏石港路301號",
+    "matched_location": "宜蘭縣頭城鎮港口里１鄰烏石港路３０１號",
+    "note": "NLSC matched the source house number and road",
+    "latitude": "24.871519",
+    "longitude": "121.839444"
+  },
+  {
+    "id": "YIL_112",
+    "source_location": "蘇澳鎮新馬路、海山西、 馬賽路口",
+    "status": "review",
+    "query": "宜蘭縣蘇澳鎮新馬路和馬賽路交叉路口",
+    "matched_location": "宜蘭縣蘇澳鎮馬賽路和馬賽路３７５巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "YIL_113",
+    "source_location": "蘇澳鎮中山路一段與蘇港 路口",
+    "status": "verified",
+    "query": "宜蘭縣蘇澳鎮中山路一段和蘇港路交叉路口",
+    "matched_location": "宜蘭縣蘇澳鎮中山路一段和蘇港路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.596368",
+    "longitude": "121.836273"
+  },
+  {
+    "id": "YIL_114",
+    "source_location": "蘇澳鎮蘇港路與育才路口",
+    "status": "verified",
+    "query": "宜蘭縣蘇澳鎮蘇港路和育才路交叉路口",
+    "matched_location": "宜蘭縣蘇澳鎮育才路和蘇港路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.596084",
+    "longitude": "121.837021"
+  },
+  {
+    "id": "YIL_115",
+    "source_location": "三星鄉上將路、大洲路口",
+    "status": "verified",
+    "query": "宜蘭縣三星鄉上將路、大洲路口",
+    "matched_location": "宜蘭縣三星鄉上將路二段和大洲路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.694019",
+    "longitude": "121.730238"
+  },
+  {
+    "id": "OFF_NPA_SPEED_45a7ef27914beced",
+    "source_location": "台9線68k+600m至56k+600m",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.849024",
+    "longitude": "121.79389"
+  },
+  {
+    "id": "OFF_NPA_SPEED_d80c4a0cf8602bed",
+    "source_location": "台9線129k+404m至136k+883m(觀音隧道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.433311",
+    "longitude": "121.77481"
+  },
+  {
+    "id": "OFF_NPA_SPEED_90df9a93b6d0e87a",
+    "source_location": "台9線137K+295m至141K+458m(谷風隧道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.365217",
+    "longitude": "121.77798"
+  },
+  {
+    "id": "OFF_NPA_SPEED_1a49c0d00e75f3ff",
+    "source_location": "南澳鄉台9線110k+960m至蘇澳鎮台9線108k+224m(東澳隧道)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.536793",
+    "longitude": "121.836655"
+  }
+]

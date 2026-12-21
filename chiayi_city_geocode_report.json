@@ -1,0 +1,382 @@
+[
+  {
+    "id": "CYI_001",
+    "source_location": "嘉義市湖子內路與 環湖一街口(南北 雙向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.444014",
+    "longitude": "120.439072"
+  },
+  {
+    "id": "CYI_002",
+    "source_location": "高鐵大道與福義街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.477198",
+    "longitude": "120.4309"
+  },
+  {
+    "id": "CYI_003",
+    "source_location": "高鐵大道與四維路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.479553",
+    "longitude": "120.42458"
+  },
+  {
+    "id": "CYI_004",
+    "source_location": "嘉義市北港路與埤 竹路口(東西雙向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.491565",
+    "longitude": "120.397890"
+  },
+  {
+    "id": "CYI_005",
+    "source_location": "高鐵大道925號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.486872",
+    "longitude": "120.40342"
+  },
+  {
+    "id": "CYI_006",
+    "source_location": "嘉義市博愛路二段 與中興路口(南北 雙向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.480523",
+    "longitude": "120.438645"
+  },
+  {
+    "id": "CYI_007",
+    "source_location": "嘉義市博愛路二段 與自強街口(南北 雙向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.464802",
+    "longitude": "120.425061"
+  },
+  {
+    "id": "CYI_008",
+    "source_location": "中山路與中正路口 (南北雙向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.4787978",
+    "longitude": "120.4417782"
+  },
+  {
+    "id": "CYI_009",
+    "source_location": "中山路與林森西路 口(南北雙向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.4791029",
+    "longitude": "120.4420289"
+  },
+  {
+    "id": "CYI_010",
+    "source_location": "忠孝路與義教街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.498264",
+    "longitude": "120.4515"
+  },
+  {
+    "id": "CYI_011",
+    "source_location": "世 賢 路 四 段 與 美 源、興安街口(東西 雙向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.462565",
+    "longitude": "120.4476525"
+  },
+  {
+    "id": "CYIP_001",
+    "source_location": "中山路段(林森西路至文化路噴水圓環)",
+    "status": "review",
+    "query": "嘉義市中山路段",
+    "matched_location": "嘉義市西區中山路和西門街交叉路口",
+    "note": "Road segment requires verified endpoints, not a single search result",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "CYIP_002",
+    "source_location": "中山路與中正路口",
+    "status": "verified",
+    "query": "嘉義市中山路和中正路交叉路口",
+    "matched_location": "嘉義市西區中山路和中正路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.478489",
+    "longitude": "120.441568"
+  },
+  {
+    "id": "CYIP_003",
+    "source_location": "中山路與林森西路",
+    "status": "verified",
+    "query": "嘉義市中山路和林森西路交叉路口",
+    "matched_location": "嘉義市西區中山路和林森西路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.479241",
+    "longitude": "120.442289"
+  },
+  {
+    "id": "CYIP_004",
+    "source_location": "民族路與文化路口",
+    "status": "verified",
+    "query": "嘉義市民族路和文化路交叉路口",
+    "matched_location": "嘉義市西區文化路和民族路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.476027",
+    "longitude": "120.450026"
+  },
+  {
+    "id": "CYIP_005",
+    "source_location": "友愛、友忠、北港路多岔路口",
+    "status": "review",
+    "query": "嘉義市友愛、友忠、北港路多岔路口",
+    "matched_location": "嘉義市西區友忠路和友愛路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "CYIP_006",
+    "source_location": "中興路與北港路口",
+    "status": "verified",
+    "query": "嘉義市中興路和北港路交叉路口",
+    "matched_location": "嘉義市西區中興路和北港路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.480153",
+    "longitude": "120.429833"
+  },
+  {
+    "id": "CYIP_007",
+    "source_location": "中山路與民生北路口",
+    "status": "verified",
+    "query": "嘉義市中山路和民生北路交叉路口",
+    "matched_location": "嘉義市西區中山路和民生北路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.479598",
+    "longitude": "120.446204"
+  },
+  {
+    "id": "CYIP_008",
+    "source_location": "民生北路與民族路口",
+    "status": "verified",
+    "query": "嘉義市民生北路和民族路交叉路口",
+    "matched_location": "嘉義市西區民生北路和民族路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.475717",
+    "longitude": "120.446621"
+  },
+  {
+    "id": "CYIP_009",
+    "source_location": "吳鳳北路與林森西路口",
+    "status": "verified",
+    "query": "嘉義市吳鳳北路和林森西路交叉路口",
+    "matched_location": "嘉義市東區吳鳳北路和林森西路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.485516",
+    "longitude": "120.452141"
+  },
+  {
+    "id": "CYIP_010",
+    "source_location": "垂楊路與吳鳳南、北路口",
+    "status": "review",
+    "query": "嘉義市垂楊路和北路交叉路口",
+    "matched_location": "嘉義市西區民生北路和垂楊路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "CYIP_011",
+    "source_location": "民生南路與興業西路口",
+    "status": "verified",
+    "query": "嘉義市民生南路和興業西路交叉路口",
+    "matched_location": "嘉義市西區民生南路和興業西路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.468564",
+    "longitude": "120.446299"
+  },
+  {
+    "id": "CYIP_012",
+    "source_location": "林森西路與國華街口",
+    "status": "verified",
+    "query": "嘉義市林森西路和國華街交叉路口",
+    "matched_location": "嘉義市西區林森西路和國華街交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.483767",
+    "longitude": "120.447733"
+  },
+  {
+    "id": "CYIP_013",
+    "source_location": "忠孝路與保健街口",
+    "status": "review",
+    "query": "嘉義市忠孝路和保健街交叉路口",
+    "matched_location": "嘉義市東區忠孝路和林森西路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "CYIP_014",
+    "source_location": "博愛路、文化路、興達路多岔路口",
+    "status": "review",
+    "query": "嘉義市博愛路和文化路交叉路口",
+    "matched_location": "嘉義市西區文化路和博愛路一段交叉路口",
+    "note": "Road name omits a section and matches multiple intersections; manual verification required",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "CYIP_015",
+    "source_location": "垂楊路與文化路口",
+    "status": "verified",
+    "query": "嘉義市垂楊路和文化路交叉路口",
+    "matched_location": "嘉義市西區文化路和垂楊路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.473770",
+    "longitude": "120.450261"
+  },
+  {
+    "id": "CYIP_016",
+    "source_location": "忠孝路與義教街口",
+    "status": "review",
+    "query": "嘉義市忠孝路和義教街交叉路口",
+    "matched_location": "嘉義市東區民樂街和忠孝路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "CYIP_017",
+    "source_location": "忠孝路與博東路口",
+    "status": "verified",
+    "query": "嘉義市忠孝路和博東路交叉路口",
+    "matched_location": "嘉義市東區忠孝路和博東路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.490097",
+    "longitude": "120.452944"
+  },
+  {
+    "id": "CYIP_018",
+    "source_location": "高鐵大道與埤竹路口",
+    "status": "verified",
+    "query": "嘉義市高鐵大道和埤竹路交叉路口",
+    "matched_location": "嘉義市西區高鐵大道和埤竹路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.489879",
+    "longitude": "120.396436"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ee3f5649fda2ce4d",
+    "source_location": "忠孝路750-2號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.508509",
+    "longitude": "120.446365"
+  },
+  {
+    "id": "OFF_NPA_SPEED_55a801649baa73cc",
+    "source_location": "東義路653號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.504309",
+    "longitude": "120.476776"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e91ade4dd93cfa35",
+    "source_location": "北港路與埤竹路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.491566",
+    "longitude": "120.39789"
+  },
+  {
+    "id": "OFF_NPA_SPEED_121e3cfa25b5b437",
+    "source_location": "博愛路與自強街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.464802",
+    "longitude": "120.425064"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a44d9e5b44e9ef82",
+    "source_location": "博愛路二段與中興路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.480522",
+    "longitude": "120.438644"
+  },
+  {
+    "id": "OFF_NPA_SPEED_79f895b4be82f8a6",
+    "source_location": "湖子內路與環湖一街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.444014",
+    "longitude": "120.43907"
+  },
+  {
+    "id": "OFF_NPA_SPEED_0434270350ad1a3b",
+    "source_location": "嘉義市中山路與中正路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.478798",
+    "longitude": "120.44178"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bad9990256172406",
+    "source_location": "嘉義市中山路與林森西路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.479103",
+    "longitude": "120.442024"
+  },
+  {
+    "id": "OFF_NPA_SPEED_bb3dac49f1445650",
+    "source_location": "世賢路四段與美源街、興安街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.462564",
+    "longitude": "120.447655"
+  }
+]

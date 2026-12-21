@@ -1,0 +1,622 @@
+[
+  {
+    "id": "CYC_001",
+    "source_location": "朴子市168線與157線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.466447",
+    "longitude": "120.254673"
+  },
+  {
+    "id": "CYC_002",
+    "source_location": "民雄鄉台1線258K與東榮路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.557318",
+    "longitude": "120.433606"
+  },
+  {
+    "id": "CYC_003",
+    "source_location": "水上鄉台1線275.2K與龍德路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.426878",
+    "longitude": "120.393867"
+  },
+  {
+    "id": "CYC_004",
+    "source_location": "台19線73.1K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.539839",
+    "longitude": "120.292695"
+  },
+  {
+    "id": "CYC_005",
+    "source_location": "台1線255.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.578737",
+    "longitude": "120.439569"
+  },
+  {
+    "id": "CYC_006",
+    "source_location": "159線新港鄉南壇段水月橋",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.560371",
+    "longitude": "120.323111"
+  },
+  {
+    "id": "CYC_007",
+    "source_location": "台18線1.5K(往西)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.472294",
+    "longitude": "120.328327"
+  },
+  {
+    "id": "CYC_008",
+    "source_location": "台3線272.2K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.558861",
+    "longitude": "120.55435"
+  },
+  {
+    "id": "CYC_009",
+    "source_location": "台82線4.65K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.456659",
+    "longitude": "120.190986"
+  },
+  {
+    "id": "CYC_010",
+    "source_location": "水上鄉168線25.5K(大堀尾)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.439129",
+    "longitude": "120.384168"
+  },
+  {
+    "id": "CYC_011",
+    "source_location": "台1線277.51K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.40855",
+    "longitude": "120.383592"
+  },
+  {
+    "id": "CYC_012",
+    "source_location": "162線10.953K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.604875",
+    "longitude": "120.490796"
+  },
+  {
+    "id": "CYC_013",
+    "source_location": "台61線264.336K處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.441224",
+    "longitude": "120.165684"
+  },
+  {
+    "id": "CYC_014",
+    "source_location": "台61線257.31K處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.503832",
+    "longitude": "120.172442"
+  },
+  {
+    "id": "CYC_015",
+    "source_location": "台3線305.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.382617",
+    "longitude": "120.579011"
+  },
+  {
+    "id": "CYC_016",
+    "source_location": "新港鄉159線與166線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.523249",
+    "longitude": "120.35586"
+  },
+  {
+    "id": "CYC_017",
+    "source_location": "163線21.65K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.398694",
+    "longitude": "120.301528"
+  },
+  {
+    "id": "CYC_018",
+    "source_location": "157線29.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.48825",
+    "longitude": "120.287889"
+  },
+  {
+    "id": "CYC_019",
+    "source_location": "民雄鄉台1線與中山路工業一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.520377",
+    "longitude": "120.440257"
+  },
+  {
+    "id": "CYC_020",
+    "source_location": "水上鄉台1線與168線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.433348",
+    "longitude": "120.39813"
+  },
+  {
+    "id": "CYC_021",
+    "source_location": "太保市159線與嘉64線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.496267",
+    "longitude": "120.384507"
+  },
+  {
+    "id": "CYC_022",
+    "source_location": "中埔鄉忠義路與大義路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.459585",
+    "longitude": "120.47146"
+  },
+  {
+    "id": "CYC_023",
+    "source_location": "民雄鄉164線與台1線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.549187",
+    "longitude": "120.43407"
+  },
+  {
+    "id": "CYC_024",
+    "source_location": "東石鄉168線157線與嘉7線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.462511",
+    "longitude": "120.21225"
+  },
+  {
+    "id": "CYC_025",
+    "source_location": "民雄鄉164線與嘉81路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.549925",
+    "longitude": "120.42705"
+  },
+  {
+    "id": "CYC_026",
+    "source_location": "民雄鄉166線與嘉109線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.522432",
+    "longitude": "120.47472"
+  },
+  {
+    "id": "CYC_027",
+    "source_location": "朴子市台19線與光復新路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.455319",
+    "longitude": "120.243829"
+  },
+  {
+    "id": "CYC_028",
+    "source_location": "大林鎮台1線與中山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.606342",
+    "longitude": "120.45609"
+  },
+  {
+    "id": "CYC_029",
+    "source_location": "朴子市168線與朴子七路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.461458",
+    "longitude": "120.28565"
+  },
+  {
+    "id": "CYC_030",
+    "source_location": "嘉義高鐵站保鐵五路",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.4592265",
+    "longitude": "120.3225898"
+  },
+  {
+    "id": "CYC_031",
+    "source_location": "民雄鄉台1線與中山路 工業一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "",
+    "latitude": "23.523925",
+    "longitude": "120.439418"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_16434f7ca0c79ff3",
+    "source_location": "台1線與中山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.606343",
+    "longitude": "120.4560949"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_ed7195672f437c77",
+    "source_location": "台1線與中山路、工業一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.520377",
+    "longitude": "120.440257"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_9ed6f27767db78ff",
+    "source_location": "166線與嘉109線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.522433",
+    "longitude": "120.474718"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_e74f67568baefa23",
+    "source_location": "台1線與164線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.549186",
+    "longitude": "120.434068"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_21c4ad1824ad2a28",
+    "source_location": "164線與嘉81路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.549924",
+    "longitude": "120.427044"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_6ecbe3de68b4cf92",
+    "source_location": "大學路一段與正大路一段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.561493",
+    "longitude": "120.465207"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_f663cef71015da15",
+    "source_location": "光復新路與台19線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.455319",
+    "longitude": "120.243829"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_2eda651a84ec4ca3",
+    "source_location": "168線與朴子七路路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.461458",
+    "longitude": "120.28565"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_a513155254106d7f",
+    "source_location": "157線與嘉7線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.462511",
+    "longitude": "120.212247"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_f8d4bbd20e5854c4",
+    "source_location": "159線與中興路二段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.496427",
+    "longitude": "120.383427"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_af99cd11c30c6431",
+    "source_location": "台1線與168線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.433348",
+    "longitude": "120.398131"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_TECH_4b226789d3d4dde8",
+    "source_location": "忠義路與大義路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.459585",
+    "longitude": "120.471461"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_SPEED_ce8fc2e9b3d53152",
+    "source_location": "台3線313.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.3575224",
+    "longitude": "120.5916154"
+  },
+  {
+    "id": "OFF_CHIAYI_COUNTY_SPEED_c03b99ccb66cdab8",
+    "source_location": "台18線30.02K日安社區路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.451041",
+    "longitude": "120.568609"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9e3a7dd6716cd605",
+    "source_location": "太保市159線與中興路二段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.496428",
+    "longitude": "120.38343"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2df19f242dbb11db",
+    "source_location": "朴子市光復新路與台19線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.455318",
+    "longitude": "120.24383"
+  },
+  {
+    "id": "OFF_NPA_SPEED_611f722e427353f2",
+    "source_location": "大林鎮162線10.953K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.604876",
+    "longitude": "120.4908"
+  },
+  {
+    "id": "OFF_NPA_SPEED_ee5ac87aff202986",
+    "source_location": "民雄鄉台1線255.5K(鎮北段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.578737",
+    "longitude": "120.43957"
+  },
+  {
+    "id": "OFF_NPA_SPEED_74e967b5d8bead8d",
+    "source_location": "民雄鄉台1線與中山路工業一路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.520376",
+    "longitude": "120.440254"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a94ffa0ce7011e21",
+    "source_location": "民雄鄉大學路一段與正大路一段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.561493",
+    "longitude": "120.46521"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2a0ac8fe3412578d",
+    "source_location": "六腳鄉157線29.8K(蒜頭大橋)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.48825",
+    "longitude": "120.28789"
+  },
+  {
+    "id": "OFF_NPA_SPEED_74813b28894f9bc4",
+    "source_location": "台19線73.1K(六美國小)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.539839",
+    "longitude": "120.292694"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c840c53e4a3117d7",
+    "source_location": "台61線東石鄉264.336K處(往北)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.441223",
+    "longitude": "120.16569"
+  },
+  {
+    "id": "OFF_NPA_SPEED_4a1f5e3758b5e324",
+    "source_location": "台61線東石鄉257.31K處(往南)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.503832",
+    "longitude": "120.17244"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9917085c30eb81f2",
+    "source_location": "東石鄉台82線4.65K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.45666",
+    "longitude": "120.19099"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c0314fe85a58d873",
+    "source_location": "鹿草鄉163線21.65K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.398693",
+    "longitude": "120.30153"
+  },
+  {
+    "id": "OFF_NPA_SPEED_e6b89d18cbd943c1",
+    "source_location": "水上鄉台1線277.51K(南靖段)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.40855",
+    "longitude": "120.38359"
+  },
+  {
+    "id": "OFF_NPA_SPEED_550576c7c0c5ae3e",
+    "source_location": "番路鄉台18線30.02K日安社區路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.451096",
+    "longitude": "120.56849"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cb7305a01f10952a",
+    "source_location": "中埔鄉台3線305.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.382618",
+    "longitude": "120.57901"
+  },
+  {
+    "id": "OFF_NPA_SPEED_37bb331949b5ea0f",
+    "source_location": "台3線272.2K(大南國小)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.55886",
+    "longitude": "120.55435"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5e6694a4e2be60ab",
+    "source_location": "番路鄉台3線313.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.357521",
+    "longitude": "120.59161"
+  }
+]

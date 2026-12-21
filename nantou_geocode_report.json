@@ -1,0 +1,422 @@
+[
+  {
+    "id": "NTO_001",
+    "source_location": "南崗三路及成功三路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.930708",
+    "longitude": "120.66728"
+  },
+  {
+    "id": "NTO_002",
+    "source_location": "南投市南崗一(二)路與民族路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.90651",
+    "longitude": "120.67985"
+  },
+  {
+    "id": "NTO_003",
+    "source_location": "臺3線215.5公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.888296",
+    "longitude": "120.68987"
+  },
+  {
+    "id": "NTO_004",
+    "source_location": "華陽路850號",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.928667",
+    "longitude": "120.67903"
+  },
+  {
+    "id": "NTO_005",
+    "source_location": "南投市東閔路1.35公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.93615",
+    "longitude": "120.686226"
+  },
+  {
+    "id": "NTO_006",
+    "source_location": "139線35.95公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.91971",
+    "longitude": "120.637566"
+  },
+  {
+    "id": "NTO_007",
+    "source_location": "臺14乙線及南陽路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.907316",
+    "longitude": "120.690674"
+  },
+  {
+    "id": "NTO_008",
+    "source_location": "南投市三和三路與復興路口",
+    "status": "verified",
+    "query": "南投縣南投市三和三路和復興路交叉路口",
+    "matched_location": "南投縣南投市三和三路和復興路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.905331",
+    "longitude": "120.687584"
+  },
+  {
+    "id": "NTO_009",
+    "source_location": "臺14乙線5.9公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.963615",
+    "longitude": "120.65508"
+  },
+  {
+    "id": "NTO_010",
+    "source_location": "成功路、草溪路及中興路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.974607",
+    "longitude": "120.68033"
+  },
+  {
+    "id": "NTO_011",
+    "source_location": "臺3甲、太平路及中興路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.974297",
+    "longitude": "120.68397"
+  },
+  {
+    "id": "NTO_012",
+    "source_location": "草屯鎮太平路二段與育英街口",
+    "status": "verified",
+    "query": "南投縣草屯鎮太平路二段和育英街交叉路口",
+    "matched_location": "南投縣草屯鎮太平路二段和育英街交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.976738",
+    "longitude": "120.683914"
+  },
+  {
+    "id": "NTO_013",
+    "source_location": "中正路與博愛路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.98525",
+    "longitude": "120.68671"
+  },
+  {
+    "id": "NTO_014",
+    "source_location": "草屯鎮成功路及博愛路口",
+    "status": "review",
+    "query": "南投縣草屯鎮成功路及博愛路口",
+    "matched_location": "南投縣草屯鎮博愛路和博愛路９６１巷交叉路口",
+    "note": "NLSC matched a road but not an exact house number or intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "NTO_015",
+    "source_location": "新豐路、博愛路及仁愛街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.986898",
+    "longitude": "120.67889"
+  },
+  {
+    "id": "NTO_016",
+    "source_location": "中正路與大覺路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.004614",
+    "longitude": "120.69453"
+  },
+  {
+    "id": "NTO_017",
+    "source_location": "永安路1.8公里處(永安路與玉屏路口）",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.996405",
+    "longitude": "120.722466"
+  },
+  {
+    "id": "NTO_018",
+    "source_location": "139線47.5公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.894646",
+    "longitude": "120.71774"
+  },
+  {
+    "id": "NTO_019",
+    "source_location": "彰南路與名松路一段路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.842667",
+    "longitude": "120.69959"
+  },
+  {
+    "id": "NTO_020",
+    "source_location": "臺16線及臺3線路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.832108",
+    "longitude": "120.71021"
+  },
+  {
+    "id": "NTO_021",
+    "source_location": "臺16線與集鹿路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.822039",
+    "longitude": "120.78453"
+  },
+  {
+    "id": "NTO_022",
+    "source_location": "中山路一段、八德街及南湖路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.807232",
+    "longitude": "120.85223"
+  },
+  {
+    "id": "NTO_023",
+    "source_location": "臺21線93.1公里處(臺21線與敦福路口)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.662935",
+    "longitude": "120.87654"
+  },
+  {
+    "id": "NTO_024",
+    "source_location": "竹山鎮集山路三段與大智路口",
+    "status": "verified",
+    "query": "南投縣竹山鎮集山路三段和大智路交叉路口",
+    "matched_location": "南投縣竹山鎮大智路和集山路三段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.761438",
+    "longitude": "120.693972"
+  },
+  {
+    "id": "NTO_025",
+    "source_location": "大明路與枋坪巷口(克明宮前)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.759756",
+    "longitude": "120.682755"
+  },
+  {
+    "id": "NTO_026",
+    "source_location": "臺3線227.7公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.789066",
+    "longitude": "120.70938"
+  },
+  {
+    "id": "NTO_027",
+    "source_location": "臺3丙線4.7公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.814339",
+    "longitude": "120.75099"
+  },
+  {
+    "id": "NTO_028",
+    "source_location": "151線10.07公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.732643",
+    "longitude": "120.76845"
+  },
+  {
+    "id": "NTO_029",
+    "source_location": "埔里鎮中山路三段、鐵山路、大城路及蘭陽街口",
+    "status": "verified",
+    "query": "南投縣埔里鎮中山路三段和鐵山路交叉路口",
+    "matched_location": "南投縣埔里鎮中山路三段和鐵山路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.971249",
+    "longitude": "120.947840"
+  },
+  {
+    "id": "NTO_030",
+    "source_location": "信義路、中山路三段與南安路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.970133",
+    "longitude": "120.95306"
+  },
+  {
+    "id": "NTO_031",
+    "source_location": "中山路一段及信義路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.9741",
+    "longitude": "120.97911"
+  },
+  {
+    "id": "NTO_032",
+    "source_location": "埔里鎮中正路與西安路一段路口",
+    "status": "verified",
+    "query": "南投縣埔里鎮中正路和西安路一段交叉路口",
+    "matched_location": "南投縣埔里鎮中正路和西安路一段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.966026",
+    "longitude": "120.966394"
+  },
+  {
+    "id": "NTO_033",
+    "source_location": "埔里鎮中山路三段與大城路口",
+    "status": "review",
+    "query": "南投縣埔里鎮中山路三段和大城路交叉路口",
+    "matched_location": "南投縣埔里鎮大城路和中山路三段６１４巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "NTO_034",
+    "source_location": "臺14線40.1公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.01532",
+    "longitude": "120.84806"
+  },
+  {
+    "id": "NTO_035",
+    "source_location": "國姓鄉中興路與成功街口",
+    "status": "verified",
+    "query": "南投縣國姓鄉中興路和成功街交叉路口",
+    "matched_location": "南投縣國姓鄉中興路和成功街交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "24.042146",
+    "longitude": "120.857524"
+  },
+  {
+    "id": "NTO_036",
+    "source_location": "臺14線70.7公里處",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.0022",
+    "longitude": "121.083916"
+  },
+  {
+    "id": "NTO_037",
+    "source_location": "臺21線53.8K至51.1K北向，偵測長度：2729.2公尺； 臺21線51.1K至53.9K南向，偵測長度：2800.3公尺",
+    "status": "review",
+    "query": "南投縣台21線53.8K至51.1K北向,偵測長度:2729.2公尺;台21線51.1K至53.9K南向,偵測長度:2800.3公尺",
+    "matched_location": "南投縣鹿谷鄉中正路三段１６４巷和中正路三段１６４巷２１弄交叉路口",
+    "note": "Road segment requires verified endpoints, not a single search result",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "NTO_038",
+    "source_location": "名間鄉鎮臺16線0公里處",
+    "status": "pending",
+    "query": "南投縣名間鄉鎮台16線0公里處",
+    "matched_location": "南投縣名間鄉出林虎路一段６３８巷和出林虎路一段６３８巷２０弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "NTO_039",
+    "source_location": "集集鎮臺16線4.8公里處",
+    "status": "review",
+    "query": "南投縣集集鎮台16線4.8公里處",
+    "matched_location": "南投縣集集鎮環山街和環山街１５０巷交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "OFF_NANTOU_TRUCK_b7e8fb930e44c82d",
+    "source_location": "名間鄉臺16線0公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.832108",
+    "longitude": "120.710216"
+  },
+  {
+    "id": "OFF_NANTOU_TRUCK_81e42480107f0973",
+    "source_location": "名間鄉臺16線4.8公里",
+    "status": "review",
+    "query": "",
+    "matched_location": "",
+    "note": "官方原表的行政區與地點文字互相矛盾，待來源機關查核",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "OFF_NPA_SPEED_a73e3edf3875a137",
+    "source_location": "臺21線53.8K至51.1K(北向)/臺21線51.1K至53.9K(南向)",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.94172",
+    "longitude": "120.92913"
+  }
+]

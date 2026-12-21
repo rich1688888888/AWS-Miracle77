@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>預算經費評估 - 奇蹟77</title>
+<link href="style.css?v=20261220g" rel="stylesheet"/>
+<link href="insights.css" rel="stylesheet"/>
+<link rel="stylesheet" href="dark-hud.css?v=20261220m">
+</head>
+<body>
+<div class="sidebar">
+<div class="logo">
+<h2>奇蹟77</h2>
+<p>AWS 專題展示</p>
+</div>
+<a href="index.html">🏠 專案首頁 (Portal)</a>
+<a href="map.html">🗺️ 科技執法地圖</a>
+<a href="analytics.html">📊 罰單熱區分析</a>
+<a href="architecture.html">⚙️ AWS 架構說明</a>
+<a href="poc.html">🚀 POC 概念驗證</a>
+<a class="active" href="budget.html">💰 預算經費評估</a>
+<a href="log.html">📝 專題工作紀錄</a>
+</div>
+<main class="main-content">
+<!-- SYNC:banner:START -->
+<aside class="site-sync-note">網站資訊更新：2026-12-20　·　<a href="log.html#week-current">本週工作紀錄</a>　·　<a href="poc.html#current-status">功能狀態與限制</a></aside>
+<!-- SYNC:banner:END --><div style="font-weight:700;color:#5fe5d2;background:#0d1c30;padding:9px 15px;line-height:1.6;margin:0 0 14px;border-left:3px solid #5fe5d2">期末更新｜AWS 費用明細與用量控制</div>
+<div class="header-top"><h1>💰 預算經費評估與每週用量紀錄</h1></div>
+<section class="card"><h2>整個 Lab 累計目標：約 $20 USD</h2><p>Learner Lab 額度為 $50 USD，保留其餘額度作緩衝。預算目標不代表必須用完，也不是帳戶層級的自動停費上限；實際費用以 AWS Billing 與課程帳務為準。</p><p><strong>帳務狀態：已取得 AWS Cost Explorer 明細，見下方實際費用表。</strong>Lab 介面本週曾顯示 Used $0 of $50，顯示值可能經過四捨五入或延遲；Cost Explorer 淨額另列，不當成課程額度結算。</p></section>
+<!-- SYNC:budget-week:START -->
+<section id="week-current" class="card"><h2>預算更新與進度</h2><p>本頁呈現成本來源、用量控制與實際帳務明細；每週工作及新增服務紀錄請見<a href="log.html#week-current">本週工作紀錄</a>。</p></section>
+<!-- SYNC:budget-week:END -->
+<section class="card"><h2>目前服務與成本來源</h2>
+<!-- SYNC:services:START -->
+<div class="site-info-table"><table><thead><tr><th>服務／元件</th><th>資源</th><th>計費與用量控制</th></tr></thead><tbody><tr><td>Amazon S3</td><td>miracle77-web</td><td>儲存、請求與對外傳輸依用量計費。</td></tr><tr><td>AWS Lambda</td><td>GetTrafficData</td><td>依請求與執行時間計費。</td></tr><tr><td>AWS Lambda</td><td>Miracle77TripApi</td><td>512 MB、最長 90 秒；外部搜尋結果快取。</td></tr><tr><td>Amazon DynamoDB</td><td>TrafficEnforcement</td><td>按請求計費；沒有固定 5 RCU／5 WCU 配置。</td></tr><tr><td>EventBridge → SQS → Step Functions → Lambda</td><td>Miracle77MonthlyUpdate</td><td>新流程已驗證並啟用；舊直呼 Lambda 排程停用，避免重複執行。</td></tr><tr><td>AWS Glue＋Athena</td><td>miracle77_history／Miracle77History</td><td>每天最多 12 次查詢；每次掃描最多 20 MB，結果快取 10 分鐘。</td></tr><tr><td>IAM＋CloudWatch</td><td>LabRole／Lambda Logs</td><td>本專題新建函式日誌保留 7 天。</td></tr><tr><td>EventBridge＋Lambda＋Cost Explorer</td><td>Miracle77BillingUpdate</td><td>Cost Explorer API 每頁 $0.01；限制每日執行一次，失敗保留上次資料。</td></tr><tr><td>EventBridge＋Lambda＋CloudWatch＋SNS</td><td>Miracle77Operations</td><td>256 MB、最長 180 秒；一項自訂指標、一項標準警報。S3、日誌與通知按使用量計費，不刻意增加流量。</td></tr><tr><td>Supabase Edge Function＋PostgreSQL</td><td>miracle77／m77_accounts</td><td>沿用 8 小時工作階段與登入限流；不需啟動 Learner Lab。</td></tr><tr><td>Supabase 私人 PostgreSQL＋會員 API</td><td>m77_insights</td><td>由既有會員資格核對，教師展示帳號沒有後台權限。</td></tr><tr><td>AWS 外部服務</td><td>Leaflet／OpenStreetMap／OSRM／Photon／國土測繪中心</td><td>公共服務限少量專題展示，遵守各服務政策；AWS 端運算與流量仍可能計費。</td></tr><tr><td>Amazon API Gateway REST API</td><td>Miracle77FinalApi</td><td>每秒 2 次／突發 5 次節流；Lab 外的地圖與會員不依賴此 API。</td></tr><tr><td>Amazon SQS＋CloudWatch</td><td>Miracle77UpdateRequests／Miracle77UpdateDeadLetters</td><td>SQS 管理式加密；工作保留 4 天、死信 14 天，低流量展示用途。</td></tr><tr><td>AWS Step Functions＋DynamoDB</td><td>Miracle77OfficialUpdate／Miracle77PipelineRuns</td><td>驗收使用 verification-only 工作，檢查現有資料而未重新抓取所有官方來源；月更使用完整更新路徑。</td></tr><tr><td>AWS SAM／CloudFormation</td><td>Miracle77FinalProjectV2</td><td>堆疊部署與驗收成功；新增函式日誌保留 7 天。</td></tr><tr><td>GitHub Actions</td><td>Validate and deploy Miracle77</td><td>工作流程已在本機設定；尚未推送並驗證 GitHub Actions 雲端執行，不能列為已完成 CI/CD。</td></tr></tbody></table></div>
+<!-- SYNC:services:END -->
+<p>CloudFront 與 Amazon Location 未建立，不列為已啟用服務。Google Maps 付費搜尋未接入；目前店家搜尋使用 Photon／OpenStreetMap。第二區域的來源測試函式已移除。</p></section>
+<section class="card"><h2>已實作的用量控制</h2><ul>
+<li>路線每日全站 40 次、地點搜尋 120 次、附近查詢 500 次、Athena 歷史查詢 12 次。</li>
+<li>店家搜尋結果快取 24 小時，外部請求至少間隔 1.1 秒；僅在按搜尋或 Enter 後呼叫。</li>
+<li>歷史結果快取 10 分鐘；每次 Athena 查詢最多掃描 20 MB。</li>
+<li>每月更新一次；新建 Lambda 日誌保留 7 天。DynamoDB 按請求計費。</li>
+<li>Android 原生測試程式在手機內計算接近提醒，不逐次將 GPS 傳給 Lambda。</li>
+</ul><p>以上限制降低服務用量，沒有保證整個帳戶停在 $20。正式大量流量需要重新評估外部服務容量與 AWS 成本。</p></section>
+<p class="member-caption"><a href="log.html#week-current">查看完整每週工作紀錄 →</a></p>
+<section class="card"><h2>計費資料來源</h2><p>實際單價與資格以官方為準：<a href="https://aws.amazon.com/s3/pricing/">S3</a>、<a href="https://aws.amazon.com/dynamodb/pricing/">DynamoDB</a>、<a href="https://aws.amazon.com/lambda/pricing/">Lambda</a>、<a href="https://aws.amazon.com/athena/pricing/">Athena</a>、<a href="https://aws.amazon.com/glue/pricing/">Glue</a>、<a href="https://aws.amazon.com/cloudwatch/pricing/">CloudWatch</a>。本頁沒有虛構已結算的支出或未定義流量的月費估算。</p></section>
+<section class="card" id="billing-details"><h2>AWS 實際費用明細</h2>
+<p id="billing-status" role="status">讀取已保存的帳務明細中…</p>
+<div class="site-info-table"><table><thead><tr><th>使用費用</th><th>抵扣／調整</th><th>淨額</th></tr></thead><tbody><tr><td id="billing-positive">—</td><td id="billing-adjustments">—</td><td id="billing-net">—</td></tr></tbody></table></div>
+<p id="billing-meta"></p><p>金額為本 Lab AWS 帳戶於查詢期間的 Cost Explorer 資料，並非只計算本網站，也不是 Learner Lab 額度餘額或正式結算帳單。資料可能延遲，當期費用仍可能變動；小額使用不代表免費。每日同步會呼叫付費 Cost Explorer API（每頁請求 $0.01）；開啟本頁只讀取已保存明細。</p>
+<div class="site-info-table"><table><thead><tr><th>期間</th><th>AWS 服務</th><th>類型</th><th>金額 USD</th><th>狀態</th></tr></thead><tbody id="billing-rows"></tbody></table></div>
+<p><a href="https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html">AWS Cost Explorer 資料說明</a> · <a href="https://aws.amazon.com/aws-cost-management/aws-cost-explorer/pricing/">API 計價</a></p></section>
+<p class="member-caption"><a href="poc.html#operations-panel">查看服務健康、通知與備份狀態 →</a></p>
+</main>
+<script src="billing.js"></script>
+
+<script src="auth.js"></script><script src="insights.js?v=20261220nav"></script>
+</body></html>

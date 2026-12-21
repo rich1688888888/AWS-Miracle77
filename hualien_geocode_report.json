@@ -1,0 +1,772 @@
+[
+  {
+    "id": "HUA_001",
+    "source_location": "臺 9 線 146.27K",
+    "status": "review",
+    "query": "花蓮縣台9線146.27K",
+    "matched_location": "花蓮縣花蓮市中正路１８４巷和中正路１６８巷１１弄交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_002",
+    "source_location": "臺9線166.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.162516",
+    "longitude": "121.652214"
+  },
+  {
+    "id": "HUA_003",
+    "source_location": "臺9線167.5K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.152937",
+    "longitude": "121.648926"
+  },
+  {
+    "id": "HUA_004",
+    "source_location": "臺 9 線 179.2K",
+    "status": "review",
+    "query": "花蓮縣台9線179.2K",
+    "matched_location": "花蓮縣花蓮市南京街５７巷和南京街５７巷９弄交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_005",
+    "source_location": "臺9線190.37K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.982086",
+    "longitude": "121.61717"
+  },
+  {
+    "id": "HUA_006",
+    "source_location": "臺9線209.7K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.861803",
+    "longitude": "121.50531"
+  },
+  {
+    "id": "HUA_007",
+    "source_location": "臺9線211.57K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.845201",
+    "longitude": "121.49324"
+  },
+  {
+    "id": "HUA_008",
+    "source_location": "臺9線233.92K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.678417",
+    "longitude": "121.4195"
+  },
+  {
+    "id": "HUA_009",
+    "source_location": "臺9線248.1K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.561146",
+    "longitude": "121.381966"
+  },
+  {
+    "id": "HUA_010",
+    "source_location": "臺9線250.8K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.537682",
+    "longitude": "121.377365"
+  },
+  {
+    "id": "HUA_011",
+    "source_location": "臺9線255.45K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.498083",
+    "longitude": "121.368385"
+  },
+  {
+    "id": "HUA_012",
+    "source_location": "臺9線269.3K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.401014",
+    "longitude": "121.33674"
+  },
+  {
+    "id": "HUA_013",
+    "source_location": "臺9線299.82K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.173555",
+    "longitude": "121.24275"
+  },
+  {
+    "id": "HUA_014",
+    "source_location": "臺 9 丙線 7K",
+    "status": "review",
+    "query": "花蓮縣台9丙線7K",
+    "matched_location": "花蓮縣新城鄉嘉北二街７巷和嘉北二街９巷交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_015",
+    "source_location": "臺9丙線9.159K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.942873",
+    "longitude": "121.54195"
+  },
+  {
+    "id": "HUA_016",
+    "source_location": "台11線23.4公里",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.780403",
+    "longitude": "121.56104"
+  },
+  {
+    "id": "HUA_017",
+    "source_location": "臺 11 線 43.95K",
+    "status": "review",
+    "query": "花蓮縣台11線43.95K",
+    "matched_location": "花蓮縣花蓮市中華路４１６巷和中華路４１６巷３弄交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_018",
+    "source_location": "台11丙線4.4K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.898764",
+    "longitude": "121.56071"
+  },
+  {
+    "id": "HUA_019",
+    "source_location": "台11丙線14.2K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.829111",
+    "longitude": "121.50567"
+  },
+  {
+    "id": "HUA_020",
+    "source_location": "臺 30 線 27.2K（玉長公路）",
+    "status": "review",
+    "query": "花蓮縣台30線27.2K",
+    "matched_location": "花蓮縣鳳林鎮水源路和水源路３０巷交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_021",
+    "source_location": "縣道 193 線 89.12K（東往西）",
+    "status": "pending",
+    "query": "花蓮縣縣道193線89.12K",
+    "matched_location": "高雄市三民區大中一路１９３巷和大中一路１９３巷１２弄交叉路口",
+    "note": "NLSC result is outside the source city or district",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_022",
+    "source_location": "縣道 193 線 88.15K（西往東）",
+    "status": "review",
+    "query": "花蓮縣縣道193線88.15K",
+    "matched_location": "花蓮縣花蓮市中原路３６８巷和福建街１１３巷交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_023",
+    "source_location": "縣道193線95.4K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.445353",
+    "longitude": "121.38723"
+  },
+  {
+    "id": "HUA_024",
+    "source_location": "花蓮市尚志路18-1號前",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.989222",
+    "longitude": "121.61"
+  },
+  {
+    "id": "HUA_025",
+    "source_location": "花蓮縣吉安鄉知卡宣大道與永華二街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.940998",
+    "longitude": "121.58009"
+  },
+  {
+    "id": "HUA_026",
+    "source_location": "花蓮縣鳳林鎮信義路與公正路口（北上）",
+    "status": "review",
+    "query": "花蓮縣鳳林鎮信義路和公正路交叉路口",
+    "matched_location": "花蓮縣鳳林鎮忠義路和鳳鳴一路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_027",
+    "source_location": "花蓮縣玉里鎮興國路與自由街口（南下）",
+    "status": "review",
+    "query": "花蓮縣玉里鎮興國路和自由街交叉路口",
+    "matched_location": "花蓮縣玉里鎮自由街和興國路二段２０巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_028",
+    "source_location": "花蓮縣吉安鄉中央路與稻香路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.964924",
+    "longitude": "121.56716"
+  },
+  {
+    "id": "HUA_029",
+    "source_location": "花蓮縣壽豐鄉志學村中山路與中正路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.907051",
+    "longitude": "121.53001"
+  },
+  {
+    "id": "HUA_030",
+    "source_location": "花蓮縣吉安鄉吉豐路與吉興路口（南北雙向）",
+    "status": "review",
+    "query": "花蓮縣吉安鄉吉豐路和吉興路交叉路口",
+    "matched_location": "花蓮縣吉安鄉吉興路三段和吉興路三段９９９巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_031",
+    "source_location": "花蓮市府前路與北興路口（南下）",
+    "status": "review",
+    "query": "花蓮縣花蓮市府前路與北興路口",
+    "matched_location": "花蓮縣花蓮市介壽三街和府前路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_032",
+    "source_location": "花蓮縣吉安鄉中央路與建國路口（南下）",
+    "status": "verified",
+    "query": "花蓮縣吉安鄉中央路和建國路交叉路口",
+    "matched_location": "花蓮縣吉安鄉中央路三段和建國路一段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.987071",
+    "longitude": "121.587885"
+  },
+  {
+    "id": "HUA_033",
+    "source_location": "花蓮縣臺 9 線與新城鄉嘉里二路口（南下）",
+    "status": "review",
+    "query": "花蓮縣台9線和新城鄉嘉里二路交叉路口",
+    "matched_location": "花蓮縣新城鄉嘉里二街和嘉里二街５１巷交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_034",
+    "source_location": "花蓮市中央路與豐村路口（北上）",
+    "status": "review",
+    "query": "花蓮縣花蓮市中央路和豐村路交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和林森路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_035",
+    "source_location": "花蓮市府前路與化道路口",
+    "status": "review",
+    "query": "花蓮縣花蓮市府前路與化道路口",
+    "matched_location": "花蓮縣花蓮市府前路２９６巷和開興路交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_036",
+    "source_location": "吉安鄉南濱路1段與南海2街口(南下)",
+    "status": "review",
+    "query": "花蓮縣吉安鄉南濱路一段和南海2街交叉路口",
+    "matched_location": "花蓮縣吉安鄉中央路一段和南華四街交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_037",
+    "source_location": "花蓮市中山路與公正街口（東西向）",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中山路和公正街交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和公正街交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.977254",
+    "longitude": "121.609164"
+  },
+  {
+    "id": "HUA_038",
+    "source_location": "花蓮市中山路與中華路口(公園路)",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中山路和中華路交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和中華路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.976348",
+    "longitude": "121.609877"
+  },
+  {
+    "id": "HUA_039",
+    "source_location": "花蓮市中山路與中正路口",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中山路和中正路交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和中正路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.978042",
+    "longitude": "121.608558"
+  },
+  {
+    "id": "HUA_040",
+    "source_location": "花蓮市中山路與建中街口（東西向）",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中山路和建中街交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和建中街交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.986764",
+    "longitude": "121.601750"
+  },
+  {
+    "id": "HUA_041",
+    "source_location": "花蓮市中山路與明智街口（東西向）",
+    "status": "review",
+    "query": "花蓮縣花蓮市中山路和明智街交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路４１２巷和明智街交叉路口",
+    "note": "NLSC returned a nearby but not fully matching intersection",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_042",
+    "source_location": "花蓮火車站前站",
+    "status": "pending",
+    "query": "花蓮縣花蓮火車站前站",
+    "matched_location": "花蓮縣花蓮市府前路和府前路６６４巷交叉路口",
+    "note": "No auditable exact NLSC match",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_043",
+    "source_location": "花蓮縣兩潭自行車道 12.33K",
+    "status": "review",
+    "query": "花蓮縣兩潭自行車道12.33K",
+    "matched_location": "花蓮縣花蓮市中正路和中正路２３４巷交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_044",
+    "source_location": "花蓮縣兩潭自行車道 12.9K",
+    "status": "review",
+    "query": "花蓮縣兩潭自行車道12.9K",
+    "matched_location": "花蓮縣花蓮市自由街和自由街１１０巷交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_045",
+    "source_location": "花蓮縣兩潭自行車道 13.26K",
+    "status": "review",
+    "query": "花蓮縣兩潭自行車道13.26K",
+    "matched_location": "花蓮縣花蓮市中山路和中山路２２６巷交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_046",
+    "source_location": "花蓮縣兩潭自行車道 16.61K",
+    "status": "review",
+    "query": "花蓮縣兩潭自行車道16.61K",
+    "matched_location": "花蓮縣花蓮市中順街和中順街６１巷交叉路口",
+    "note": "Road mileage requires manual verification against the road chainage",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_047",
+    "source_location": "臺9丁線59.5K-64K(雙向)",
+    "status": "review",
+    "query": "花蓮縣台9丁線59.5K-64K",
+    "matched_location": "花蓮縣花蓮市中山路５４９巷和延平街交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_048",
+    "source_location": "蘇花改中仁隧道(雙向)",
+    "status": "review",
+    "query": "花蓮縣蘇花改中仁隧道",
+    "matched_location": "花蓮縣花蓮市中美三街和化道路交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_049",
+    "source_location": "蘇花改仁水隧道(雙向)",
+    "status": "review",
+    "query": "花蓮縣蘇花改仁水隧道",
+    "matched_location": "宜蘭縣蘇澳鎮蘇花路三段和蘇花路五段(正道橋)交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_050",
+    "source_location": "臺11線24.1K-26.6K(雙向)",
+    "status": "review",
+    "query": "花蓮縣台11線24.1K-26.6K",
+    "matched_location": "南投縣草屯鎮中正路２５４之８５之１１巷和中正路２５４之１０１巷５５弄交叉路口",
+    "note": "區間須補可驗證起訖端點，不能以單一座標替代",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "id": "HUA_051",
+    "source_location": "花蓮縣花蓮市中央路與中山路口（南下）",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中央路和中山路交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和中央路四段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.996029",
+    "longitude": "121.594540"
+  },
+  {
+    "id": "HUA_052",
+    "source_location": "花蓮縣吉安鄉中央路與建國路口（北上）",
+    "status": "verified",
+    "query": "花蓮縣吉安鄉中央路和建國路交叉路口",
+    "matched_location": "花蓮縣吉安鄉中央路三段和建國路一段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.987071",
+    "longitude": "121.587885"
+  },
+  {
+    "id": "HUA_053",
+    "source_location": "花蓮市中山路與建國路口",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中山路和建國路交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和建國路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.983232",
+    "longitude": "121.604495"
+  },
+  {
+    "id": "HUA_054",
+    "source_location": "花蓮市中山路與富安路口",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中山路和富安路交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和富安路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.992062",
+    "longitude": "121.597647"
+  },
+  {
+    "id": "HUA_055",
+    "source_location": "花蓮市中山路、軒轅路、花崗街及重慶路口",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中山路和軒轅路交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和軒轅路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.974157",
+    "longitude": "121.611557"
+  },
+  {
+    "id": "HUA_056",
+    "source_location": "花蓮市中正路與明禮路口",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中正路和明禮路交叉路口",
+    "matched_location": "花蓮縣花蓮市中正路和明禮路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.979451",
+    "longitude": "121.610698"
+  },
+  {
+    "id": "HUA_057",
+    "source_location": "吉安鄉中山路3段與中央路2段路口",
+    "status": "verified",
+    "query": "花蓮縣吉安鄉中山路三段和中央路二段交叉路口",
+    "matched_location": "花蓮縣吉安鄉中山路三段和中央路二段交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.975568",
+    "longitude": "121.575716"
+  },
+  {
+    "id": "HUA_058",
+    "source_location": "花蓮市南濱路與和平路口",
+    "status": "verified",
+    "query": "花蓮縣花蓮市南濱路和平路交叉路口",
+    "matched_location": "花蓮縣花蓮市和平路和南濱路交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.967098",
+    "longitude": "121.608812"
+  },
+  {
+    "id": "HUA_059",
+    "source_location": "花蓮市中山路與建中街口",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中山路和建中街交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和建中街交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.986764",
+    "longitude": "121.601750"
+  },
+  {
+    "id": "HUA_060",
+    "source_location": "花蓮市中山路與商校街口",
+    "status": "verified",
+    "query": "花蓮縣花蓮市中山路和商校街交叉路口",
+    "matched_location": "花蓮縣花蓮市中山路和商校街交叉路口",
+    "note": "NLSC matched the source intersection roads",
+    "latitude": "23.987181",
+    "longitude": "121.601437"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c646cfa54d127eca",
+    "source_location": "花蓮市中央路與中山路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.995966",
+    "longitude": "121.59436"
+  },
+  {
+    "id": "OFF_NPA_SPEED_a8a4064f02decec2",
+    "source_location": "花蓮縣鳳林鎮信義路與公正街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.74475",
+    "longitude": "121.452415"
+  },
+  {
+    "id": "OFF_NPA_SPEED_113400adbb7d88e5",
+    "source_location": "花蓮縣玉里鎮興國路與自由街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.3355",
+    "longitude": "121.32008"
+  },
+  {
+    "id": "OFF_NPA_SPEED_cc0449a3d4c3abee",
+    "source_location": "台30線27.2K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.26736",
+    "longitude": "121.369484"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c34a5dcdabbeed57",
+    "source_location": "臺9線179.02K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.072582",
+    "longitude": "121.608475"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c2de7f890381490c",
+    "source_location": "台9丙線7.33K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.954082",
+    "longitude": "121.55067"
+  },
+  {
+    "id": "OFF_NPA_SPEED_64f6a659e3b64c22",
+    "source_location": "花蓮縣吉安鄉吉豐路與吉興路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.95881",
+    "longitude": "121.569275"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c327ccf4dd0b2522",
+    "source_location": "吉安鄉中央路與建國路口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.987082",
+    "longitude": "121.5879"
+  },
+  {
+    "id": "OFF_NPA_SPEED_6dc8e69946e4fd2a",
+    "source_location": "吉安鄉南濱路一段與南海二街口",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.953268",
+    "longitude": "121.60049"
+  },
+  {
+    "id": "OFF_NPA_SPEED_2471351f4fd13088",
+    "source_location": "臺11線24.1K-26.6K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.778915",
+    "longitude": "121.56065"
+  },
+  {
+    "id": "OFF_NPA_SPEED_42c541a6ee6666c3",
+    "source_location": "臺11線43.281K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.652084",
+    "longitude": "121.53695"
+  },
+  {
+    "id": "OFF_NPA_SPEED_604a0dafa2f07fc4",
+    "source_location": "縣道193線89.12K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.49179",
+    "longitude": "121.3959"
+  },
+  {
+    "id": "OFF_NPA_SPEED_c2e057f540dc8578",
+    "source_location": "縣道193線88.15K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "23.491833",
+    "longitude": "121.396095"
+  },
+  {
+    "id": "OFF_NPA_SPEED_5afc3e1c2f61dccc",
+    "source_location": "蘇花改仁水隧道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.227335",
+    "longitude": "121.69864"
+  },
+  {
+    "id": "OFF_NPA_SPEED_9e2412579d241b02",
+    "source_location": "臺9丁線59.5K-64K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.245474",
+    "longitude": "121.72361"
+  },
+  {
+    "id": "OFF_NPA_SPEED_23f8a027aab5705e",
+    "source_location": "蘇花改中仁隧道",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.266958",
+    "longitude": "121.7247"
+  },
+  {
+    "id": "OFF_NPA_SPEED_29478fa61ae19e38",
+    "source_location": "臺9線146.272K",
+    "status": "verified",
+    "query": "",
+    "matched_location": "",
+    "note": "Coordinates published by the responsible government agency",
+    "latitude": "24.30211",
+    "longitude": "121.750694"
+  }
+]
